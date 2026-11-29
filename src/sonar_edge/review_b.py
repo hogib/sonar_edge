@@ -242,6 +242,8 @@ def b2_b3(frames, classes, split, n_boot=2000, seed=0):
             boot[nm].append(np.mean([np.nanmean([ap_weighted(None, t, im, ng, w) for t, im, ng in arr])
                                      for arr in prep[nm]]))
     boot = {k: np.array(v) for k, v in boot.items()}
+    global LAST_BOOT, LAST_PREP, LAST_SCENES  # kept for later analyses (review2); outputs unchanged
+    LAST_BOOT, LAST_PREP, LAST_SCENES = boot, prep, (scene, scenes)
     ci = lambda x: [float(np.percentile(x, 2.5)), float(np.percentile(x, 97.5))]
     b2 = {"n_boot": n_boot, "unit": f"scenes ({len(scenes)})", "statistic": "pooled mAP@0.5 averaged over 3 seeds",
           "models": {nm: {"map": b3[nm]["pooled_mean"], "ci95": ci(boot[nm])} for nm in names},

@@ -1,5 +1,5 @@
 """Det-S under ncnn (fp32, int8 KL, int8 percentile) on fold 0 / seed 0, against PyTorch and the C int8 runtime.
-Usage: uv run --extra baselines --with ncnn==1.0.20261020 python bench/baselines/dets_ncnn_eval.py <int8 work dir>
+Usage: uv run --extra baselines --with ncnn==1.0.20261020 python bench/baselines/dets_ncnn_eval.py <int8 work dir> [run dir, default runs/small_360_cv_f0]
 Work dir layout as in src/sonar_edge/baselines/int8_ncnn.py (fp32/, int8/, int8_dets_percentile/)."""
 import json, sys
 from pathlib import Path
@@ -9,7 +9,7 @@ from sonar_edge.cv import load_pred, fold_gt
 from sonar_edge.data import class_names, load_frames
 from sonar_edge.metrics import evaluate
 from sonar_edge.targets import decode
-W = Path(sys.argv[1]); R = Path("runs/small_360_cv_f0")
+W = Path(sys.argv[1]); R = Path(sys.argv[2] if len(sys.argv) > 2 else "runs/small_360_cv_f0")
 frames = load_frames(); classes = class_names(frames); C = len(classes)
 test = fold_parts(frames, 0)["test"]
 imgs = Inputs("dets", frames, classes, W).get(test)

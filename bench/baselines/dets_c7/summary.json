@@ -1,0 +1,67 @@
+{
+ "model": "refined Det-S (M11 C7), seed 0, fold 0 (runs/m11_c7_all_s0_cv_f0)",
+ "export": "torch.onnx opset 17 -> pnnx fp16=0; calibration: 64 training frames of fold 0, default_rng(0) (int8_ncnn calib); int8 = percentile table, int8kl = KL table; ncnn 1.0.20261020",
+ "accuracy_fold0_test_map": {
+  "pytorch_fp32": 65.29,
+  "c_int8_runtime": 64.46,
+  "ncnn_fp32": 65.28,
+  "ncnn_int8_kl": 61.12,
+  "ncnn_int8_percentile": 65.09
+ },
+ "latency": {
+  "pi2_fp32_t1": {
+   "mean_ms": 147.2,
+   "vmhwm": "41008 kB"
+  },
+  "pi2_fp32_t4": {
+   "mean_ms": 54.26,
+   "vmhwm": "40928 kB"
+  },
+  "pi2_int8_t1": {
+   "mean_ms": 91.56,
+   "vmhwm": "33132 kB"
+  },
+  "pi2_int8_t4": {
+   "mean_ms": 34.3,
+   "vmhwm": "33072 kB"
+  },
+  "pi2_int8kl_t1": {
+   "mean_ms": 90.61,
+   "vmhwm": "32972 kB"
+  },
+  "pi2_int8kl_t4": {
+   "mean_ms": 34.95,
+   "vmhwm": "33072 kB"
+  },
+  "pi4_fp32_t1": {
+   "mean_ms": 19.65,
+   "vmhwm": "49672 kB"
+  },
+  "pi4_fp32_t4": {
+   "mean_ms": 11.47,
+   "vmhwm": "49712 kB"
+  },
+  "pi4_int8_t1": {
+   "mean_ms": 11.92,
+   "vmhwm": "41848 kB"
+  },
+  "pi4_int8_t4": {
+   "mean_ms": 5.8,
+   "vmhwm": "41880 kB"
+  },
+  "pi4_int8kl_t1": {
+   "mean_ms": 11.91,
+   "vmhwm": "41832 kB"
+  },
+  "pi4_int8kl_t4": {
+   "mean_ms": 5.76,
+   "vmhwm": "41876 kB"
+  }
+ },
+ "timing": "pi_latency.py bench (10 warm-up + 3 x 50, fp16 off), network only; Pi 4 ~/ortenv, Pi 2 ~/ncnnenv",
+ "thermal": {
+  "pi4_max_c": 50.6,
+  "pi2_max_c": 42.8,
+  "throttled": "0x0 throughout (watchdog every 10 s, stop at 75 C)"
+ }
+}
