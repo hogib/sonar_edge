@@ -3,6 +3,7 @@ yolo_run.py's test predictions (imgsz 384, conf 0.001, NMS IoU 0.7, max 100), na
 runs/<prefix>_s<seed>_f<k>/pred_val.json. Runs in .venv-yolo:
   .venv-yolo/bin/python bench/review_b/yolo_val.py                     # YOLOv8n (prefix yolo_pretrained)
   .venv-yolo/bin/python bench/review_b/yolo_val.py yolo11_pretrained   # YOLO11n
+  .venv-yolo/bin/python bench/review_b/yolo_val.py yolopico_scratch    # YOLOv8-pico (scratch only)
 """
 import json
 import sys

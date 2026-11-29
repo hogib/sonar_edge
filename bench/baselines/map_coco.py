@@ -29,7 +29,7 @@ def det(base, s):
 
 models = {"Det-S": [det("small_360", s) for s in range(3)], "Det-W": [det("small_wide_360", s) for s in range(3)]}
 for fam in ["yolo_pretrained", "ssdlite_pretrained", "nanodet_pretrained", "yolo_scratch", "ssdlite_scratch", "nanodet_scratch",
-            "yolo11_pretrained", "yolo11_scratch"]:
+            "yolo11_pretrained", "yolo11_scratch", "yolopico_scratch"]:
     models[fam] = [f"bl_{fam}_s{s}" for s in range(3)]
 
 out = {"iou_thresholds": THR, "models": {}}

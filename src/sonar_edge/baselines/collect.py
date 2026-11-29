@@ -30,7 +30,8 @@ SERVER = "server@100.123.239.75:Projeler/oguz/sonar_edge"
 FAMILIES = {"ssdlite_pretrained": "ssdlite", "ssdlite_scratch": "ssdlite_scratch",
             "yolo_pretrained": "yolo_pretrained", "yolo_scratch": "yolo_scratch",
             "nanodet_pretrained": "nanodet_pretrained", "nanodet_scratch": "nanodet_scratch",
-            "yolo11_pretrained": "yolo11_pretrained", "yolo11_scratch": "yolo11_scratch"}
+            "yolo11_pretrained": "yolo11_pretrained", "yolo11_scratch": "yolo11_scratch",
+            "yolopico_scratch": "yolopico_scratch"}
 
 
 def run(family, seed, k):
@@ -42,7 +43,7 @@ def complete_seeds(family):
 
 
 def cmd_pull(args):
-    for pat in ("yolo_*", "yolo11_*", "nanodet_*", "ssdlite_scratch_*"):
+    for pat in ("yolo_*", "yolo11_*", "yolopico_*", "nanodet_*", "ssdlite_scratch_*"):
         subprocess.run(["rsync", "-a", "--include", pat + "/", "--include", pat + "/pred_test.json",
                         "--include", pat + "/results.json", "--include", pat + "/info.json", "--include", pat + "/results.csv",
                         "--include", pat + "/best.pt", "--include", pat + "/weights/", "--include", pat + "/weights/best.pt",

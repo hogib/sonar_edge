@@ -7,13 +7,15 @@ Settings: imgsz 384 (training letterboxed square with Ultralytics' default augme
 incl. mosaic; inference letterboxed rectangular, i.e. 256x384 for the 320x480 frame,
 the size used for every baseline), batch 16, Ultralytics' default optimiser
 schedule. Initialisation: COCO-pretrained <model>.pt (--init pretrained) or the model
-yaml (--init scratch); --model yolov8n (default) or yolo11n. Model selection: Ultralytics' best.pt (fitness on the
+yaml (--init scratch); --model yolov8n (default), yolo11n, or yolov8pico (YOLOv8 scaled to
+Det-S's compute, yolov8pico.yaml next to this file; scratch only). Model selection: Ultralytics' best.pt (fitness on the
 validation fold). Test predictions: conf 0.001, NMS IoU 0.7, max 100 per image, boxes
 in native pixels -> runs/yolo_<init>_s<seed>_f<k>/pred_test.json, the format of
 sonar_edge.baselines.adapters.
 
   .venv-yolo/bin/python src/sonar_edge/baselines/yolo_run.py --init pretrained --epochs 60 --seeds 0 1 2
   .venv-yolo/bin/python src/sonar_edge/baselines/yolo_run.py --model yolo11n --prefix yolo11 --init pretrained --epochs 60
+  .venv-yolo/bin/python src/sonar_edge/baselines/yolo_run.py --model yolov8pico --prefix yolopico --init scratch --epochs 150
 """
 
 import argparse
@@ -27,7 +29,7 @@ DATA = ROOT / "data" / "baselines"
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default="yolov8n", choices=["yolov8n", "yolo11n"])
+    ap.add_argument("--model", default="yolov8n", choices=["yolov8n", "yolo11n", "yolov8pico"])
     ap.add_argument("--init", choices=["pretrained", "scratch"], required=True)
     ap.add_argument("--epochs", type=int, required=True)
     ap.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2])
@@ -37,6 +39,8 @@ def main():
     ap.add_argument("--data-subdir", default="yolo", help="fold lists under data/baselines/ (yolo_random: leakage run)")
     ap.add_argument("--prefix", default="yolo", help="run name prefix (rand_yolo: leakage run)")
     args = ap.parse_args()
+    if args.model == "yolov8pico" and args.init == "pretrained":
+        ap.error("yolov8pico has no pretrained weights; use --init scratch")
     from ultralytics import YOLO
 
     wdir = ROOT / "weights"
@@ -49,7 +53,8 @@ def main():
                 print(f"skip {name} (done)", flush=True)
                 continue
             t0 = time.time()
-            init = str(wdir / f"{args.model}.pt") if args.init == "pretrained" else f"{args.model}.yaml"
+            init = (str(wdir / f"{args.model}.pt") if args.init == "pretrained" else
+                    str(Path(__file__).with_name("yolov8pico.yaml")) if args.model == "yolov8pico" else f"{args.model}.yaml")
             model = YOLO(init)
             model.train(data=str(DATA / args.data_subdir / f"fold{k}.yaml"), imgsz=384, epochs=args.epochs, batch=args.batch,
                         seed=seed, deterministic=True, workers=args.workers, device=0, project=str(ROOT / "runs"),

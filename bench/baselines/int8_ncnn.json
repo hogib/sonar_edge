@@ -235,6 +235,44 @@
     "mcnn_acc": 0.759377211606511,
     "mcnn_f1": 0.7493965178495487
    }
+  },
+  "yolopico": {
+   "pytorch": {
+    "map_pooled": 0.5563986798426385,
+    "map_per_fold": [
+     0.6287718336518341,
+     0.7400500350023753,
+     0.5020497401075737,
+     0.4269293409872873,
+     0.6756469642204026
+    ],
+    "mcnn_acc": 0.7147912243453645,
+    "mcnn_f1": 0.6403529411745793
+   },
+   "fp32": {
+    "map_pooled": 0.5562911475115457,
+    "map_per_fold": [
+     0.6287879799451539,
+     0.74001852966719,
+     0.5018138770877782,
+     0.4270531450585061,
+     0.6756952856390248
+    ],
+    "mcnn_acc": 0.7151450813871196,
+    "mcnn_f1": 0.6405843255346484
+   },
+   "int8": {
+    "map_pooled": 0.5387359300501809,
+    "map_per_fold": [
+     0.6077297823784712,
+     0.7544686239634996,
+     0.48504452091856187,
+     0.4055067432817731,
+     0.6629601403878431
+    ],
+    "mcnn_acc": 0.7087756546355273,
+    "mcnn_f1": 0.6337861658012159
+   }
   }
  },
  "latency_ms": {
@@ -328,6 +366,23 @@
    "pi2_int8kl_t4": 351.9,
    "rss_pi2_int8kl": "53392 kB",
    "rss_pi4_ort_fp32": "93940 kB"
+  },
+  "yolopico": {
+   "pi4_ort_fp32_t1": 43.4,
+   "pi4_ort_fp32_t4": 20.4,
+   "rss_pi4_ort_fp32": "68984 kB",
+   "pi4_fp32_t1": 29.1,
+   "pi4_fp32_t4": 20.1,
+   "rss_pi4_fp32": "49128 kB",
+   "pi4_int8_t1": 27.5,
+   "pi4_int8_t4": 19.7,
+   "rss_pi4_int8": "47988 kB",
+   "pi2_fp32_t1": 204.1,
+   "pi2_fp32_t4": 106.1,
+   "rss_pi2_fp32": "40544 kB",
+   "pi2_int8_t1": 215.4,
+   "pi2_int8_t4": 131.2,
+   "rss_pi2_int8": "39704 kB"
   }
  },
  "meta": {
@@ -344,7 +399,8 @@
   "pi2_fp32": "from pi_latency_raw_pi2_ncnn.json (earlier run, fp16-stored weights, fp32 arithmetic)",
   "throttling": "Pi 4 46.7->56.0 C, Pi 2 40.1->45.5 C, both 0x0",
   "nanodet": "fold-0 seed-0 NanoDet-Plus-m, ONNX via pi_latency.export_nanodet (NanoDet's ONNX forward, aux head excluded; 1,171,152 params, 419.2 M MACs); pnnx fp16=0; calibration mean=[103.53,116.28,123.675] norm=1/[57.375,57.12,58.395] on the same 64 frames as SSDLite; latency of both the percentile (int8) and KL (int8kl) tables timed. Run 2026-11-22: {\"pi4\": {\"board\": \"Raspberry Pi 4 Model B 4 GB, no fan\", \"throttled\": \"0x0 before and after\", \"temp_c\": [46.7, 53.5], \"date\": \"2026-11-22\"}, \"pi2\": {\"board\": \"Raspberry Pi 2 Model B rev 1.1\", \"throttled\": \"0x0 before and after\", \"temp_c\": [39.0, 43.3], \"date\": \"2026-11-22\"}}",
-  "yolo11n": "fold-0 seed-0 pretrained YOLO11n (Ultralytics 8.4.216), ONNX at imgsz (384,256) opset 17 no NMS (bench/baselines/yolo11_prep.py); 2,607,313 params, 766.6 M MACs per 256x384 frame (macs.py); pnnx 20261020 fp16=0; int8 = percentile, int8kl = KL; calibration as the others; timing pi_latency.py (10 warm-up + 3x50). Run 2026-11-29: Pi 4 47.2->66.7 C max, Pi 2 37.9->51.9 C max, throttled 0x0 throughout (watchdog log every 10 s, bench/baselines/yolo11/templog_*.txt). Pi 2 reached by Tailscale IP 100.117.48.125 (host now named mousej)."
+  "yolo11n": "fold-0 seed-0 pretrained YOLO11n (Ultralytics 8.4.216), ONNX at imgsz (384,256) opset 17 no NMS (bench/baselines/yolo11_prep.py); 2,607,313 params, 766.6 M MACs per 256x384 frame (macs.py); pnnx 20261020 fp16=0; int8 = percentile, int8kl = KL; calibration as the others; timing pi_latency.py (10 warm-up + 3x50). Run 2026-11-29: Pi 4 47.2->66.7 C max, Pi 2 37.9->51.9 C max, throttled 0x0 throughout (watchdog log every 10 s, bench/baselines/yolo11/templog_*.txt). Pi 2 reached by Tailscale IP 100.117.48.125 (host now named mousej).",
+  "yolopico": "YOLOv8-pico (src/sonar_edge/baselines/yolov8pico.yaml: YOLOv8 depth 0.33, width 0.0625, reg_max 8; 230,625 params, 89.1 M MACs per 256x384 frame), fold-0 seed-0 scratch checkpoint; Ultralytics ONNX export at (384, 256) with DFL decoding, no NMS (bench/baselines/yolopico_prep.py); pnnx fp16=0; int8 = percentile table on the 64 calibration frames of each fold. Run 2026-11-29: Pi 4 21:17-21:20, 48.7-52.1 C at block boundaries, max 58.9 C; Pi 2 21:20-21:24, max 45.5 C; throttled 0x0 throughout (templogs in bench/baselines/yolopico/)."
  },
  "mcnn_per_crop": {
   "model": "runs/mcnn_cv_s0_f0/mcnn.onnx (same file as M7's ORT benchmark), pnnx inputshape=[1,1,305,305] fp16=0",
