@@ -1,18 +1,21 @@
 """Validation-fold predictions of the trained YOLOv8n runs (inference only), same decoder settings as
 yolo_run.py's test predictions (imgsz 384, conf 0.001, NMS IoU 0.7, max 100), native pixels ->
-runs/yolo_pretrained_s<seed>_f<k>/pred_val.json. Runs in .venv-yolo:
-  .venv-yolo/bin/python bench/review_b/yolo_val.py
+runs/<prefix>_s<seed>_f<k>/pred_val.json. Runs in .venv-yolo:
+  .venv-yolo/bin/python bench/review_b/yolo_val.py                     # YOLOv8n (prefix yolo_pretrained)
+  .venv-yolo/bin/python bench/review_b/yolo_val.py yolo11_pretrained   # YOLO11n
 """
 import json
+import sys
 from pathlib import Path
 
 from ultralytics import YOLO
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "baselines" / "yolo"
+PREFIX = sys.argv[1] if len(sys.argv) > 1 else "yolo_pretrained"
 for seed in (0, 1, 2):
     for k in range(5):
-        run = ROOT / "runs" / f"yolo_pretrained_s{seed}_f{k}"
+        run = ROOT / "runs" / f"{PREFIX}_s{seed}_f{k}"
         if (run / "pred_val.json").exists():
             continue
         model = YOLO(str(run / "weights" / "best.pt"))

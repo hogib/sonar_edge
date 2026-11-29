@@ -38,8 +38,9 @@ from ..data import class_names, load_frames
 from ..split import load_split
 
 ROOT = Path(__file__).resolve().parents[3]
-SHAPES = {"ssdlite": (3, 384, 256), "yolov8n": (3, 384, 256), "nanodet": (3, 384, 256), "dets": (1, 360, 240)}
-SCALES = {"ssdlite": 1.25, "yolov8n": 1.25, "nanodet": 1.25, "dets": 4 / 3}
+SHAPES = {"ssdlite": (3, 384, 256), "yolov8n": (3, 384, 256), "nanodet": (3, 384, 256), "dets": (1, 360, 240),
+          "yolo11n": (3, 384, 256)}
+SCALES = {"ssdlite": 1.25, "yolov8n": 1.25, "nanodet": 1.25, "dets": 4 / 3, "yolo11n": 1.25}
 # NanoDet normalises outside its graph (nanodet_run.to_input): (x * 255 - mean) / std per channel
 NANO_MEAN = (103.53, 116.28, 123.675)
 NANO_STD = (57.375, 57.12, 58.395)
@@ -55,12 +56,12 @@ class Inputs:
 
     def __init__(self, model, frames, classes, work):
         self.model, self.frames, self.classes = model, frames, classes
-        if model == "yolov8n":
+        if model in ("yolov8n", "yolo11n"):  # Ultralytics LetterBox inputs (same graph input and decoder)
             z = np.load(Path(work) / "yolo_inputs.npz")
             self.yolo = dict(zip(z["idx"].tolist(), z["img"]))
 
     def get(self, fs):
-        if self.model == "yolov8n":
+        if self.model in ("yolov8n", "yolo11n"):
             return [self.yolo[f.index] for f in fs]
         from ..dataset import FrameDataset
         ds = FrameDataset(fs, self.classes, 8, SCALES[self.model], train=False)
@@ -248,10 +249,11 @@ def cmd_eval(args):
     classes = class_names(frames)
     work = Path(args.work)
     out = {}
-    fam = {"ssdlite": "ssdlite_pretrained", "yolov8n": "yolo_pretrained", "nanodet": "nanodet_pretrained"}
+    fam = {"ssdlite": "ssdlite_pretrained", "yolov8n": "yolo_pretrained", "nanodet": "nanodet_pretrained",
+           "yolo11n": "yolo11_pretrained"}
     for model in args.models:
         inp = Inputs(model, frames, classes, work)
-        post = {"ssdlite": lambda: SSDPost(len(classes)), "yolov8n": lambda: yolo_post,
+        post = {"ssdlite": lambda: SSDPost(len(classes)), "yolov8n": lambda: yolo_post, "yolo11n": lambda: yolo_post,
                 "nanodet": lambda: (lambda o: nanodet_post(o, len(classes)))}[model]()
         res = {}
         ref = [load_pred(run_dir(fam[model], 0, k) / "pred_test.json") for k in range(5)]
