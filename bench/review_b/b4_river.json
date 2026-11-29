@@ -1,0 +1,204 @@
+{
+ "model": "Det-S (small360), C pipeline, p >= 0.3",
+ "recordings": 28,
+ "non_control": {
+  "frames": 4446,
+  "frames_with_det": 1137,
+  "dets": 1437.4300000000003,
+  "frac_frames_with_det": 0.25573549257759787,
+  "dets_per_frame": 0.3233085919928026,
+  "dets_per_frame_by_class": {
+   "Chain": 0.23048020692757537,
+   "Wall": 0.07852699055330634,
+   "Can": 0.01075663517768781,
+   "Tire": 0.002228969860548808,
+   "Propeller": 0.0008771929824561404,
+   "Bottle": 0.0002192982456140351,
+   "Hook": 0.0002192982456140351
+  }
+ },
+ "control": {
+  "frames": 334,
+  "frames_with_det": 133,
+  "dets": 188.944,
+  "frac_frames_with_det": 0.39820359281437123,
+  "dets_per_frame": 0.5657005988023952,
+  "recordings": [
+   "2021-04-16_025047_Weight_control",
+   "2021-04-16_041904_PinAlone_Control"
+  ]
+ },
+ "per_recording": [
+  {
+   "recording": "2021-04-16_023917_PlasticContainer",
+   "frames": 195,
+   "frames_with_det": 195,
+   "dets_per_frame": 1.2349999999999999
+  },
+  {
+   "recording": "2021-04-16_024146_PlasticContainer2",
+   "frames": 195,
+   "frames_with_det": 111,
+   "dets_per_frame": 0.9079999999999999
+  },
+  {
+   "recording": "2021-04-16_024800_PlasticContainer3",
+   "frames": 66,
+   "frames_with_det": 1,
+   "dets_per_frame": 0.015
+  },
+  {
+   "recording": "2021-04-16_025047_Weight_control",
+   "frames": 138,
+   "frames_with_det": 0,
+   "dets_per_frame": 0
+  },
+  {
+   "recording": "2021-04-16_025439_HalfPlasticContainer",
+   "frames": 197,
+   "frames_with_det": 2,
+   "dets_per_frame": 0.01
+  },
+  {
+   "recording": "2021-04-16_030900_SideSmaller",
+   "frames": 182,
+   "frames_with_det": 21,
+   "dets_per_frame": 0.126
+  },
+  {
+   "recording": "2021-04-16_031641_SideHalf",
+   "frames": 184,
+   "frames_with_det": 11,
+   "dets_per_frame": 0.06
+  },
+  {
+   "recording": "2021-04-16_032137_Piece1",
+   "frames": 200,
+   "frames_with_det": 199,
+   "dets_per_frame": 1.0
+  },
+  {
+   "recording": "2021-04-16_032433_Piece1_2",
+   "frames": 195,
+   "frames_with_det": 49,
+   "dets_per_frame": 0.256
+  },
+  {
+   "recording": "2021-04-16_033017_Piece2",
+   "frames": 166,
+   "frames_with_det": 42,
+   "dets_per_frame": 0.253
+  },
+  {
+   "recording": "2021-04-16_033506_Piece3",
+   "frames": 179,
+   "frames_with_det": 26,
+   "dets_per_frame": 0.14600000000000002
+  },
+  {
+   "recording": "2021-04-16_033922_Piece5",
+   "frames": 179,
+   "frames_with_det": 2,
+   "dets_per_frame": 0.011
+  },
+  {
+   "recording": "2021-04-16_034415_Piece6",
+   "frames": 154,
+   "frames_with_det": 1,
+   "dets_per_frame": 0.006
+  },
+  {
+   "recording": "2021-04-16_034806_Piece7",
+   "frames": 186,
+   "frames_with_det": 13,
+   "dets_per_frame": 0.075
+  },
+  {
+   "recording": "2021-04-16_035100_Rim",
+   "frames": 153,
+   "frames_with_det": 4,
+   "dets_per_frame": 0.026
+  },
+  {
+   "recording": "2021-04-16_035403_Cup",
+   "frames": 194,
+   "frames_with_det": 17,
+   "dets_per_frame": 0.087
+  },
+  {
+   "recording": "2021-04-16_035800_HalfCup",
+   "frames": 183,
+   "frames_with_det": 39,
+   "dets_per_frame": 0.218
+  },
+  {
+   "recording": "2021-04-16_040226_QuarterCup",
+   "frames": 160,
+   "frames_with_det": 64,
+   "dets_per_frame": 0.45
+  },
+  {
+   "recording": "2021-04-16_040639_Piece2_Cup",
+   "frames": 185,
+   "frames_with_det": 49,
+   "dets_per_frame": 0.314
+  },
+  {
+   "recording": "2021-04-16_041233_Piece4_Cup",
+   "frames": 120,
+   "frames_with_det": 115,
+   "dets_per_frame": 1.458
+  },
+  {
+   "recording": "2021-04-16_041432_Piece4_Cup_2",
+   "frames": 182,
+   "frames_with_det": 176,
+   "dets_per_frame": 1.549
+  },
+  {
+   "recording": "2021-04-16_041904_PinAlone_Control",
+   "frames": 196,
+   "frames_with_det": 133,
+   "dets_per_frame": 0.964
+  },
+  {
+   "recording": "2021-04-19_122217_SideContainer",
+   "frames": 180,
+   "frames_with_det": 0,
+   "dets_per_frame": 0
+  },
+  {
+   "recording": "2021-04-19_123042_cup",
+   "frames": 195,
+   "frames_with_det": 0,
+   "dets_per_frame": 0
+  },
+  {
+   "recording": "2021-04-19_132538_vegContainer",
+   "frames": 159,
+   "frames_with_det": 0,
+   "dets_per_frame": 0
+  },
+  {
+   "recording": "2021-04-19_132650_golfball",
+   "frames": 166,
+   "frames_with_det": 0,
+   "dets_per_frame": 0
+  },
+  {
+   "recording": "2021-04-19_132948_smallplasticcup",
+   "frames": 143,
+   "frames_with_det": 0,
+   "dets_per_frame": 0
+  },
+  {
+   "recording": "2021-04-19_133118_kwarkbak",
+   "frames": 148,
+   "frames_with_det": 0,
+   "dets_per_frame": 0
+  }
+ ],
+ "recordings_with_det_in_over_half_of_frames": 6,
+ "recordings_without_any_det": 7,
+ "note": "aggregates at p >= 0.3 only; per-detection scores were not saved, so score bands need a rerun"
+}
