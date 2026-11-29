@@ -1,0 +1,80 @@
+{
+ "strict": {
+  "n_scenes": 191,
+  "single_frame_scenes": 118,
+  "largest_scene": 201,
+  "fold_sizes": [
+   439,
+   388,
+   383,
+   230,
+   428
+  ],
+  "median_train_sim": 0.9488574266433716,
+  "share_train_sim_gt_0.95": 0.4919700214132762
+ },
+ "loose": {
+  "n_scenes": 160,
+  "single_frame_scenes": 101,
+  "largest_scene": 217,
+  "fold_sizes": [
+   442,
+   378,
+   376,
+   420,
+   252
+  ],
+  "median_train_sim": 0.948116272687912,
+  "share_train_sim_gt_0.95": 0.48822269807280516
+ },
+ "threshold_scan": {
+  "1.0": {
+   "scenes": 191,
+   "single": 118,
+   "largest": 201,
+   "fold_sizes": [
+    439,
+    388,
+    383,
+    230,
+    428
+   ]
+  },
+  "0.75": {
+   "scenes": 181,
+   "single": 112,
+   "largest": 201,
+   "fold_sizes": [
+    442,
+    394,
+    372,
+    231,
+    429
+   ]
+  },
+  "0.6": {
+   "scenes": 160,
+   "single": 101,
+   "largest": 217,
+   "fold_sizes": [
+    442,
+    378,
+    376,
+    420,
+    252
+   ]
+  },
+  "0.5": {
+   "scenes": 105,
+   "single": 79,
+   "largest": 996,
+   "fold_sizes": [
+    996,
+    272,
+    263,
+    274,
+    63
+   ]
+  }
+ }
+}
