@@ -93,22 +93,54 @@ def cmd_train(args):
           f"{sum(p.numel() for p in model.parameters()):,} params, "
           f"{macs(model, ds['train'].h, ds['train'].w) / 1e6:.1f}M MACs/frame, stride {model.stride}, "
           f"train/val/test {len(ds['train'])}/{len(ds['val'])}/{len(ds['test'])}, device {device}")
-    dl = DataLoader(ds["train"], args.bs, shuffle=True, num_workers=0, drop_last=True)
+    # M11 (docs/M11-accuracy-plan.md), all opt-in: C1 --ema, C2 --copy-paste/--rfs, C3 --distill-teacher, C4 --box-loss ttf
+    m11 = {k: v for k, v in (("ema", args.ema), ("copy_paste", args.copy_paste), ("rfs", args.rfs),
+                             ("distill_teacher", args.distill_teacher), ("box_loss", args.box_loss)) if v and v != "l1"}
+    if m11:
+        from .m11 import EMA, CopyPaste, RepeatFactorSampler, distill_loss, load_teacher, ttf_box_loss
+        print(f"M11 options: {m11}", flush=True)
+    if args.copy_paste:
+        ds["train"].paster = CopyPaste(ds["train"])
+        print(f"copy-paste: {len(ds['train'].paster.objs)} objects from the training frames", flush=True)
+    if args.box_loss == "ttf":
+        ds["train"].ttf = True
+    sampler = RepeatFactorSampler(ds["train"].frames, classes, args.epochs, args.seed) if args.rfs else None
+    if sampler is not None:
+        dl = DataLoader(ds["train"], args.bs, sampler=sampler, num_workers=0, drop_last=True)
+        total_steps = sampler.steps(args.bs)
+        print(f"repeat-factor sampling: {np.mean(sampler.factors > 1):.1%} of frames repeated, "
+              f"{total_steps} steps", flush=True)
+    else:
+        dl = DataLoader(ds["train"], args.bs, shuffle=True, num_workers=0, drop_last=True)
+        total_steps = args.epochs * len(dl)
+    teacher = load_teacher(args.distill_teacher, args.test_fold, args.scale, device) if args.distill_teacher else None
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=1e-4)
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, args.lr, total_steps=args.epochs * len(dl), pct_start=0.1)
+    sched = torch.optim.lr_scheduler.OneCycleLR(opt, args.lr, total_steps=total_steps, pct_start=0.1)
+    ema = EMA(model) if args.ema else None
     # class weights of the segmentation cross-entropy: background down-weighted (it is ~95% of the pixels)
     seg_w = torch.ones(len(classes) + 1, device=device)
     seg_w[0] = args.seg_bg_w
     best, log = -1.0, []
     for ep in range(args.epochs):
         model.train()
+        if sampler is not None:
+            sampler.epoch = ep
         t0, tot = time.time(), np.zeros(4)
         for batch in dl:
             b = {k: v.to(device) for k, v in batch.items() if k != "index"}
             o = model(b["image"])
             heat, size, off = model.split(o)
             l_heat = focal_loss(heat, b["heat"])
-            l_size = reg_l1(size, b["ind"], b["size"], b["mask"])
+            extra = []
+            if args.box_loss == "ttf":
+                l_size, l_giou = ttf_box_loss(size, off, b["ind"], b["size"], b["off"], b["mask"], b["rad"])
+                extra.append(1.0 * l_giou)
+            else:
+                l_size = reg_l1(size, b["ind"], b["size"], b["mask"])
+            if teacher is not None:
+                with torch.no_grad():
+                    t_heat, t_size, _ = teacher.split(teacher(b["image"]))
+                extra.append(distill_loss(heat, size, t_heat, t_size, b["ind"], b["mask"]))
             l_off = reg_l1(off, b["ind"], b["off"], b["mask"])
             if args.seg:
                 sl = model.split_seg(o)
@@ -118,26 +150,32 @@ def cmd_train(args):
             else:
                 l_seg = torch.zeros((), device=device)
             loss = l_heat + 0.1 * l_size + l_off + args.seg_w * l_seg
+            for e in extra:
+                loss = loss + e
             opt.zero_grad()
             loss.backward()
             opt.step()
             sched.step()
+            if ema is not None:
+                ema.update(model)
             tot += (l_heat.item(), l_size.item(), l_off.item(), l_seg.item())
         tot /= len(dl)
         if ep == 0 and device == "cuda":
             print(f"peak CUDA memory allocated {torch.cuda.max_memory_allocated() / 2**20:.0f} MiB, "
                   f"reserved {torch.cuda.max_memory_reserved() / 2**20:.0f} MiB", flush=True)
-        aps, m, _ = run_eval(model, ds["val"], device, classes)
-        miou = float(np.nanmean(seg_iou(seg_confusion(model, ds["val"], device)))) if args.seg else None
+        em = ema.module if ema is not None else model  # C1: validation and checkpoint use the EMA weights
+        aps, m, _ = run_eval(em, ds["val"], device, classes)
+        miou = float(np.nanmean(seg_iou(seg_confusion(em, ds["val"], device)))) if args.seg else None
         log.append({"epoch": ep + 1, "loss_heat": tot[0], "loss_size": tot[1], "loss_off": tot[2],
                     "loss_seg": tot[3], "val_map": m, "val_miou": miou})
         flag = ""
         if m > best:
             best = m
-            torch.save({"model": model.state_dict(), "config": args.config, "scale": args.scale, "seg": args.seg,
+            torch.save({"model": em.state_dict(), "config": args.config, "scale": args.scale, "seg": args.seg,
                         "polar": args.polar, "polar_beams": args.polar_beams if args.polar else None,
                         "seg_up": model.seg_up,
-                        "classes": classes, "epoch": ep + 1, "val_map": m}, out / "best.pt")
+                        "classes": classes, "epoch": ep + 1, "val_map": m} | ({"m11": m11} if m11 else {}),
+                       out / "best.pt")
             flag = " *"
         segtxt = f" seg {tot[3]:.3f} val mIoU {100 * miou:5.1f}" if args.seg else ""
         print(f"ep {ep + 1:3d}  heat {tot[0]:.3f} size {tot[1]:.3f} off {tot[2]:.3f}{segtxt}  "
@@ -301,6 +339,11 @@ def main():
     t.add_argument("--polar", action="store_true", help="train on back-projected polar frames (polar_data.py)")
     t.add_argument("--polar-beams", type=int, default=128, help="beam columns of the polar input (128 = ARIS 3000)")
     t.add_argument("--gpu-mem-frac", type=float, default=0.0, help="cap this process's share of GPU memory (0 = no cap)")
+    t.add_argument("--ema", action="store_true", help="M11 C1: EMA of weights (decay 0.999, warm-up), used for val/test/checkpoint")
+    t.add_argument("--copy-paste", action="store_true", help="M11 C2: paste 1-2 mask-cut objects from other training frames (p 0.5)")
+    t.add_argument("--rfs", action="store_true", help="M11 C2: LVIS repeat-factor sampling of the training frames (t 0.1)")
+    t.add_argument("--distill-teacher", default="", help="M11 C3: teacher run prefix, e.g. small_wide_360_cv (uses runs/<prefix>_f<test-fold>/best.pt)")
+    t.add_argument("--box-loss", choices=["l1", "ttf"], default="l1", help="M11 C4: ttf = Gaussian-weighted size L1 + GIoU over the object's Gaussian")
     t.add_argument("--out", default="runs/dev")
     folds(t)
     t.set_defaults(func=cmd_train)

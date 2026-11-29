@@ -29,6 +29,8 @@ class FrameDataset(Dataset):
         self.masks = np.stack([f.load_mask() for f in frames]) if seg else None  # N,H,W uint8 labels
         self.h, self.w = int(round(FRAME_H / scale)), int(round(FRAME_W / scale))  # 480x320 / scale
         self.gh, self.gw = self.h // stride, self.w // stride
+        self.paster = None  # M11 C2: m11.CopyPaste, set by train.py for the training split
+        self.ttf = False  # M11 C4: also return the heatmap radius of each object ("rad")
 
     def __len__(self):
         return len(self.frames)
@@ -42,19 +44,22 @@ class FrameDataset(Dataset):
             img = np.asarray(Image.fromarray(img).resize((self.w, self.h), Image.BOX))
         return img.astype(np.float32) / 255.0
 
-    def seg_mask(self, i):
+    def seg_mask(self, i, m=None):
         """Label map at working scale (nearest), HxW uint8; 0 = background, c+1 = class c."""
-        m = self.masks[i]
+        m = self.masks[i] if m is None else m
         if self.scale != 1:
             m = np.asarray(Image.fromarray(m).resize((self.w, self.h), Image.NEAREST))
         return m
 
     def __getitem__(self, i):
         f = self.frames[i]
-        img = self._prep(self.images[i])
-        seg = self.seg_mask(i) if self.seg else None
+        raw, fboxes, rawmask = self.images[i], f.boxes, None
+        if self.train and self.paster is not None:  # M11 C2, on the raw frame before other augmentation
+            raw, fboxes, rawmask = self.paster(i, raw, fboxes, self.rng, self.masks[i] if self.seg else None)
+        img = self._prep(raw)
+        seg = self.seg_mask(i, rawmask) if self.seg else None
         boxes = [(self.cidx[b.cls], b.x / self.scale, b.y / self.scale,
-                  (b.x + b.w) / self.scale, (b.y + b.h) / self.scale) for b in f.boxes]
+                  (b.x + b.w) / self.scale, (b.y + b.h) / self.scale) for b in fboxes]
         if self.train:
             if self.rng.random() < 0.5:
                 img = img[:, ::-1]
@@ -78,6 +83,10 @@ class FrameDataset(Dataset):
         img = np.ascontiguousarray(img, np.float32)
         heat, ind, size, off, mask = make_targets(boxes, self.n_classes, self.gh, self.gw, self.stride, self.max_objs)
         item = {}
+        if self.ttf:
+            from .m11 import object_radii
+
+            item["rad"] = torch.from_numpy(object_radii(boxes, self.stride, self.max_objs))
         if seg is not None:  # per-cell label: the label at the cell centre (on the seg_up-times finer grid)
             st = self.stride // self.seg_up
             ys = np.arange(self.gh * self.seg_up) * st + st // 2
