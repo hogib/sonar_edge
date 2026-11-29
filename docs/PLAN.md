@@ -51,6 +51,7 @@ reference); 5-fold CV done (M1 §6): `small` 49.4 float / 49.7 int8 pooled mAP a
 | M4 | Pipeline CLI (Linux) | PNG frame in -> detections out; batch mode over the test split reproduces Python mAP exactly |
 | M5 | Benchmark | Latency, peak RAM, binary size, energy per frame on laptop and Pi; compared with the paper's MCNN crop-classifier cost |
 | M6 | Report | Extends the sonar_cnn PDF with deployment results |
+| M11 | Accuracy round (2026-11-29) | Seven Det-S refinements against the shipped model under a pre-registered, per-fold nested selection on validation folds only (docs/M11-accuracy-plan.md, `select_m11.py`); every candidate's test results reported; the deployed model re-exported and re-measured on the Pis if it changes |
 
 ## Compute budget
 
