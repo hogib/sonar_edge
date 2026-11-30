@@ -58,7 +58,7 @@ MODELS = {
 def run_scale(run):
     """Working scale of a run's prediction files: Det-S/Det-W predict at their input scale (4/3);
     the reference detectors' files are in native pixels (adapters format) whatever best.pt stores."""
-    if run.startswith(("yolo", "ssdlite", "nanodet")):
+    if run.removeprefix("loose_").startswith(("yolo", "ssdlite", "nanodet")):
         return 1.0
     return float(torch.load(ROOT / "runs" / run / "best.pt", map_location="cpu", weights_only=False)["scale"])
 
