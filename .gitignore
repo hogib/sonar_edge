@@ -33,3 +33,4 @@ paper/
 bench/baselines/onnx/
 bench/baselines/logs/server/yolo_*.log
 bench/leakage/logs/rand_yolo_pretrained.log
+bench/jetson/fp16check/
