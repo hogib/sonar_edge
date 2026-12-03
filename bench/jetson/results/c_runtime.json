@@ -1,0 +1,165 @@
+{
+ "board": {
+  "nvpmodel": "NV Power Mode: MAXN 0",
+  "temps": {
+   "PLL-therm": 33.0,
+   "CPU-therm": 34.0,
+   "GPU-therm": 34.5,
+   "AO-therm": 43.0
+  },
+  "clocks": {
+   "cpu_khz": [
+    1479000,
+    1479000,
+    1479000,
+    1479000
+   ],
+   "gpu_hz": 921600000
+  },
+  "time": "2026-12-03T23:23:31"
+ },
+ "cflags": "-std=c11 -O2 -Wall -Wextra -Werror -pedantic -mcpu=cortex-a57",
+ "gcc": "gcc (Ubuntu/Linaro 7.5.0-3ubuntu1~18.04) 7.5.0",
+ "small_360_cv_f0": {
+  "build": "ok",
+  "golden": "golden test passed: C head map is bit-identical to Python for 3 frames",
+  "identical_to_pi4": true,
+  "latency_ms": [
+   27.69,
+   28.12,
+   28.07
+  ],
+  "latency_power": {
+   "samples": 401,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3173.2418952618455,
+    "POM_5V_GPU": 165.00997506234415,
+    "POM_5V_CPU": 1376.6708229426433
+   },
+   "max_temp_c": {
+    "PLL": 35.0,
+    "CPU": 37.0,
+    "GPU": 36.5,
+    "AO": 45.0,
+    "thermal": 36.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "latency_attempt": 1,
+  "four": {
+   "per_proc_ms": [
+    29.06,
+    29.16,
+    28.57,
+    30.39
+   ],
+   "frames_per_s": 130.95456547033194
+  },
+  "four_power": {
+   "samples": 119,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 5609.756302521008,
+    "POM_5V_GPU": 163.2016806722689,
+    "POM_5V_CPU": 3714.4201680672268
+   },
+   "max_temp_c": {
+    "PLL": 37.5,
+    "CPU": 40.5,
+    "GPU": 38.0,
+    "AO": 47.0,
+    "thermal": 38.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "four_attempt": 1,
+  "peak_mem": {
+   "VmHWM": "1916 kB",
+   "VmRSS": "1916 kB"
+  }
+ },
+ "small_wide_360_cv_f0": {
+  "build": "ok",
+  "golden": "golden test passed: C head map is bit-identical to Python for 3 frames",
+  "identical_to_pi4": true,
+  "latency_ms": [
+   69.09,
+   69.02,
+   68.64
+  ],
+  "latency_power": {
+   "samples": 981,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3330.0020387359837,
+    "POM_5V_GPU": 175.78389398572884,
+    "POM_5V_CPU": 1510.5698267074413
+   },
+   "max_temp_c": {
+    "PLL": 38.5,
+    "CPU": 39.0,
+    "GPU": 39.5,
+    "AO": 48.0,
+    "thermal": 38.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "latency_attempt": 1,
+  "four": {
+   "per_proc_ms": [
+    79.56,
+    78.9,
+    79.83,
+    82.43
+   ],
+   "frames_per_s": 48.43568528882004
+  },
+  "four_power": {
+   "samples": 315,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 5700.650793650793,
+    "POM_5V_GPU": 203.5936507936508,
+    "POM_5V_CPU": 3798.063492063492
+   },
+   "max_temp_c": {
+    "PLL": 41.5,
+    "CPU": 44.5,
+    "GPU": 41.5,
+    "AO": 51.0,
+    "thermal": 42.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "four_attempt": 1,
+  "peak_mem": {
+   "VmHWM": "2232 kB",
+   "VmRSS": "2232 kB"
+  }
+ }
+}

@@ -1,0 +1,1501 @@
+{
+ "board": {
+  "nvpmodel": "NV Power Mode: MAXN 0",
+  "temps": {
+   "PLL-therm": 39.0,
+   "CPU-therm": 40.5,
+   "GPU-therm": 41.0,
+   "AO-therm": 50.0
+  },
+  "clocks": {
+   "cpu_khz": [
+    1479000,
+    1479000,
+    1479000,
+    1479000
+   ],
+   "gpu_hz": 921600000
+  },
+  "time": "2026-12-03T23:28:01"
+ },
+ "dets_int8_t1": {
+  "input": [
+   1,
+   360,
+   240
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   14.352732479999304,
+   14.358192920000192,
+   14.363393520000045
+  ],
+  "mean_ms": 14.358106306666514,
+  "median_ms": 14.344020000010005,
+  "vmhwm": "44724 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/c7/dets_c7_int8.ncnn.param",
+  "power": {
+   "samples": 112,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2488.776785714286,
+    "POM_5V_GPU": 206.83928571428572,
+    "POM_5V_CPU": 632.6428571428571
+   },
+   "max_temp_c": {
+    "PLL": 39.5,
+    "CPU": 40.5,
+    "GPU": 41.0,
+    "AO": 50.0,
+    "thermal": 40.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "dets_int8_t4": {
+  "input": [
+   1,
+   360,
+   240
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   6.1986526200007575,
+   6.212815760000012,
+   6.177773179999804
+  ],
+  "mean_ms": 6.1964138533335245,
+  "median_ms": 5.880604000026324,
+  "vmhwm": "44540 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/c7/dets_c7_int8.ncnn.param",
+  "power": {
+   "samples": 94,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2288.0,
+    "POM_5V_GPU": 207.0,
+    "POM_5V_CPU": 457.32978723404256
+   },
+   "max_temp_c": {
+    "PLL": 39.5,
+    "CPU": 39.5,
+    "GPU": 40.5,
+    "AO": 50.0,
+    "thermal": 40.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolopico_int8_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   32.678894460000265,
+   32.70247816000051,
+   32.721505759999445
+  ],
+  "mean_ms": 32.70095946000007,
+  "median_ms": 32.67966699999647,
+  "vmhwm": "50644 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/pico/yolopico_int8.ncnn.param",
+  "power": {
+   "samples": 134,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2598.007462686567,
+    "POM_5V_GPU": 206.71641791044777,
+    "POM_5V_CPU": 709.4925373134329
+   },
+   "max_temp_c": {
+    "PLL": 40.0,
+    "CPU": 40.5,
+    "GPU": 41.0,
+    "AO": 50.0,
+    "thermal": 40.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolopico_int8_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   20.41625809999914,
+   20.384937960000116,
+   20.15546279999967
+  ],
+  "mean_ms": 20.31888628666631,
+  "median_ms": 19.207218500014278,
+  "vmhwm": "49816 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/pico/yolopico_int8.ncnn.param",
+  "power": {
+   "samples": 115,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2820.904347826087,
+    "POM_5V_GPU": 206.49565217391304,
+    "POM_5V_CPU": 922.9565217391304
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 42.5,
+    "GPU": 41.5,
+    "AO": 50.5,
+    "thermal": 41.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "nanodet_int8kl_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   124.53782786000032,
+   124.58088293999936,
+   124.67744784000045
+  ],
+  "mean_ms": 124.59871954666671,
+  "median_ms": 124.57790450000061,
+  "vmhwm": "56648 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/nanodet_int8kl.ncnn.param",
+  "power": {
+   "samples": 272,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3045.676470588235,
+    "POM_5V_GPU": 206.34926470588235,
+    "POM_5V_CPU": 1088.4044117647059
+   },
+   "max_temp_c": {
+    "PLL": 40.0,
+    "CPU": 40.5,
+    "GPU": 41.0,
+    "AO": 50.5,
+    "thermal": 40.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "nanodet_int8kl_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   51.87892540000007,
+   51.60917541999993,
+   51.825058859999444
+  ],
+  "mean_ms": 51.77105322666648,
+  "median_ms": 49.621817999963014,
+  "vmhwm": "56180 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/nanodet_int8kl.ncnn.param",
+  "power": {
+   "samples": 163,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3770.3680981595094,
+    "POM_5V_GPU": 205.76073619631902,
+    "POM_5V_CPU": 1715.478527607362
+   },
+   "max_temp_c": {
+    "PLL": 41.5,
+    "CPU": 44.0,
+    "GPU": 42.0,
+    "AO": 51.5,
+    "thermal": 42.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolov8n_int8_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   157.91513438000038,
+   157.93257020000055,
+   157.87029770000004
+  ],
+  "mean_ms": 157.90600076000032,
+  "median_ms": 157.88964099999703,
+  "vmhwm": "73092 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/yolov8n_int8.ncnn.param",
+  "power": {
+   "samples": 323,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3093.495356037152,
+    "POM_5V_GPU": 206.29721362229103,
+    "POM_5V_CPU": 1110.9164086687306
+   },
+   "max_temp_c": {
+    "PLL": 40.0,
+    "CPU": 41.0,
+    "GPU": 41.5,
+    "AO": 50.5,
+    "thermal": 41.0
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolov8n_int8_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   59.1536144600002,
+   59.08829835999995,
+   58.9469940999993
+  ],
+  "mean_ms": 59.06296897333315,
+  "median_ms": 60.81824799997548,
+  "vmhwm": "73304 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/yolov8n_int8.ncnn.param",
+  "power": {
+   "samples": 174,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3872.5287356321837,
+    "POM_5V_GPU": 205.6494252873563,
+    "POM_5V_CPU": 1765.7068965517242
+   },
+   "max_temp_c": {
+    "PLL": 41.5,
+    "CPU": 44.5,
+    "GPU": 42.5,
+    "AO": 52.0,
+    "thermal": 43.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "ssdlite_int8_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0",
+   "out1"
+  ],
+  "ms": [
+   165.84279270000025,
+   166.04853172000045,
+   165.8660518599993
+  ],
+  "mean_ms": 165.91912542666668,
+  "median_ms": 166.25191849996668,
+  "vmhwm": "65268 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/ssdlite_int8.ncnn.param",
+  "power": {
+   "samples": 335,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3144.065671641791,
+    "POM_5V_GPU": 206.28059701492538,
+    "POM_5V_CPU": 1151.4865671641792
+   },
+   "max_temp_c": {
+    "PLL": 40.5,
+    "CPU": 42.0,
+    "GPU": 41.5,
+    "AO": 51.0,
+    "thermal": 41.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "ssdlite_int8_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0",
+   "out1"
+  ],
+  "ms": [
+   62.736212199999954,
+   62.635651080001935,
+   62.761904419999155
+  ],
+  "mean_ms": 62.711255900000346,
+  "median_ms": 63.776931500058254,
+  "vmhwm": "64084 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/ssdlite_int8.ncnn.param",
+  "power": {
+   "samples": 179,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3947.4022346368715,
+    "POM_5V_GPU": 205.60335195530726,
+    "POM_5V_CPU": 1838.927374301676
+   },
+   "max_temp_c": {
+    "PLL": 42.0,
+    "CPU": 44.5,
+    "GPU": 42.5,
+    "AO": 52.0,
+    "thermal": 43.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolo11n_int8_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   167.85560305999977,
+   168.1278453599998,
+   167.97629429999913
+  ],
+  "mean_ms": 167.98658090666626,
+  "median_ms": 167.99282800002402,
+  "vmhwm": "65532 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/y11/yolo11n_int8.ncnn.param",
+  "power": {
+   "samples": 338,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3118.396449704142,
+    "POM_5V_GPU": 206.27514792899407,
+    "POM_5V_CPU": 1135.1420118343194
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 42.0,
+    "GPU": 41.5,
+    "AO": 51.0,
+    "thermal": 41.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolo11n_int8_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   62.98390847999826,
+   63.66053718000103,
+   63.32777601999851
+  ],
+  "mean_ms": 63.3240738933326,
+  "median_ms": 64.63322749999634,
+  "vmhwm": "66560 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/y11/yolo11n_int8.ncnn.param",
+  "power": {
+   "samples": 180,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3943.472222222222,
+    "POM_5V_GPU": 205.5888888888889,
+    "POM_5V_CPU": 1845.9444444444443
+   },
+   "max_temp_c": {
+    "PLL": 42.5,
+    "CPU": 44.5,
+    "GPU": 42.5,
+    "AO": 52.5,
+    "thermal": 43.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "dets_fp32_t1": {
+  "input": [
+   1,
+   360,
+   240
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   20.313701960001254,
+   20.313430719997996,
+   20.31310114000007
+  ],
+  "mean_ms": 20.313411273333106,
+  "median_ms": 20.298356500006776,
+  "vmhwm": "52608 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/c7/dets_c7_fp32.ncnn.param",
+  "power": {
+   "samples": 115,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2549.8434782608697,
+    "POM_5V_GPU": 206.82608695652175,
+    "POM_5V_CPU": 646.2608695652174
+   },
+   "max_temp_c": {
+    "PLL": 40.5,
+    "CPU": 41.5,
+    "GPU": 41.5,
+    "AO": 51.0,
+    "thermal": 41.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "dets_fp32_t4": {
+  "input": [
+   1,
+   360,
+   240
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   7.569063680000454,
+   7.482854419999967,
+   7.5614237199988565
+  ],
+  "mean_ms": 7.537780606666426,
+  "median_ms": 7.128191499987224,
+  "vmhwm": "52196 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/c7/dets_c7_fp32.ncnn.param",
+  "power": {
+   "samples": 96,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2345.4895833333335,
+    "POM_5V_GPU": 206.98958333333334,
+    "POM_5V_CPU": 476.2708333333333
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 41.0,
+    "GPU": 41.5,
+    "AO": 51.5,
+    "thermal": 42.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolopico_fp32_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   33.97325295999963,
+   33.97691375999784,
+   33.99344145999976
+  ],
+  "mean_ms": 33.98120272666574,
+  "median_ms": 33.95615999994561,
+  "vmhwm": "51908 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/pico/yolopico_fp32.ncnn.param",
+  "power": {
+   "samples": 136,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2654.2867647058824,
+    "POM_5V_GPU": 206.7058823529412,
+    "POM_5V_CPU": 741.2205882352941
+   },
+   "max_temp_c": {
+    "PLL": 40.5,
+    "CPU": 41.5,
+    "GPU": 41.5,
+    "AO": 51.0,
+    "thermal": 41.0
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolopico_fp32_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   20.093582699998933,
+   19.762939340000685,
+   20.000909519999368
+  ],
+  "mean_ms": 19.95247718666633,
+  "median_ms": 18.824301499989815,
+  "vmhwm": "51276 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/pico/yolopico_fp32.ncnn.param",
+  "power": {
+   "samples": 115,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2855.4434782608696,
+    "POM_5V_GPU": 206.49565217391304,
+    "POM_5V_CPU": 929.8347826086956
+   },
+   "max_temp_c": {
+    "PLL": 41.5,
+    "CPU": 43.5,
+    "GPU": 42.0,
+    "AO": 51.5,
+    "thermal": 42.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "nanodet_fp32_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   132.20096818000002,
+   132.19707319999998,
+   132.20401012000139
+  ],
+  "mean_ms": 132.20068383333378,
+  "median_ms": 132.18632850004042,
+  "vmhwm": "59992 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/nanodet.ncnn.param",
+  "power": {
+   "samples": 284,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3187.56338028169,
+    "POM_5V_GPU": 206.33450704225353,
+    "POM_5V_CPU": 1181.1021126760563
+   },
+   "max_temp_c": {
+    "PLL": 40.5,
+    "CPU": 41.5,
+    "GPU": 41.5,
+    "AO": 51.0,
+    "thermal": 41.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "nanodet_fp32_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   57.47917651999842,
+   57.75970041999926,
+   57.677078879999044
+  ],
+  "mean_ms": 57.63865193999891,
+  "median_ms": 59.153257500042855,
+  "vmhwm": "58720 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/nanodet.ncnn.param",
+  "power": {
+   "samples": 171,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 4002.7660818713452,
+    "POM_5V_GPU": 205.31578947368422,
+    "POM_5V_CPU": 1883.4619883040937
+   },
+   "max_temp_c": {
+    "PLL": 42.5,
+    "CPU": 45.0,
+    "GPU": 43.0,
+    "AO": 52.5,
+    "thermal": 43.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolov8n_fp32_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   187.86733630000072,
+   187.89909276000114,
+   187.85421832000108
+  ],
+  "mean_ms": 187.87354912666765,
+  "median_ms": 187.82924300006698,
+  "vmhwm": "111244 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/yolov8n.ncnn.param",
+  "power": {
+   "samples": 369,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3248.7750677506774,
+    "POM_5V_GPU": 206.260162601626,
+    "POM_5V_CPU": 1233.5528455284552
+   },
+   "max_temp_c": {
+    "PLL": 41.5,
+    "CPU": 42.0,
+    "GPU": 42.0,
+    "AO": 51.5,
+    "thermal": 41.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolov8n_fp32_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   74.47294390000025,
+   74.52041508000093,
+   74.00196993999998
+  ],
+  "mean_ms": 74.33177630666705,
+  "median_ms": 75.23099950003598,
+  "vmhwm": "114176 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/yolov8n.ncnn.param",
+  "power": {
+   "samples": 197,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 4195.9390862944165,
+    "POM_5V_GPU": 205.45685279187816,
+    "POM_5V_CPU": 2015.1421319796955
+   },
+   "max_temp_c": {
+    "PLL": 42.5,
+    "CPU": 45.0,
+    "GPU": 43.0,
+    "AO": 52.5,
+    "thermal": 43.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "ssdlite_fp32_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0",
+   "out1"
+  ],
+  "ms": [
+   149.83723018000092,
+   149.78845868000008,
+   149.76534859999902
+  ],
+  "mean_ms": 149.79701248666666,
+  "median_ms": 149.80126700004348,
+  "vmhwm": "81968 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/ssdlite.ncnn.param",
+  "power": {
+   "samples": 311,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3227.4051446945336,
+    "POM_5V_GPU": 206.30868167202573,
+    "POM_5V_CPU": 1196.3440514469453
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 42.5,
+    "GPU": 42.0,
+    "AO": 51.5,
+    "thermal": 42.0
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "ssdlite_fp32_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0",
+   "out1"
+  ],
+  "ms": [
+   62.521585299998605,
+   62.430234479998035,
+   62.4737771800028
+  ],
+  "mean_ms": 62.47519898666648,
+  "median_ms": 63.86235650006711,
+  "vmhwm": "81612 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/ssdlite.ncnn.param",
+  "power": {
+   "samples": 179,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 4015.463687150838,
+    "POM_5V_GPU": 205.60335195530726,
+    "POM_5V_CPU": 1854.7541899441342
+   },
+   "max_temp_c": {
+    "PLL": 42.5,
+    "CPU": 44.5,
+    "GPU": 42.5,
+    "AO": 52.0,
+    "thermal": 43.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolo11n_fp32_t1": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   194.2122498000026,
+   194.20977237999978,
+   194.17823064000004
+  ],
+  "mean_ms": 194.20008427333414,
+  "median_ms": 194.19023550005932,
+  "vmhwm": "87464 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/y11/yolo11n_fp32.ncnn.param",
+  "power": {
+   "samples": 378,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3241.4074074074074,
+    "POM_5V_GPU": 206.25396825396825,
+    "POM_5V_CPU": 1242.9603174603174
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 41.5,
+    "GPU": 42.0,
+    "AO": 51.5,
+    "thermal": 41.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolo11n_fp32_t4": {
+  "input": [
+   3,
+   384,
+   256
+  ],
+  "outputs": [
+   "out0"
+  ],
+  "ms": [
+   79.17563110000174,
+   73.26039502000185,
+   73.7695321199999
+  ],
+  "mean_ms": 75.40185274666783,
+  "median_ms": 74.65664799997285,
+  "vmhwm": "88948 kB",
+  "ncnn": "1.0.20261020",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/y11/yolo11n_fp32.ncnn.param",
+  "power": {
+   "samples": 198,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 4229.035353535353,
+    "POM_5V_GPU": 205.44444444444446,
+    "POM_5V_CPU": 2088.919191919192
+   },
+   "max_temp_c": {
+    "PLL": 42.5,
+    "CPU": 45.0,
+    "GPU": 43.0,
+    "AO": 52.5,
+    "thermal": 43.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "dets_ort_t1": {
+  "input": [
+   1,
+   1,
+   360,
+   240
+  ],
+  "ms": [
+   27.718938799998796,
+   27.730336719996558,
+   27.73063453999839
+  ],
+  "mean_ms": 27.72663668666458,
+  "median_ms": 27.68889949993536,
+  "vmhwm": "63896 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/small_360_cv_f0.onnx",
+  "power": {
+   "samples": 130,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2623.523076923077,
+    "POM_5V_GPU": 206.73846153846154,
+    "POM_5V_CPU": 746.6307692307693
+   },
+   "max_temp_c": {
+    "PLL": 40.5,
+    "CPU": 41.5,
+    "GPU": 41.5,
+    "AO": 51.0,
+    "thermal": 41.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "dets_ort_t4": {
+  "input": [
+   1,
+   1,
+   360,
+   240
+  ],
+  "ms": [
+   8.647236279998651,
+   8.648704940001153,
+   8.627879319997191
+  ],
+  "mean_ms": 8.641273513332331,
+  "median_ms": 8.207556999991539,
+  "vmhwm": "63584 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/small_360_cv_f0.onnx",
+  "power": {
+   "samples": 99,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2477.6161616161617,
+    "POM_5V_GPU": 206.88888888888889,
+    "POM_5V_CPU": 603.030303030303
+   },
+   "max_temp_c": {
+    "PLL": 42.0,
+    "CPU": 44.5,
+    "GPU": 42.0,
+    "AO": 51.5,
+    "thermal": 43.0
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "detw_ort_t1": {
+  "input": [
+   1,
+   1,
+   360,
+   240
+  ],
+  "ms": [
+   60.12899234000088,
+   60.1209285799996,
+   60.1233390599964
+  ],
+  "mean_ms": 60.12441999333229,
+  "median_ms": 60.09047700001702,
+  "vmhwm": "64332 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/small_wide_360_cv_f0.onnx",
+  "power": {
+   "samples": 176,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2832.505681818182,
+    "POM_5V_GPU": 206.54545454545453,
+    "POM_5V_CPU": 951.4943181818181
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 41.0,
+    "GPU": 41.5,
+    "AO": 51.0,
+    "thermal": 41.0
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "detw_ort_t4": {
+  "input": [
+   1,
+   1,
+   360,
+   240
+  ],
+  "ms": [
+   18.012761820000378,
+   18.092779779999546,
+   17.986648900000546
+  ],
+  "mean_ms": 18.030730166666824,
+  "median_ms": 17.16542650001429,
+  "vmhwm": "65820 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/small_wide_360_cv_f0.onnx",
+  "power": {
+   "samples": 113,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2900.734513274336,
+    "POM_5V_GPU": 206.4867256637168,
+    "POM_5V_CPU": 1002.7610619469026
+   },
+   "max_temp_c": {
+    "PLL": 42.0,
+    "CPU": 44.5,
+    "GPU": 42.0,
+    "AO": 52.0,
+    "thermal": 43.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolov8n_ort_t1": {
+  "input": [
+   1,
+   3,
+   384,
+   256
+  ],
+  "ms": [
+   349.45320678000365,
+   349.35207433999955,
+   349.8119251799972
+  ],
+  "mean_ms": 349.5390687666668,
+  "median_ms": 349.3338109999513,
+  "vmhwm": "90004 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/yolov8n.onnx",
+  "power": {
+   "samples": 614,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3300.885993485342,
+    "POM_5V_GPU": 206.15472312703582,
+    "POM_5V_CPU": 1388.902280130293
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 42.5,
+    "GPU": 42.0,
+    "AO": 51.5,
+    "thermal": 41.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolov8n_ort_t4": {
+  "input": [
+   1,
+   3,
+   384,
+   256
+  ],
+  "ms": [
+   115.82997611999872,
+   115.6122716200025,
+   116.07398649999595
+  ],
+  "mean_ms": 115.83874474666572,
+  "median_ms": 115.26079649991061,
+  "vmhwm": "88684 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/yolov8n.onnx",
+  "power": {
+   "samples": 261,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 4718.762452107279,
+    "POM_5V_GPU": 204.68582375478928,
+    "POM_5V_CPU": 2676.310344827586
+   },
+   "max_temp_c": {
+    "PLL": 43.0,
+    "CPU": 45.5,
+    "GPU": 43.5,
+    "AO": 53.0,
+    "thermal": 44.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "nanodet_ort_t1": {
+  "input": [
+   1,
+   3,
+   384,
+   256
+  ],
+  "ms": [
+   188.54859894000128,
+   188.82372533999842,
+   188.52835392000088
+  ],
+  "mean_ms": 188.6335594000002,
+  "median_ms": 188.47150350006814,
+  "vmhwm": "83864 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/nanodet.onnx",
+  "power": {
+   "samples": 371,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3180.7951482479784,
+    "POM_5V_GPU": 206.2479784366577,
+    "POM_5V_CPU": 1257.956873315364
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 42.5,
+    "GPU": 42.0,
+    "AO": 51.5,
+    "thermal": 42.0
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "nanodet_ort_t4": {
+  "input": [
+   1,
+   3,
+   384,
+   256
+  ],
+  "ms": [
+   63.37758394000048,
+   63.411725479995766,
+   63.51271294000071
+  ],
+  "mean_ms": 63.43400745333232,
+  "median_ms": 65.02374850015258,
+  "vmhwm": "84972 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/nanodet.onnx",
+  "power": {
+   "samples": 183,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 4120.415300546448,
+    "POM_5V_GPU": 205.12568306010928,
+    "POM_5V_CPU": 2108.032786885246
+   },
+   "max_temp_c": {
+    "PLL": 42.5,
+    "CPU": 45.0,
+    "GPU": 43.5,
+    "AO": 53.0,
+    "thermal": 43.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "ssdlite_ort_t1": {
+  "input": [
+   1,
+   3,
+   384,
+   256
+  ],
+  "ms": [
+   233.00058845999956,
+   233.096096940003,
+   232.77506178000294
+  ],
+  "mean_ms": 232.95724906000183,
+  "median_ms": 232.76903599992238,
+  "vmhwm": "105384 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/ssdlite.onnx",
+  "power": {
+   "samples": 439,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3231.6605922551253,
+    "POM_5V_GPU": 206.21867881548974,
+    "POM_5V_CPU": 1272.7220956719818
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 41.5,
+    "GPU": 42.0,
+    "AO": 51.5,
+    "thermal": 41.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "ssdlite_ort_t4": {
+  "input": [
+   1,
+   3,
+   384,
+   256
+  ],
+  "ms": [
+   89.27894919999744,
+   81.96744605999811,
+   82.44385625999712
+  ],
+  "mean_ms": 84.56341717333089,
+  "median_ms": 83.1309100000226,
+  "vmhwm": "111280 kB",
+  "ort": "1.28.0",
+  "file": "/home/hogib/sonar_edge_jetson/pi4/sonar_edge_cv/ort/ssdlite.onnx",
+  "power": {
+   "samples": 214,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 4373.009345794392,
+    "POM_5V_GPU": 205.1355140186916,
+    "POM_5V_CPU": 2277.957943925234
+   },
+   "max_temp_c": {
+    "PLL": 42.5,
+    "CPU": 45.0,
+    "GPU": 43.0,
+    "AO": 53.0,
+    "thermal": 44.0
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ }
+}

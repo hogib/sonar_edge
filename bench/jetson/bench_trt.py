@@ -17,8 +17,9 @@ ROOT = os.path.expanduser("~/sonar_edge_jetson")
 T = "/usr/src/tensorrt/bin/trtexec"
 ONNX = {"dets": "pi4/c7/dets_c7.onnx", "detw": "pi4/sonar_edge_cv/ort/small_wide_360_cv_f0.onnx",
         "yolopico": "pi4/pico/yolopico.onnx", "nanodet": "pi4/sonar_edge_cv/ort/nanodet.onnx",
-        "yolov8n": "pi4/sonar_edge_cv/ort/yolov8n.onnx", "ssdlite": "pi4/sonar_edge_cv/ort/ssdlite.onnx",
+        "yolov8n": "pi4/sonar_edge_cv/ort/yolov8n.onnx", "ssdlite": "bench/onnx/ssdlite_nohardswish.onnx",
         "yolo11n": "pi4/y11/yolo11n.onnx"}
+# SSDLite: HardSwish rewritten as x * HardSigmoid(x) for TensorRT 8.2 (hardswish_rewrite.py; identical outputs)
 STAT = re.compile(r"\[I\] (Latency|GPU Compute Time|H2D Latency|D2H Latency): min = ([\d.]+) ms, max = ([\d.]+) ms, "
                   r"mean = ([\d.]+) ms, median = ([\d.]+) ms, percentile\(99%\) = ([\d.]+) ms")
 QPS = re.compile(r"\[I\] Throughput: ([\d.]+) qps")

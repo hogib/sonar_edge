@@ -57,9 +57,12 @@ def cmd_run():
     import tensorrt as trt
     cuda = ctypes.CDLL("/usr/local/cuda/lib64/libcudart.so")
     trt_dir = os.path.expanduser("~/sonar_edge_jetson/trt")
-    for model in MODELS:
+    for model in sys.argv[2:] or MODELS:
         z = np.load(os.path.join(WORK, model + "_in.npz"))
         for prec in ("fp32", "fp16"):
+            if not os.path.exists(os.path.join(trt_dir, "%s_%s.engine" % (model, prec))):
+                print(model, prec, "no engine, skipped", flush=True)
+                continue
             eng = trt.Runtime(trt.Logger(trt.Logger.WARNING)).deserialize_cuda_engine(
                 open(os.path.join(trt_dir, "%s_%s.engine" % (model, prec)), "rb").read())
             ctx = eng.create_execution_context()
