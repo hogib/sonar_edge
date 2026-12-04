@@ -204,4 +204,18 @@ recording (195 frames) was streamed to the Jetson over Wi-Fi with the queue poli
 results were identical to laptop file mode with the same weights (`bench/stream/correctness.json`,
 `jetson_small`). This run's latencies are not a timing result.
 
-**Pending:** the timed 30-minute run, which waits for a wired laptop connection.
+**Setup change (2026-12-04, before the timed run).** The laptop could not be wired, so the sender
+is another wired machine on the same LAN, `mouseb`.
+- **Machine:** x86-64 Arch Linux, 12 cores, Python 3.14, NIC `enp5s0`, 192.168.1.117.
+- **Software:** the same repo runtime, `sonar-stream` built there, and the same six recordings,
+  checked by sha256.
+- **How the run is driven:** `run_stream.py` runs on mouseb, starts the server locally and controls
+  the Jetson over ssh (Tailscale name).
+- **Why this keeps the measurement valid:** latency is measured on the sender's clock alone (M9 §2),
+  so changing the sender does not change what is measured. The difference is the link: the
+  mouseb → Jetson round trip with 1400-byte pings was 0.90 / 1.13 / 1.71 ms (min / mean / max), against
+  0.33 ms laptop → Pi 4 in M9. The network share of the latency is therefore slightly larger than in
+  M9, and it is reported with the result.
+- **Link checks on mouseb:** TCP throughput mouseb → Jetson was 934 Mbit/s (`tcp_path.py`, 500 MB;
+  laptop → Pi 4 in M9: 941). Stream correctness, rerun with mouseb sending: 195 / 195 identical.
+- **Timed run:** started 09:44, with mouseb otherwise idle (load average 0.04).
