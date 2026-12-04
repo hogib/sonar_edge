@@ -2436,6 +2436,21 @@
     "wins": 2,
     "perfold_mean": 58.80971591251832
    }
-  }
+  },
+  "twogroup_detection_ap_int8": {
+   "micro": [
+    0.814,
+    0.006
+   ],
+   "other": [
+    0.436,
+    0.002
+   ],
+   "note": "material.py task (b), int8-simulation predictions; nested (unrestricted) reproduces S10: micro 83.7+-2.2, other 42.6"
+  },
+  "map75": [
+   0.24960621662820445,
+   0.007226860846201433
+  ]
  }
 }
