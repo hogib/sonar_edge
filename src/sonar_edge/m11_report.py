@@ -41,7 +41,11 @@ SEL = json.loads((OUT / "selection.json").read_text())
 PREFIX = {"C0": ["small_360_cv", "small_360_s1_cv", "small_360_s2_cv"],
           "C4": [f"m11_c4_box_s{s}_cv" for s in range(3)],
           "C6": ["small48_360_cv", "small48_360_s1_cv", "small48_360_s2_cv"],
-          "C7": [f"m11_c7_all_s{s}_cv" for s in range(3)]}
+          "C7": [f"m11_c7_all_s{s}_cv" for s in range(3)],
+          "C2": [f"m11_c2_cp_s{s}_cv" for s in range(3)]}
+# Equal-cost nested estimate (JOE reviewer, 2026-12-04): the selection rule of docs/M11-accuracy-plan.md
+# restricted to the candidates with Det-S's computation (78.4 M MACs: C0-C4, C7); ties broken as in the plan.
+EQ_PER_FOLD = ["C7", "C2", "C7", "C4", "C7"]
 
 
 class FoldRuns(str):
@@ -59,6 +63,8 @@ class FoldRuns(str):
 def runs_of(model, seed):
     if model == "nested":
         return [f"{PREFIX[SEL['selected_per_fold'][k]][seed]}_f{k}" for k in range(5)]
+    if model == "nested_eq":
+        return [f"{PREFIX[EQ_PER_FOLD[k]][seed]}_f{k}" for k in range(5)]
     return [f"{PREFIX[model][seed]}_f{k}" for k in range(5)]
 
 
@@ -102,7 +108,7 @@ def paired(blocks, b3):
     out = {}
     others = {"Det-W": np.array(b3["Det-W"]["perfold"]), "YOLOv8n": np.array(b3["YOLOv8n"]["perfold"]),
               "SSDLite": np.array(b3["SSDLite"]["perfold"]), "NanoDet-Plus-m": np.array(b3["NanoDet-Plus-m"]["perfold"])}
-    for base in ("nested", "C7"):
+    for base in [b for b in ("nested", "nested_eq", "C7") if b in blocks]:
         b = np.array([x["perfold"] for x in blocks[base]["per_seed"]])
         out[base] = {}
         for nm, o in others.items():
@@ -126,6 +132,7 @@ def bootstrap(frames, classes, split, base):
 
 def cls_block(frames, classes, upper):
     models = {"nested": (pats("nested"), "pred_test_int8.json", "pred_val_int8.json", None),
+              "nested_eq": (pats("nested_eq"), "pred_test_int8.json", "pred_val_int8.json", None),
               "C7": (pats("C7"), "pred_test_int8.json", "pred_val_int8.json", None),
               "C0": (pats("C0"), "pred_test_int8.json", "pred_val_int8.json", None),
               "C0_pi4": (pats("C0"), "pred_test_pi4.json", "pred_val_int8.json", None)}
@@ -198,7 +205,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--random", action="store_true", help="also the C7 recipe on the random split (needs rand_m11_c7_*)")
     ap.add_argument("--skip-bootstrap", action="store_true")
-    ap.add_argument("--only", choices=["bootstrap", "random"], help="recompute one section, keep the rest of report.json")
+    ap.add_argument("--only", choices=["bootstrap", "random", "eq"], help="recompute one section, keep the rest of report.json")
     args = ap.parse_args()
     frames = load_frames()
     classes = class_names(frames)
@@ -208,6 +215,23 @@ def main():
     if args.only == "bootstrap":
         rep["bootstrap"] = {"nested": bootstrap(frames, classes, split, "nested"),
                             "C7": bootstrap(frames, classes, split, "C7")}
+        dest.write_text(json.dumps(rep, indent=1))
+        return
+    if args.only == "eq":
+        # equal-cost nested estimate: every block of the report for nested_eq, stored under rep["eq"]
+        eq = {"per_fold": EQ_PER_FOLD, "map": map_block(frames, classes, "nested_eq")}
+        b = eq["map"]
+        print(f"nested_eq mAP50 {100*b['map50'][0]:.1f}±{100*b['map50'][1]:.1f} int8 {100*b['map50_int8'][0]:.1f} "
+              f"perfold {100*b['perfold_mean']:.1f} 50:95 {100*b['map50_95'][0]:.1f} debris {100*b['debris'][0]:.1f}", flush=True)
+        b3 = json.loads((ROOT / "bench" / "review_b" / "b3_pooled_vs_perfold.json").read_text())
+        eq["paired"] = paired({"nested_eq": eq["map"]}, b3)["nested_eq"]
+        thr, up = cls_block(frames, classes, False), cls_block(frames, classes, True)
+        eq["cls"] = {"threshold": thr.get("nested_eq", thr), "upper": up.get("nested_eq", up)}
+        eq["recall"] = recall_block(frames, classes, "nested_eq", "pred_test_int8.json")
+        rep["eq"] = eq
+        dest.write_text(json.dumps(rep, indent=1))
+        eq["bootstrap"] = bootstrap(frames, classes, split, "nested_eq")
+        rep["eq"] = eq
         dest.write_text(json.dumps(rep, indent=1))
         return
     if args.only == "random":
