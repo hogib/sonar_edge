@@ -1,0 +1,78 @@
+{
+ "correct_small": {
+  "produced": 195,
+  "processed": 195,
+  "acked": 195,
+  "processed_fps": null,
+  "dropped_latest": 0,
+  "gaps": 0,
+  "dropped_pct": 0.0,
+  "latency_ms": {
+   "p50": 139.74,
+   "p95": 209.97,
+   "p99": 232.66,
+   "max": 291.42,
+   "mean": 141.35
+  },
+  "recv_to_done_ms": {
+   "p50": 47.26,
+   "p95": 75.27,
+   "p99": 84.24,
+   "max": 102.45
+  },
+  "wait_ms": {
+   "p50": 16.97,
+   "p95": 45.41
+  },
+  "proc_ms_mean": 33.0913641025641,
+  "stage_ms_mean": {
+   "frontend": 1.5291641025641027,
+   "network": 29.99378461538462,
+   "decode": 0.5236512820512821,
+   "seg": 0.0,
+   "total": 32.046692307692304
+  },
+  "deadline_ms": 66.66666666666667,
+  "deadline_met_pct_of_produced": 2.56,
+  "deadline_met_pct_of_processed": 2.56,
+  "queue_depth": {
+   "mean": 1.1282051282051282,
+   "max": 2
+  },
+  "temp_c": {
+   "start": 36.0,
+   "end": 36.0,
+   "max": 36.0
+  },
+  "arm_mhz": {
+   "min": 102.0,
+   "median": 307.2
+  },
+  "throttled": [
+   "na"
+  ],
+  "cpu_pct_mean": 12.645454545454545,
+  "emission_lag": "mean 21 us, max 358 us",
+  "power": {
+   "samples": 21,
+   "mean_mw": {
+    "POM_5V_IN": 1802.3809523809523,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 553.6190476190476
+   },
+   "input_w": 1.8023809523809522,
+   "mj_per_frame": 199.66080827154082
+  },
+  "hot_stop": null,
+  "board": "jetson",
+  "tag": "correct_small",
+  "model": "small",
+  "workers": 1,
+  "policy": "queue",
+  "fps": 15.0,
+  "duration_s": 0,
+  "wall_s": 21.6,
+  "temp_before_c": 35.5,
+  "cool_wait_s": 2
+ }
+}

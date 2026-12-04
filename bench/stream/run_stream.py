@@ -2,13 +2,17 @@
 --stream on a Pi. One run = cool the board, start the server, start the Pi sampler,
 run the client until the server closes, fetch outputs, summarise.
 
-  python3 run_stream.py BOARD PLAN [--out DIR]     BOARD = pi4 | pi2, PLAN = correct | sweep | long
+  python3 run_stream.py BOARD PLAN [--out DIR]     BOARD = pi4 | pi2 | jetson, PLAN = correct | sweep | long
+
+The laptop's wired address is $STREAM_LAPTOP_IP (default 192.168.1.113, the M9 runs). The Jetson (M13
+addendum) uses sampler_jetson.py, which also logs tegrastats; its summaries add the mean input power.
 
 Summaries go to DIR/summary_<board>_<plan>.json; per-run raw files to DIR/raw/ (big
 JSONL dumps stay in the scratch dir given by $STREAM_SCRATCH).
 """
 import csv
 import json
+import re
 import os
 import statistics
 import subprocess
@@ -18,7 +22,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-LAPTOP = "192.168.1.113"
+LAPTOP = os.environ.get("STREAM_LAPTOP_IP", "192.168.1.113")
 SERVER = os.environ.get("SONAR_STREAM_BIN", str(ROOT / "runtime/sonar-stream"))
 SCRATCH = Path(os.environ.get("STREAM_SCRATCH", "/tmp/stream_runs"))
 DATA = ROOT / "data/raw/dans_aris"
@@ -28,6 +32,7 @@ MIX = ["2021-04-16_030900_SideSmaller.aris", "2021-04-16_035403_Cup.aris", "2021
 BOARDS = {
     "pi4": {"ssh": "testpi4@192.168.1.111", "cmd": "", "port": 5801},
     "pi2": {"ssh": "vegsjumper", "cmd": "command ", "port": 5802},
+    "jetson": {"ssh": "hogib@jetson-nano", "cmd": "", "port": 5803, "sampler": "sampler_jetson.py"},
 }
 
 
@@ -41,6 +46,9 @@ def ssh(board, cmd, check=True, timeout=None):
 
 def temp(board):
     c = BOARDS[board]["cmd"]
+    if board == "jetson":
+        return max(int(x) for x in ssh(board, "grep -L -e PMIC -e fan /sys/devices/virtual/thermal/thermal_zone*/type "
+                                              "| sed 's/type$/temp/' | xargs cat").split()) / 1000.0
     return float(ssh(board, f"{c}vcgencmd measure_temp").split("=")[-1].rstrip("'C"))
 
 
@@ -83,7 +91,7 @@ def run(board, tag, model="small", workers=1, policy="latest", fps=None, duratio
     srv = subprocess.Popen(cmd + recs, stderr=open(srv_log, "w"))
     time.sleep(0.5)
     samp_dur = (duration or 600) + 20
-    ssh(board, f"cd ~/sonar_edge_stream && mkdir -p out && ({c}nohup python3 sampler.py out/{tag}.samples.csv {samp_dur} 2 "
+    ssh(board, f"cd ~/sonar_edge_stream && mkdir -p out && ({c}nohup python3 {b.get('sampler', 'sampler.py')} out/{tag}.samples.csv {samp_dur} 2 "
                f"> /dev/null 2>&1 < /dev/null &)")
     t_start = time.time()
     # the client runs detached on the Pi, so a dropped ssh session cannot end the run; poll until it and the server exit
@@ -103,18 +111,35 @@ def run(board, tag, model="small", workers=1, policy="latest", fps=None, duratio
             srv.terminate()
     wall = time.time() - t_start
     srv.wait(timeout=60)
-    ssh(board, f"{c}pkill -f 'sampler.py out/{tag}.samples.csv'", check=False)
-    for ext in ("jsonl", "client.log", "samples.csv"):
+    ssh(board, f"{c}pkill -f 'sampler.*py out/{tag}.samples.csv'", check=False)
+    exts = ("jsonl", "client.log", "samples.csv") + (("samples.tegra",) if board == "jetson" else ())
+    for ext in exts:
         subprocess.run(["scp", "-q", f"{b['ssh']}:sonar_edge_stream/out/{tag}.{ext}", str(raw / f"{tag}.{ext}")], check=True)
     s = summarise(raw, tag, fps or 15.0, duration)
+    if board == "jetson":
+        s["power"] = tegra_power(raw / f"{tag}.samples.tegra", s["processed"], duration or wall)
+        s["hot_stop"] = ssh(board, f"cat ~/sonar_edge_stream/out/{tag}.samples.hot 2>/dev/null", check=False) or None
     s.update({"board": board, "tag": tag, "model": model, "workers": workers, "policy": policy, "fps": fps or 15.0,
               "duration_s": duration, "wall_s": round(wall, 1), "temp_before_c": t_cool, "cool_wait_s": cool_s})
     # keep the small files
-    for ext in ("samples.csv", "client.log", "server.log"):
+    for ext in ("samples.csv", "client.log", "server.log", "samples.tegra"):
         src = raw / f"{tag}.{ext}"
         if src.exists():
             (keep / src.name).write_text(src.read_text())
     return s
+
+
+def tegra_power(path, processed, seconds):
+    """Mean module input power (POM_5V_IN) over the run, and energy per processed frame."""
+    rails = {}
+    for line in open(path):
+        for name, cur in re.findall(r"(POM_5V_IN|POM_5V_GPU|POM_5V_CPU) (\d+)/\d+", line):
+            rails.setdefault(name, []).append(int(cur))
+    mean = {k: statistics.fmean(v) for k, v in rails.items()}
+    w = mean.get("POM_5V_IN", 0) / 1000.0
+    fps = processed / seconds if seconds else None
+    return {"samples": len(rails.get("POM_5V_IN", [])), "mean_mw": mean, "input_w": w,
+            "mj_per_frame": 1000.0 * w / fps if fps else None}
 
 
 def summarise(raw, tag, fps, duration):
@@ -167,8 +192,9 @@ def summarise(raw, tag, fps, duration):
 def plan_runs(board, plan):
     if plan == "correct":
         pc = str(DATA / "2021-04-16_023917_PlasticContainer.aris")
+        models = ("small",) if board == "jetson" else ("small", "segdice")  # the Jetson has only Det-S built
         return [dict(tag=f"correct_{m}", model=m, workers=1, policy="queue", duration=0, recs=[pc], no_loop=True)
-                for m in ("small", "segdice")]
+                for m in models]
     if plan == "sweep" and board == "pi4":
         rs = []
         for fps in (15, 30, 60, 120):

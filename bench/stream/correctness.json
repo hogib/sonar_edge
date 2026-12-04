@@ -29,5 +29,13 @@
   "identical": 195,
   "different": 0,
   "reference_frames_not_streamed": 0
+ },
+ "jetson_small": {
+  "reference_frames": 195,
+  "stream_frames_compared": 195,
+  "identical": 195,
+  "different": 0,
+  "reference_frames_not_streamed": 0,
+  "note": "M13 addendum, 2026-12-04: Jetson Nano, models_neon4/small_360_cv_f0 built with -mcpu=cortex-a57; reference = laptop file mode, same weights and runtime; streamed over Wi-Fi (latency of this run is not a timing result)"
  }
 }

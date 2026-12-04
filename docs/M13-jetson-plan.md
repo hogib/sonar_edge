@@ -167,3 +167,41 @@ into main pending the user's review. It changes:
 - the cover letter;
 - Supplement S5 (Jetson paragraph, Jetson columns in the engine table, a TensorRT / fp16 / energy
   table).
+
+## 7. Addendum (pre-registered 2026-12-04, before the timed run): 30-minute live stream
+
+Requested after §6, to put the Jetson next to the Pi 4 and Pi 2 sustained stream runs of M9 §6.
+
+**Protocol (as M9).**
+- `sonar-stream` runs on the laptop, connected by wire to the same switch as the boards.
+- It loops the same six DANS recordings at 15 frames/s.
+- The Jetson runs `sonar-edge-run --stream` with Det-S (`models_neon4/small_360_cv_f0`, the §1 build),
+  the `latest` policy and one worker, for 30 minutes.
+- The board is in MAXN with default clocks (schedutil), as for the §3 energy runs. Like the Pis in M9,
+  it is not locked.
+- Command: `STREAM_LAPTOP_IP=<laptop wired IP> python3 bench/stream/run_stream.py jetson long`.
+- `sampler_jetson.py` logs temperature, CPU clock and load every 2 s, and tegrastats every 1 s.
+- Thermal rule: at 75 °C the client is stopped.
+
+**Measured.** The same as M9 §6:
+- frames processed and dropped;
+- capture-to-result latency p50 / p95 / p99 / max;
+- receive-to-result time and stage times;
+- temperatures;
+- additionally, the mean input power and energy per processed frame.
+
+**Reading, fixed now.**
+- Det-S takes 28.0 ms on one Jetson core (§1), against a 66.7 ms period, so 15 frames/s with under
+  1% dropped is expected. If that holds, the Jetson is added to the sustained-run reporting next to
+  the Pis (supplement, and one sentence in the Jetson subsection on the paper branch).
+- If it does not hold (over 1% dropped, or a thermal stop), the result is reported as measured and
+  the user decides how it enters the paper.
+- The wired-link requirement is part of the protocol. Over Wi-Fi the round trip ranged from 3 to
+  94 ms, so a Wi-Fi run would not be comparable with M9.
+
+**Done so far (correctness, does not depend on the link).** On 2026-12-04, the PlasticContainer
+recording (195 frames) was streamed to the Jetson over Wi-Fi with the queue policy. All 195 / 195
+results were identical to laptop file mode with the same weights (`bench/stream/correctness.json`,
+`jetson_small`). This run's latencies are not a timing result.
+
+**Pending:** the timed 30-minute run, which waits for a wired laptop connection.
