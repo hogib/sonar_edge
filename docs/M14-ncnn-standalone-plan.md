@@ -1,0 +1,44 @@
+# M14: ncnn memory and latency without Python (pre-registered 2026-12-04, before any run)
+
+## Why
+
+The paper's Table VI gives peak memory for the C runtime as a standalone program (2.3 MB for Det-S),
+but for ONNX Runtime (58.1 / 58.7 MB) as whole Python processes. Those figures include the
+interpreter, numpy and the engine; the interpreter plus ONNX Runtime alone take about 45.5 MB (M7 §3).
+The ncnn memory figures (Pi 4 40.9–68.7 MiB, Pi 2 32.2–60.9 MiB, `bench/baselines/int8_ncnn.json`)
+were also taken from Python processes and are reported only in one sentence of Supplement S5. A
+reviewer comparing 2.3 MB with tens of MB would be comparing a program with an interpreter. M14
+measures ncnn the way the C runtime was measured: a standalone C++ program.
+
+## What
+
+- **Engine:** ncnn built from the source tag `20261020`, the version of the pip wheel used for
+  every ncnn number in the paper. Release build, OpenMP on, Vulkan off, tools off.
+  - Pi 4: cross-compiled on the laptop (`aarch64-linux-gnu`, `-mcpu=cortex-a72`), statically linked.
+  - Pi 2: built on the board (`-mcpu=cortex-a7 -mfpu=neon-vfpv4`, as the C runtime), cmake from pip.
+- **Program:** `bench/ncnn_standalone/ncnn_mem.cpp`.
+  - Loads one `.param`/`.bin` pair and runs the network on a fixed input of the network's size
+    (seeded pseudo-random values; ncnn's speed does not depend on the values).
+  - Uses 10 warm-up runs, then 3 × 50 timed runs, with 1 or 4 threads.
+  - Prints the mean ms per run and the process's `VmHWM`. `VmHWM` is also read before the model is
+    loaded, to give the process's own baseline.
+  - One process per model and thread count, as in `pi_latency.py`.
+- **Models:** the same int8 ncnn files as the paper's Table VI and Supplement table S-engines:
+  - Det-S (KL table, latency only);
+  - YOLOv8-pico, YOLOv8n, YOLO11n and SSDLite (percentile tables);
+  - NanoDet-Plus-m (default table).
+
+  Also the fp32 files of the same models, for the memory comparison with ONNX Runtime fp32.
+- **Boards:** Pi 4 (when its Ethernet cable is back) and Pi 2, default clocks, as in M5. The
+  thermal rule applies: pause at 75 °C or on a throttle flag until below 55 °C; stop the board if
+  it happens twice.
+
+## Reading (fixed now)
+
+- **Main target: peak memory.** Table VI's memory column gets the standalone ncnn int8 values, and
+  the text states that the ONNX Runtime figures include the Python interpreter.
+- **The paper's ncnn latencies stay as they are,** measured through the Python wheel.
+- **Latency cross-check:** if the standalone latency differs from them by more than 10% for any
+  model on one thread, this is reported, and the user decides whether the table changes. Below 10%,
+  the standalone latencies are only recorded here.
+- **Pi 2 memory:** the values go to Supplement S5 next to the Pi 4 ones.
