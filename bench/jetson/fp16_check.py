@@ -134,7 +134,8 @@ def cmd_score():
             f = os.path.join(WORK, "%s_%s_out.npz" % (model, prec))
             if os.path.exists(f):
                 o = np.load(f)
-                sets["trt_" + prec] = [[o[n][k][0] for n in names] for k in range(len(z["idx"]))]
+                arr = {n: o[n] for n in names}  # load each array once (NpzFile re-reads on every access)
+                sets["trt_" + prec] = [[arr[n][k][0] for n in names] for k in range(len(z["idx"]))]
         r = {}
         for tag, outs in sets.items():
             pred = {int(i): post(o) for i, o in zip(z["idx"], outs)}

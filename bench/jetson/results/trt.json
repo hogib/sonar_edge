@@ -1,0 +1,806 @@
+{
+ "board": {
+  "nvpmodel": "NV Power Mode: MAXN 0",
+  "temps": {
+   "PLL-therm": 36.0,
+   "CPU-therm": 36.5,
+   "GPU-therm": 37.5,
+   "AO-therm": 45.5
+  },
+  "clocks": {
+   "cpu_khz": [
+    1479000,
+    1479000,
+    1479000,
+    1479000
+   ],
+   "gpu_hz": 921600000
+  },
+  "time": "2026-12-04T04:24:32"
+ },
+ "tensorrt": "8.2.1.8-1+cuda10.2",
+ "dets_fp32": {
+  "Latency": {
+   "min": 1.6123,
+   "max": 1.67188,
+   "mean": 1.64097,
+   "median": 1.64062,
+   "p99": 1.66016
+  },
+  "H2D Latency": {
+   "min": 0.03125,
+   "max": 0.0371094,
+   "mean": 0.0329189,
+   "median": 0.0332031,
+   "p99": 0.0351562
+  },
+  "GPU Compute Time": {
+   "min": 1.57031,
+   "max": 1.62891,
+   "mean": 1.5994,
+   "median": 1.59961,
+   "p99": 1.61719
+  },
+  "D2H Latency": {
+   "min": 0.0078125,
+   "max": 0.0117188,
+   "mean": 0.008651,
+   "median": 0.0078125,
+   "p99": 0.0117188
+  },
+  "throughput_qps": 605.672,
+  "onnx": "pi4/c7/dets_c7.onnx",
+  "power": {
+   "samples": 311,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 6820.67845659164,
+    "POM_5V_GPU": 3810.672025723473,
+    "POM_5V_CPU": 842.0
+   },
+   "max_temp_c": {
+    "PLL": 43.5,
+    "CPU": 45.5,
+    "GPU": 46.0,
+    "AO": 54.5,
+    "thermal": 45.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "dets_fp16": {
+  "Latency": {
+   "min": 1.44922,
+   "max": 3.08984,
+   "mean": 1.47114,
+   "median": 1.4707,
+   "p99": 1.48535
+  },
+  "H2D Latency": {
+   "min": 0.03125,
+   "max": 1.55664,
+   "mean": 0.0351595,
+   "median": 0.0351562,
+   "p99": 0.0371094
+  },
+  "GPU Compute Time": {
+   "min": 1.40625,
+   "max": 2.0332,
+   "mean": 1.42733,
+   "median": 1.42578,
+   "p99": 1.44141
+  },
+  "D2H Latency": {
+   "min": 0.00390625,
+   "max": 0.140625,
+   "mean": 0.0086509,
+   "median": 0.0078125,
+   "p99": 0.0117188
+  },
+  "throughput_qps": 674.73,
+  "onnx": "pi4/c7/dets_c7.onnx",
+  "power": {
+   "samples": 312,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 6806.326923076923,
+    "POM_5V_GPU": 3702.2115384615386,
+    "POM_5V_CPU": 956.1602564102565
+   },
+   "max_temp_c": {
+    "PLL": 43.5,
+    "CPU": 45.5,
+    "GPU": 46.0,
+    "AO": 54.5,
+    "thermal": 45.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "detw_fp32": {
+  "Latency": {
+   "min": 2.7207,
+   "max": 2.81641,
+   "mean": 2.76749,
+   "median": 2.76562,
+   "p99": 2.79883
+  },
+  "H2D Latency": {
+   "min": 0.0273438,
+   "max": 0.0351562,
+   "mean": 0.03176,
+   "median": 0.03125,
+   "p99": 0.0351562
+  },
+  "GPU Compute Time": {
+   "min": 2.67871,
+   "max": 2.77051,
+   "mean": 2.72617,
+   "median": 2.72461,
+   "p99": 2.75781
+  },
+  "D2H Latency": {
+   "min": 0.0078125,
+   "max": 0.0117188,
+   "mean": 0.00955129,
+   "median": 0.00976562,
+   "p99": 0.0117188
+  },
+  "throughput_qps": 360.037,
+  "onnx": "pi4/sonar_edge_cv/ort/small_wide_360_cv_f0.onnx",
+  "power": {
+   "samples": 315,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 7178.396825396825,
+    "POM_5V_GPU": 4228.292063492064,
+    "POM_5V_CPU": 728.3269841269841
+   },
+   "max_temp_c": {
+    "PLL": 44.5,
+    "CPU": 46.0,
+    "GPU": 46.5,
+    "AO": 55.0,
+    "thermal": 46.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "detw_fp16": {
+  "Latency": {
+   "min": 1.86133,
+   "max": 2.10156,
+   "mean": 1.88477,
+   "median": 1.88477,
+   "p99": 1.89844
+  },
+  "H2D Latency": {
+   "min": 0.03125,
+   "max": 0.138672,
+   "mean": 0.0339192,
+   "median": 0.0332031,
+   "p99": 0.0351562
+  },
+  "GPU Compute Time": {
+   "min": 1.82031,
+   "max": 1.95508,
+   "mean": 1.842,
+   "median": 1.84277,
+   "p99": 1.85547
+  },
+  "D2H Latency": {
+   "min": 0.0078125,
+   "max": 0.0117188,
+   "mean": 0.00885112,
+   "median": 0.00878906,
+   "p99": 0.0117188
+  },
+  "throughput_qps": 527.583,
+  "onnx": "pi4/sonar_edge_cv/ort/small_wide_360_cv_f0.onnx",
+  "power": {
+   "samples": 311,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 6687.556270096463,
+    "POM_5V_GPU": 3735.138263665595,
+    "POM_5V_CPU": 879.3826366559485
+   },
+   "max_temp_c": {
+    "PLL": 43.5,
+    "CPU": 45.5,
+    "GPU": 45.5,
+    "AO": 54.0,
+    "thermal": 45.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolopico_fp32": {
+  "Latency": {
+   "min": 5.89844,
+   "max": 10.2012,
+   "mean": 6.00149,
+   "median": 5.93359,
+   "p99": 9.51367
+  },
+  "H2D Latency": {
+   "min": 0.113281,
+   "max": 0.178711,
+   "mean": 0.118229,
+   "median": 0.117188,
+   "p99": 0.152344
+  },
+  "GPU Compute Time": {
+   "min": 5.76953,
+   "max": 9.9375,
+   "mean": 5.87143,
+   "median": 5.80371,
+   "p99": 9.3623
+  },
+  "D2H Latency": {
+   "min": 0.0078125,
+   "max": 0.0947266,
+   "mean": 0.0118284,
+   "median": 0.0117188,
+   "p99": 0.015625
+  },
+  "throughput_qps": 166.434,
+  "onnx": "pi4/pico/yolopico.onnx",
+  "power": {
+   "samples": 314,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 6851.945859872611,
+    "POM_5V_GPU": 3060.43949044586,
+    "POM_5V_CPU": 1658.7707006369426
+   },
+   "max_temp_c": {
+    "PLL": 44.5,
+    "CPU": 46.0,
+    "GPU": 46.5,
+    "AO": 54.5,
+    "thermal": 46.0
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolopico_fp16": {
+  "Latency": {
+   "min": 6.15625,
+   "max": 8.08203,
+   "mean": 6.37331,
+   "median": 6.33789,
+   "p99": 6.76953
+  },
+  "H2D Latency": {
+   "min": 0.144531,
+   "max": 0.197266,
+   "mean": 0.149984,
+   "median": 0.148438,
+   "p99": 0.161133
+  },
+  "GPU Compute Time": {
+   "min": 5.96094,
+   "max": 7.87891,
+   "mean": 6.17671,
+   "median": 6.14062,
+   "p99": 6.56836
+  },
+  "D2H Latency": {
+   "min": 0.0390625,
+   "max": 0.175781,
+   "mean": 0.0466199,
+   "median": 0.046875,
+   "p99": 0.0625
+  },
+  "throughput_qps": 155.442,
+  "onnx": "pi4/pico/yolopico.onnx",
+  "power": {
+   "samples": 314,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 6103.630573248408,
+    "POM_5V_GPU": 2389.1942675159235,
+    "POM_5V_CPU": 1746.1910828025477
+   },
+   "max_temp_c": {
+    "PLL": 43.5,
+    "CPU": 45.0,
+    "GPU": 45.0,
+    "AO": 53.5,
+    "thermal": 44.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "nanodet_fp32": {
+  "Latency": {
+   "min": 21.0859,
+   "max": 21.3594,
+   "mean": 21.2532,
+   "median": 21.2578,
+   "p99": 21.3281
+  },
+  "H2D Latency": {
+   "min": 0.109375,
+   "max": 0.119141,
+   "mean": 0.111368,
+   "median": 0.111328,
+   "p99": 0.114258
+  },
+  "GPU Compute Time": {
+   "min": 20.9336,
+   "max": 21.207,
+   "mean": 21.1003,
+   "median": 21.1055,
+   "p99": 21.1719
+  },
+  "D2H Latency": {
+   "min": 0.0390625,
+   "max": 0.0449219,
+   "mean": 0.0415077,
+   "median": 0.0410156,
+   "p99": 0.0429688
+  },
+  "throughput_qps": 47.0231,
+  "onnx": "pi4/sonar_edge_cv/ort/nanodet.onnx",
+  "power": {
+   "samples": 317,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 7141.93690851735,
+    "POM_5V_GPU": 3624.7476340694006,
+    "POM_5V_CPU": 1112.820189274448
+   },
+   "max_temp_c": {
+    "PLL": 44.0,
+    "CPU": 45.5,
+    "GPU": 46.0,
+    "AO": 54.5,
+    "thermal": 45.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "nanodet_fp16": {
+  "Latency": {
+   "min": 18.9961,
+   "max": 19.5859,
+   "mean": 19.3121,
+   "median": 19.3262,
+   "p99": 19.3926
+  },
+  "H2D Latency": {
+   "min": 0.109375,
+   "max": 0.120117,
+   "mean": 0.113502,
+   "median": 0.113281,
+   "p99": 0.117188
+  },
+  "GPU Compute Time": {
+   "min": 18.8369,
+   "max": 19.4297,
+   "mean": 19.1561,
+   "median": 19.1699,
+   "p99": 19.2363
+  },
+  "D2H Latency": {
+   "min": 0.0390625,
+   "max": 0.046875,
+   "mean": 0.0425465,
+   "median": 0.0429688,
+   "p99": 0.0449219
+  },
+  "throughput_qps": 51.7465,
+  "onnx": "pi4/sonar_edge_cv/ort/nanodet.onnx",
+  "power": {
+   "samples": 316,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 7234.863924050633,
+    "POM_5V_GPU": 3509.3987341772154,
+    "POM_5V_CPU": 1363.8987341772151
+   },
+   "max_temp_c": {
+    "PLL": 44.5,
+    "CPU": 46.0,
+    "GPU": 46.5,
+    "AO": 54.5,
+    "thermal": 46.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolov8n_fp32": {
+  "Latency": {
+   "min": 17.002,
+   "max": 17.2754,
+   "mean": 17.1305,
+   "median": 17.1348,
+   "p99": 17.207
+  },
+  "H2D Latency": {
+   "min": 0.109375,
+   "max": 0.123047,
+   "mean": 0.113237,
+   "median": 0.113281,
+   "p99": 0.117188
+  },
+  "GPU Compute Time": {
+   "min": 16.875,
+   "max": 17.1436,
+   "mean": 17.0042,
+   "median": 17.0098,
+   "p99": 17.082
+  },
+  "D2H Latency": {
+   "min": 0.0117188,
+   "max": 0.015625,
+   "mean": 0.0130264,
+   "median": 0.0136719,
+   "p99": 0.015625
+  },
+  "throughput_qps": 58.3307,
+  "onnx": "pi4/sonar_edge_cv/ort/yolov8n.onnx",
+  "power": {
+   "samples": 315,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 7501.907936507937,
+    "POM_5V_GPU": 3963.203174603175,
+    "POM_5V_CPU": 1017.2253968253968
+   },
+   "max_temp_c": {
+    "PLL": 44.5,
+    "CPU": 46.5,
+    "GPU": 47.0,
+    "AO": 55.0,
+    "thermal": 46.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolov8n_fp16": {
+  "Latency": {
+   "min": 11.7334,
+   "max": 11.9414,
+   "mean": 11.8436,
+   "median": 11.8438,
+   "p99": 11.8994
+  },
+  "H2D Latency": {
+   "min": 0.111328,
+   "max": 0.12207,
+   "mean": 0.114462,
+   "median": 0.114258,
+   "p99": 0.119141
+  },
+  "GPU Compute Time": {
+   "min": 11.6064,
+   "max": 11.8164,
+   "mean": 11.7165,
+   "median": 11.7168,
+   "p99": 11.7734
+  },
+  "D2H Latency": {
+   "min": 0.0117188,
+   "max": 0.015625,
+   "mean": 0.0126263,
+   "median": 0.0126953,
+   "p99": 0.015625
+  },
+  "throughput_qps": 84.3404,
+  "onnx": "pi4/sonar_edge_cv/ort/yolov8n.onnx",
+  "power": {
+   "samples": 315,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 7171.069841269841,
+    "POM_5V_GPU": 3641.2920634920633,
+    "POM_5V_CPU": 1245.6253968253968
+   },
+   "max_temp_c": {
+    "PLL": 44.5,
+    "CPU": 46.5,
+    "GPU": 47.0,
+    "AO": 54.5,
+    "thermal": 46.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "ssdlite_fp32": {
+  "Latency": {
+   "min": 25.0352,
+   "max": 25.4883,
+   "mean": 25.1425,
+   "median": 25.1406,
+   "p99": 25.2363
+  },
+  "H2D Latency": {
+   "min": 0.109375,
+   "max": 0.121094,
+   "mean": 0.112679,
+   "median": 0.113281,
+   "p99": 0.117188
+  },
+  "GPU Compute Time": {
+   "min": 24.8984,
+   "max": 25.3467,
+   "mean": 25.0053,
+   "median": 25.0039,
+   "p99": 25.0996
+  },
+  "D2H Latency": {
+   "min": 0.0224609,
+   "max": 0.0273438,
+   "mean": 0.0244933,
+   "median": 0.0244141,
+   "p99": 0.0273438
+  },
+  "throughput_qps": 39.7525,
+  "onnx": "bench/onnx/ssdlite_nohardswish.onnx",
+  "power": {
+   "samples": 314,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 6820.452229299363,
+    "POM_5V_GPU": 3560.2452229299365,
+    "POM_5V_CPU": 893.8471337579617
+   },
+   "max_temp_c": {
+    "PLL": 44.5,
+    "CPU": 46.0,
+    "GPU": 47.0,
+    "AO": 54.5,
+    "thermal": 46.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "ssdlite_fp16": {
+  "Latency": {
+   "min": 22.4951,
+   "max": 22.7461,
+   "mean": 22.6191,
+   "median": 22.6187,
+   "p99": 22.7188
+  },
+  "H2D Latency": {
+   "min": 0.109375,
+   "max": 0.121094,
+   "mean": 0.112743,
+   "median": 0.113281,
+   "p99": 0.117188
+  },
+  "GPU Compute Time": {
+   "min": 22.3594,
+   "max": 22.6055,
+   "mean": 22.4823,
+   "median": 22.4824,
+   "p99": 22.582
+  },
+  "D2H Latency": {
+   "min": 0.0195312,
+   "max": 0.0273438,
+   "mean": 0.0240206,
+   "median": 0.0234375,
+   "p99": 0.0273438
+  },
+  "throughput_qps": 44.185,
+  "onnx": "bench/onnx/ssdlite_nohardswish.onnx",
+  "power": {
+   "samples": 314,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 6823.525477707007,
+    "POM_5V_GPU": 3465.165605095541,
+    "POM_5V_CPU": 1044.7993630573249
+   },
+   "max_temp_c": {
+    "PLL": 44.5,
+    "CPU": 46.5,
+    "GPU": 47.0,
+    "AO": 54.0,
+    "thermal": 46.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolo11n_fp32": {
+  "Latency": {
+   "min": 17.0928,
+   "max": 17.3867,
+   "mean": 17.231,
+   "median": 17.2305,
+   "p99": 17.3105
+  },
+  "H2D Latency": {
+   "min": 0.109375,
+   "max": 0.126953,
+   "mean": 0.114409,
+   "median": 0.114258,
+   "p99": 0.119141
+  },
+  "GPU Compute Time": {
+   "min": 16.9648,
+   "max": 17.2578,
+   "mean": 17.1034,
+   "median": 17.1035,
+   "p99": 17.1816
+  },
+  "D2H Latency": {
+   "min": 0.0117188,
+   "max": 0.015625,
+   "mean": 0.0132276,
+   "median": 0.0136719,
+   "p99": 0.015625
+  },
+  "throughput_qps": 57.992,
+  "onnx": "pi4/y11/yolo11n.onnx",
+  "power": {
+   "samples": 316,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 7301.636075949367,
+    "POM_5V_GPU": 3751.1677215189875,
+    "POM_5V_CPU": 1137.639240506329
+   },
+   "max_temp_c": {
+    "PLL": 44.5,
+    "CPU": 46.5,
+    "GPU": 46.5,
+    "AO": 55.0,
+    "thermal": 46.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ },
+ "yolo11n_fp16": {
+  "Latency": {
+   "min": 12.6289,
+   "max": 12.9844,
+   "mean": 12.8286,
+   "median": 12.8281,
+   "p99": 12.875
+  },
+  "H2D Latency": {
+   "min": 0.109375,
+   "max": 0.125977,
+   "mean": 0.113293,
+   "median": 0.113281,
+   "p99": 0.119141
+  },
+  "GPU Compute Time": {
+   "min": 12.5039,
+   "max": 12.8594,
+   "mean": 12.7026,
+   "median": 12.7031,
+   "p99": 12.749
+  },
+  "D2H Latency": {
+   "min": 0.0117188,
+   "max": 0.015625,
+   "mean": 0.0126928,
+   "median": 0.0126953,
+   "p99": 0.015625
+  },
+  "throughput_qps": 77.8712,
+  "onnx": "pi4/y11/yolo11n.onnx",
+  "power": {
+   "samples": 314,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 7101.789808917198,
+    "POM_5V_GPU": 3479.751592356688,
+    "POM_5V_CPU": 1359.0828025477706
+   },
+   "max_temp_c": {
+    "PLL": 44.0,
+    "CPU": 46.0,
+    "GPU": 46.5,
+    "AO": 54.5,
+    "thermal": 46.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    921
+   ],
+   "hot": false
+  },
+  "attempt": 1
+ }
+}

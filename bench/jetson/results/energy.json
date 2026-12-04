@@ -1,0 +1,1234 @@
+{
+ "idle_a": {
+  "wall_s": 300.0,
+  "mode": "idle",
+  "args": [],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 45.5,
+    "CPU-therm": 45.5,
+    "GPU-therm": 47.5,
+    "AO-therm": 56.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T01:49:45"
+  },
+  "power": {
+   "samples": 2413,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 1226.9017820140903,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 190.0153336096146
+   },
+   "max_temp_c": {
+    "PLL": 39.5,
+    "CPU": 40.5,
+    "GPU": 43.5,
+    "AO": 50.5,
+    "thermal": 41.75
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  }
+ },
+ "c_small_360_cv_f0": {
+  "hot_abort": null,
+  "frames": 4500,
+  "missed": 0,
+  "wall_s": 300.0,
+  "fps": 15.0,
+  "lat_ms_p50": 30.715431500539125,
+  "lat_ms_p99": 34.28167427953669,
+  "lat_ms_max": 41.25588900024013,
+  "mode": "c",
+  "args": [
+   "small_360_cv_f0"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 34.5,
+    "CPU-therm": 35.5,
+    "GPU-therm": 38.5,
+    "AO-therm": 44.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T01:57:12"
+  },
+  "power": {
+   "samples": 2647,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2131.549678881753,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 637.8432187381942
+   },
+   "max_temp_c": {
+    "PLL": 35.5,
+    "CPU": 37.5,
+    "GPU": 39.5,
+    "AO": 46.0,
+    "thermal": 38.5
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 142.1033119254502
+ },
+ "c_small_wide_360_cv_f0": {
+  "hot_abort": null,
+  "frames": 4275,
+  "missed": 225,
+  "wall_s": 300.02444168500006,
+  "fps": 14.248839114542486,
+  "lat_ms_p50": 70.14218599942978,
+  "lat_ms_p99": 71.03472034006701,
+  "lat_ms_max": 75.30500199936796,
+  "mode": "c",
+  "args": [
+   "small_wide_360_cv_f0"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 35.5,
+    "CPU-therm": 35.5,
+    "GPU-therm": 39.5,
+    "AO-therm": 45.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T02:02:14"
+  },
+  "power": {
+   "samples": 2824,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2978.923866855524,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 1364.931657223796
+   },
+   "max_temp_c": {
+    "PLL": 38.5,
+    "CPU": 42.0,
+    "GPU": 42.5,
+    "AO": 49.5,
+    "thermal": 42.25
+   },
+   "cpu_mhz_seen": [
+    204,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 209.06432046209358
+ },
+ "trt_dets_fp16": {
+  "hot_abort": null,
+  "frames": 4500,
+  "missed": 0,
+  "wall_s": 300.0,
+  "fps": 15.0,
+  "lat_ms_p50": 14.370723000865837,
+  "lat_ms_p99": 18.47537737850871,
+  "lat_ms_max": 19.382287999178516,
+  "mode": "trt",
+  "args": [
+   "trt/dets_fp16.engine"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 38.5,
+    "CPU-therm": 38.5,
+    "GPU-therm": 42.5,
+    "AO-therm": 48.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T02:07:20"
+  },
+  "power": {
+   "samples": 2385,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 1456.4184486373165,
+    "POM_5V_GPU": 140.00335429769393,
+    "POM_5V_CPU": 235.683857442348
+   },
+   "max_temp_c": {
+    "PLL": 38.5,
+    "CPU": 38.5,
+    "GPU": 39.5,
+    "AO": 49.0,
+    "thermal": 39.0
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    825,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    153,
+    230
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 97.09456324248777
+ },
+ "trt_detw_fp16": {
+  "hot_abort": null,
+  "frames": 4500,
+  "missed": 0,
+  "wall_s": 300.0,
+  "fps": 15.0,
+  "lat_ms_p50": 16.951069999777246,
+  "lat_ms_p99": 20.943180590384145,
+  "lat_ms_max": 23.048484999890206,
+  "mode": "trt",
+  "args": [
+   "trt/detw_fp16.engine"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 34.5,
+    "CPU-therm": 34.5,
+    "GPU-therm": 36.0,
+    "AO-therm": 44.0
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 153600000
+   },
+   "time": "2026-12-04T02:12:27"
+  },
+  "power": {
+   "samples": 2393,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 1438.3969912244045,
+    "POM_5V_GPU": 150.51441704972837,
+    "POM_5V_CPU": 228.5950689511074
+   },
+   "max_temp_c": {
+    "PLL": 34.0,
+    "CPU": 35.0,
+    "GPU": 35.5,
+    "AO": 44.5,
+    "thermal": 35.25
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    1036,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    153,
+    230,
+    307
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 95.89313274829364
+ },
+ "trt_yolopico_fp16": {
+  "hot_abort": null,
+  "frames": 4500,
+  "missed": 0,
+  "wall_s": 300.0,
+  "fps": 15.0,
+  "lat_ms_p50": 21.234624499811616,
+  "lat_ms_p99": 24.760156099218875,
+  "lat_ms_max": 32.89562400095747,
+  "mode": "trt",
+  "args": [
+   "trt/yolopico_fp16.engine"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 33.0,
+    "CPU-therm": 33.0,
+    "GPU-therm": 34.0,
+    "AO-therm": 41.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 153600000
+   },
+   "time": "2026-12-04T02:17:34"
+  },
+  "power": {
+   "samples": 2635,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2197.211764705882,
+    "POM_5V_GPU": 219.11119544592032,
+    "POM_5V_CPU": 483.20037950664135
+   },
+   "max_temp_c": {
+    "PLL": 34.5,
+    "CPU": 35.5,
+    "GPU": 36.0,
+    "AO": 44.0,
+    "thermal": 35.5
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    230,
+    307,
+    384,
+    537,
+    614
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 146.48078431372548
+ },
+ "trt_nanodet_fp16": {
+  "hot_abort": null,
+  "frames": 4500,
+  "missed": 0,
+  "wall_s": 300.0,
+  "fps": 15.0,
+  "lat_ms_p50": 22.763856999517884,
+  "lat_ms_p99": 28.445200219957787,
+  "lat_ms_max": 67.06368599952839,
+  "mode": "trt",
+  "args": [
+   "trt/nanodet_fp16.engine"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 34.0,
+    "CPU-therm": 36.0,
+    "GPU-therm": 35.5,
+    "AO-therm": 44.0
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 230400000
+   },
+   "time": "2026-12-04T02:22:43"
+  },
+  "power": {
+   "samples": 2748,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3496.4130276564774,
+    "POM_5V_GPU": 1039.948689956332,
+    "POM_5V_CPU": 596.7532751091703
+   },
+   "max_temp_c": {
+    "PLL": 40.0,
+    "CPU": 41.0,
+    "GPU": 42.0,
+    "AO": 50.0,
+    "thermal": 41.25
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    384,
+    691,
+    768,
+    844,
+    921
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 233.09420184376515
+ },
+ "trt_yolov8n_fp16": {
+  "hot_abort": null,
+  "frames": 4500,
+  "missed": 0,
+  "wall_s": 300.0,
+  "fps": 15.0,
+  "lat_ms_p50": 24.27110549979261,
+  "lat_ms_p99": 27.11865517072512,
+  "lat_ms_max": 31.216903000313323,
+  "mode": "trt",
+  "args": [
+   "trt/yolov8n_fp16.engine"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 40.0,
+    "CPU-therm": 41.5,
+    "GPU-therm": 41.0,
+    "AO-therm": 49.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 844800000
+   },
+   "time": "2026-12-04T02:27:53"
+  },
+  "power": {
+   "samples": 2677,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2817.936496077699,
+    "POM_5V_GPU": 506.94359357489725,
+    "POM_5V_CPU": 510.7568173328353
+   },
+   "max_temp_c": {
+    "PLL": 40.0,
+    "CPU": 41.5,
+    "GPU": 41.5,
+    "AO": 50.0,
+    "thermal": 41.25
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    460,
+    537,
+    614,
+    691,
+    768,
+    921
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 187.8624330718466
+ },
+ "trt_yolo11n_fp16": {
+  "hot_abort": null,
+  "frames": 4500,
+  "missed": 0,
+  "wall_s": 300.0,
+  "fps": 15.0,
+  "lat_ms_p50": 22.545524000634032,
+  "lat_ms_p99": 26.466617319692908,
+  "lat_ms_max": 30.18808100023307,
+  "mode": "trt",
+  "args": [
+   "trt/yolo11n_fp16.engine"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 40.0,
+    "CPU-therm": 40.0,
+    "GPU-therm": 41.0,
+    "AO-therm": 49.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T02:33:04"
+  },
+  "power": {
+   "samples": 2707,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2894.710749907647,
+    "POM_5V_GPU": 524.4203915773919,
+    "POM_5V_CPU": 574.4041374214999
+   },
+   "max_temp_c": {
+    "PLL": 40.0,
+    "CPU": 41.0,
+    "GPU": 42.5,
+    "AO": 50.5,
+    "thermal": 41.25
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    460,
+    537,
+    614,
+    691,
+    768,
+    921
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 192.98071666050978
+ },
+ "ncnn4_yolopico": {
+  "hot_abort": null,
+  "frames": 4500,
+  "missed": 0,
+  "wall_s": 300.0,
+  "fps": 15.0,
+  "lat_ms_p50": 23.39231399946584,
+  "lat_ms_p99": 30.920704740110523,
+  "lat_ms_max": 132.7091389994166,
+  "mode": "ncnn",
+  "args": [
+   "pi4/pico/yolopico_int8.ncnn.param",
+   "3x384x256"
+  ],
+  "threads": 4,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 40.0,
+    "CPU-therm": 40.5,
+    "GPU-therm": 41.5,
+    "AO-therm": 50.0
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 537600000
+   },
+   "time": "2026-12-04T02:38:14"
+  },
+  "power": {
+   "samples": 2797,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2833.8863067572397,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 1103.632463353593
+   },
+   "max_temp_c": {
+    "PLL": 41.0,
+    "CPU": 43.0,
+    "GPU": 43.0,
+    "AO": 50.5,
+    "thermal": 42.5
+   },
+   "cpu_mhz_seen": [
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 188.925753783816
+ },
+ "ncnn4_nanodet": {
+  "hot_abort": null,
+  "frames": 4492,
+  "missed": 8,
+  "wall_s": 300.0,
+  "fps": 14.973333333333333,
+  "lat_ms_p50": 50.31176049942587,
+  "lat_ms_p99": 56.578693469873556,
+  "lat_ms_max": 202.86301300075138,
+  "mode": "ncnn",
+  "args": [
+   "pi4/sonar_edge_cv/ort/nanodet_int8kl.ncnn.param",
+   "3x384x256"
+  ],
+  "threads": 4,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 40.0,
+    "CPU-therm": 40.0,
+    "GPU-therm": 42.0,
+    "AO-therm": 50.0
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T02:43:16"
+  },
+  "power": {
+   "samples": 2812,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 4785.646514935988,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 2748.556187766714
+   },
+   "max_temp_c": {
+    "PLL": 48.5,
+    "CPU": 51.0,
+    "GPU": 50.5,
+    "AO": 59.0,
+    "thermal": 50.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 319.6112988603732
+ },
+ "ncnn4_yolov8n": {
+  "hot_abort": null,
+  "frames": 4491,
+  "missed": 9,
+  "wall_s": 300.0,
+  "fps": 14.97,
+  "lat_ms_p50": 59.66119000004255,
+  "lat_ms_p99": 64.19732640006274,
+  "lat_ms_max": 226.47433299971453,
+  "mode": "ncnn",
+  "args": [
+   "pi4/sonar_edge_cv/ort/yolov8n_int8.ncnn.param",
+   "3x384x256"
+  ],
+  "threads": 4,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 47.0,
+    "CPU-therm": 48.5,
+    "GPU-therm": 49.0,
+    "AO-therm": 58.0
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T02:48:18"
+  },
+  "power": {
+   "samples": 2813,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 5172.961251333097,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 3023.74191254888
+   },
+   "max_temp_c": {
+    "PLL": 50.5,
+    "CPU": 53.5,
+    "GPU": 52.5,
+    "AO": 61.0,
+    "thermal": 52.5
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 345.5551938098261
+ },
+ "ncnn4_ssdlite": {
+  "hot_abort": null,
+  "frames": 4488,
+  "missed": 12,
+  "wall_s": 300.0,
+  "fps": 14.96,
+  "lat_ms_p50": 63.44454099962604,
+  "lat_ms_p99": 68.85992802006513,
+  "lat_ms_max": 215.60870299981616,
+  "mode": "ncnn",
+  "args": [
+   "pi4/sonar_edge_cv/ort/ssdlite_int8.ncnn.param",
+   "3x384x256"
+  ],
+  "threads": 4,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 49.0,
+    "CPU-therm": 49.5,
+    "GPU-therm": 51.0,
+    "AO-therm": 60.0
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T02:56:06"
+  },
+  "power": {
+   "samples": 2812,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 5420.599928876245,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 3258.5103129445233
+   },
+   "max_temp_c": {
+    "PLL": 51.5,
+    "CPU": 54.0,
+    "GPU": 53.5,
+    "AO": 62.0,
+    "thermal": 53.25
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 362.33956743825166
+ },
+ "ncnn4_yolo11n": {
+  "hot_abort": null,
+  "frames": 4490,
+  "missed": 10,
+  "wall_s": 300.0,
+  "fps": 14.966666666666667,
+  "lat_ms_p50": 64.11802349975915,
+  "lat_ms_p99": 72.15115331986452,
+  "lat_ms_max": 238.26543100039999,
+  "mode": "ncnn",
+  "args": [
+   "pi4/y11/yolo11n_int8.ncnn.param",
+   "3x384x256"
+  ],
+  "threads": 4,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 50.0,
+    "CPU-therm": 51.0,
+    "GPU-therm": 52.0,
+    "AO-therm": 60.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T03:04:34"
+  },
+  "power": {
+   "samples": 2814,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 5423.283226723525,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 3274.6151385927506
+   },
+   "max_temp_c": {
+    "PLL": 51.5,
+    "CPU": 54.0,
+    "GPU": 53.5,
+    "AO": 61.5,
+    "thermal": 53.75
+   },
+   "cpu_mhz_seen": [
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 362.3574539013491
+ },
+ "idle_b": {
+  "wall_s": 300.0,
+  "mode": "idle",
+  "args": [],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 50.0,
+    "CPU-therm": 50.5,
+    "GPU-therm": 52.0,
+    "AO-therm": 60.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T03:13:22"
+  },
+  "power": {
+   "samples": 2398,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 1216.1847372810676,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 191.53794829024187
+   },
+   "max_temp_c": {
+    "PLL": 40.5,
+    "CPU": 41.0,
+    "GPU": 42.5,
+    "AO": 50.5,
+    "thermal": 41.5
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    710,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  }
+ },
+ "long_c_dets": {
+  "hot_abort": null,
+  "frames": 27000,
+  "missed": 0,
+  "wall_s": 1800.0,
+  "fps": 15.0,
+  "lat_ms_p50": 30.499241500365315,
+  "lat_ms_p99": 33.78906330863174,
+  "lat_ms_max": 46.514769999703276,
+  "mode": "c",
+  "args": [
+   "small_360_cv_f0"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 35.0,
+    "CPU-therm": 35.5,
+    "GPU-therm": 39.0,
+    "AO-therm": 44.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T03:21:49"
+  },
+  "power": {
+   "samples": 15955,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2104.4549044186774,
+    "POM_5V_GPU": 0.0,
+    "POM_5V_CPU": 626.4785960513946
+   },
+   "max_temp_c": {
+    "PLL": 36.0,
+    "CPU": 38.5,
+    "GPU": 40.0,
+    "AO": 45.5,
+    "thermal": 38.5
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    76
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 140.29699362791183
+ },
+ "long_trt_yolov8n": {
+  "hot_abort": null,
+  "frames": 27000,
+  "missed": 0,
+  "wall_s": 1800.0,
+  "fps": 15.0,
+  "lat_ms_p50": 24.08620350070123,
+  "lat_ms_p99": 26.105568970779125,
+  "lat_ms_max": 31.132338001043536,
+  "mode": "trt",
+  "args": [
+   "trt/yolov8n_fp16.engine"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 35.0,
+    "CPU-therm": 35.0,
+    "GPU-therm": 39.0,
+    "AO-therm": 44.5
+   },
+   "clocks": {
+    "cpu_khz": [
+     1479000,
+     1479000,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T03:51:52"
+  },
+  "power": {
+   "samples": 16089,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 2783.17508856983,
+    "POM_5V_GPU": 496.000559388402,
+    "POM_5V_CPU": 501.07315557213
+   },
+   "max_temp_c": {
+    "PLL": 40.0,
+    "CPU": 41.0,
+    "GPU": 41.5,
+    "AO": 49.5,
+    "thermal": 40.75
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    460,
+    537,
+    614,
+    691,
+    768,
+    921
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 185.54500590465534
+ },
+ "trt_ssdlite_fp16": {
+  "hot_abort": null,
+  "frames": 4500,
+  "missed": 0,
+  "wall_s": 300.0,
+  "fps": 15.0,
+  "lat_ms_p50": 24.724071998207364,
+  "lat_ms_p99": 28.532765989912154,
+  "lat_ms_max": 30.43995900225127,
+  "mode": "trt",
+  "args": [
+   "trt/ssdlite_fp16.engine"
+  ],
+  "threads": 1,
+  "target_fps": 15.0,
+  "board_before": {
+   "nvpmodel": "NV Power Mode: MAXN 0",
+   "temps": {
+    "PLL-therm": 44.5,
+    "CPU-therm": 45.5,
+    "GPU-therm": 46.0,
+    "AO-therm": 55.0
+   },
+   "clocks": {
+    "cpu_khz": [
+     825600,
+     825600,
+     1479000,
+     1479000
+    ],
+    "gpu_hz": 76800000
+   },
+   "time": "2026-12-04T05:00:14"
+  },
+  "power": {
+   "samples": 2738,
+   "interval_ms": 100,
+   "mean_mw": {
+    "POM_5V_IN": 3884.5394448502557,
+    "POM_5V_GPU": 1350.4766252739225,
+    "POM_5V_CPU": 610.7260774287802
+   },
+   "max_temp_c": {
+    "PLL": 44.0,
+    "CPU": 46.0,
+    "GPU": 46.5,
+    "AO": 55.0,
+    "thermal": 45.75
+   },
+   "cpu_mhz_seen": [
+    102,
+    204,
+    307,
+    403,
+    518,
+    614,
+    710,
+    825,
+    921,
+    1036,
+    1132,
+    1224,
+    1326,
+    1428,
+    1479
+   ],
+   "gpu_mhz_seen": [
+    768,
+    921
+   ],
+   "hot": false
+  },
+  "energy_mj_per_frame": 258.96929632335036
+ }
+}

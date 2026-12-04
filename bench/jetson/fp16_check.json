@@ -1,23 +1,51 @@
 {
  "dets": {
-  "onnx_fp32": 0.6528254467903123
+  "onnx_fp32": 0.6528254467903123,
+  "trt_fp32": 0.6528254467903123,
+  "trt_fp16": 0.6523949316985709,
+  "trt_fp32_minus_onnx_points": 0.0,
+  "trt_fp16_minus_onnx_points": -0.043051509174141245
  },
  "detw": {
-  "onnx_fp32": 0.7040964112612018
+  "onnx_fp32": 0.7040964112612018,
+  "trt_fp32": 0.7040964112612018,
+  "trt_fp16": 0.7049734074018864,
+  "trt_fp32_minus_onnx_points": 0.0,
+  "trt_fp16_minus_onnx_points": 0.08769961406845939
  },
  "yolopico": {
-  "onnx_fp32": 0.6287880301208827
+  "onnx_fp32": 0.6287880301208827,
+  "trt_fp32": 0.6287880301208827,
+  "trt_fp16": 0.6297079097033036,
+  "trt_fp32_minus_onnx_points": 0.0,
+  "trt_fp16_minus_onnx_points": 0.09198795824209016
  },
  "nanodet": {
-  "onnx_fp32": 0.7688901876034475
+  "onnx_fp32": 0.7688901876034475,
+  "trt_fp32": 0.7688901876034475,
+  "trt_fp16": 0.768996814118312,
+  "trt_fp32_minus_onnx_points": 0.0,
+  "trt_fp16_minus_onnx_points": 0.010662651486448294
  },
  "yolov8n": {
-  "onnx_fp32": 0.7526926137734535
+  "onnx_fp32": 0.7526926137734535,
+  "trt_fp32": 0.7526926137734535,
+  "trt_fp16": 0.7533785480458447,
+  "trt_fp32_minus_onnx_points": 0.0,
+  "trt_fp16_minus_onnx_points": 0.06859342723911643
  },
  "ssdlite": {
-  "onnx_fp32": 0.6677418265100531
+  "onnx_fp32": 0.6677418265100531,
+  "trt_fp32": 0.6677418265100531,
+  "trt_fp16": 0.6680904589455068,
+  "trt_fp32_minus_onnx_points": 0.0,
+  "trt_fp16_minus_onnx_points": 0.03486324354536885
  },
  "yolo11n": {
-  "onnx_fp32": 0.6184827757591986
+  "onnx_fp32": 0.6184827757591986,
+  "trt_fp32": 0.6184827757591986,
+  "trt_fp16": 0.617219385947391,
+  "trt_fp32_minus_onnx_points": 0.0,
+  "trt_fp16_minus_onnx_points": -0.12633898118076248
  }
 }
