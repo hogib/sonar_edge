@@ -20,6 +20,11 @@ measures ncnn the way the C runtime was measured: a standalone C++ program.
     Amended 2026-12-04, before any timed run: the first Pi 2 build used
     `-mcpu=cortex-a7 -mfpu=neon-vfpv4` and failed to compile ncnn's fp16 paths. The Pi 4 build
     with `-mcpu=cortex-a72` was rebuilt the same way, for consistency with the wheel.
+    Second amendment, same day: Raspbian's GCC targets ARMv6 by default, so the build without flags
+    had no NEON. Its first two Pi 2 runs were much slower than the wheel: Det-S with 4 threads
+    101 ms against 34.1 ms, YOLOv8-pico with 1 thread 464 ms against 215 ms. They were discarded.
+    The Pi 2 build now uses the flags of ncnn's own `arm-linux-gnueabihf` toolchain file,
+    `-march=armv7-a -mfpu=neon -mfloat-abi=hard`.
 - **Program:** `bench/ncnn_standalone/ncnn_mem.cpp`.
   - Loads one `.param`/`.bin` pair and runs the network on a fixed input of the network's size
     (seeded pseudo-random values; ncnn's speed does not depend on the values).
