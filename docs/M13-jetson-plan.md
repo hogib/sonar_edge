@@ -219,3 +219,29 @@ is another wired machine on the same LAN, `mouseb`.
 - **Link checks on mouseb:** TCP throughput mouseb → Jetson was 934 Mbit/s (`tcp_path.py`, 500 MB;
   laptop → Pi 4 in M9: 941). Stream correctness, rerun with mouseb sending: 195 / 195 identical.
 - **Timed run:** started 09:44, with mouseb otherwise idle (load average 0.04).
+
+**Result (09:44–10:15).**
+
+| | Jetson Nano, 1 worker | Pi 4, 1 worker (M9) |
+|---|---|---|
+| Frames processed | 27,000 / 27,000 (15.0 fps) | 26,993 / 27,000 |
+| Dropped | 0 | 7 (0.03%) |
+| Latency p50 / p95 / p99 / max | 39.6 / 47.9 / 54.6 / 145 ms | 29.9 / 31.9 / 47.3 / 352 ms |
+| Deadline (66.7 ms) met | 99.94% of produced | 99.95% |
+| Receive to result, p50 | 33.5 ms | 21.3 ms |
+| Stages: front end / network / decode | 2.42 / 29.84 / 0.50 ms | 0.55 / 20.35 / 0.38 ms |
+| CPU load, mean | 18% | 9% |
+| Temperature start / end / max | 36.0 / 42.5 / 43.5 °C | 49.6 / 53.5 / 56.9 °C |
+| Input power, energy per frame | 2.16 W, 144 mJ | not measured |
+
+**Reading.**
+- The pre-registered condition holds (under 1% dropped, no thermal stop). The Jetson was added to
+  Table `tab:stream`, the Results text and Supplement S6 on the paper branch `jetson`.
+- The energy figure, 144 mJ per frame, agrees with the §3 30-minute paced run of Det-S, which
+  measured 140 mJ.
+- The front end takes 2.4 ms here, against 0.55 ms on the Pi 4. It was not investigated; at a
+  66.7 ms period it does not matter.
+
+Raw files: `bench/stream/raw/jetson/`, `bench/stream/summary_jetson_long.json`. The correctness rerun
+with mouseb sending is in `summary_jetson_correct_mouseb.json`; the `raw/jetson/correct_small.*`
+files are from that rerun.
