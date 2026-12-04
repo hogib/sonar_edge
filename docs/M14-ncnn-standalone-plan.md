@@ -74,3 +74,31 @@ event; the maximum temperature was 50.8 °C. The raw results are in
 - **Memory:** without Python, ncnn needs a quarter (Det-S) to three fifths (YOLOv8n) of the memory
   the Python processes used. The process's own baseline is 2.9 MiB.
 - **Pending:** the Pi 4 runs, for Table VI's memory column.
+
+## Results: Raspberry Pi 4 (2026-12-04, 17:53–18:07)
+
+Static aarch64 build of `ncnn_mem.cpp` (ncnn 20261020, default flags, cross-compiled), run by
+`bench/ncnn_standalone/run_pi4.sh` on the same files as the paper's Pi 4 ncnn timings (Det-S:
+`c7/dets_c7_int8kl`). No thermal event; the maximum temperature was 65.7 °C. Raw results:
+`bench/ncnn_standalone/results/pi4.jsonl` and `pi4.log`.
+
+| Model (int8) | 1 thread, ms (paper) | 4 threads, ms (paper) | Largest difference | Peak memory, MiB: standalone (Python) | fp32 standalone, MiB |
+|---|---|---|---|---|---|
+| Det-S | 11.6 (11.9) | 5.5 (5.8) | 5.8% | 6.6 (40.9) | 14.4 |
+| YOLOv8-pico | 26.4 (27.5) | 19.5 (19.7) | 4.2% | 12.4 (46.9) | 13.7 |
+| NanoDet-Plus-m | 108.6 (111.9) | 63.1 (62.7) | 3.0% | 17.8 (52.4) | 21.2 |
+| YOLOv8n | 129.8 (131.6) | 68.2 (68.2) | 1.4% | 35.5 (68.7) | 75.4 |
+| SSDLite | 133.5 (136.8) | 76.3 (76.7) | 2.4% | 26.3 (60.6) | 40.2 |
+| YOLO11n | 135.7 (137.8) | 70.5 (70.0) | 1.5% | 28.1 (61.1) | 53.5 |
+
+Memory is the larger of the 1- and 4-thread peaks. The process's own baseline is 1.3 MiB.
+
+**Reading, as pre-registered.**
+- **Latency:** every model is within 10% of the Python-wheel timings, so the paper's ncnn latencies
+  stand.
+- **Memory:** standalone int8 ncnn needs 6.6 MiB (Det-S) to 35.5 MiB (YOLOv8n), against 40.9–68.7
+  MiB from Python. Table VI's memory column can now be filled for ncnn.
+- **Effect on a paper claim (for the user to decide):** the Discussion's "25 times less memory in
+  the integer runtime than under a general inference engine" compares the C runtime (2.3 MB) with
+  ONNX Runtime run from Python (58.1 MB). Against standalone ncnn int8 on the same network
+  (6.6 MiB), the C runtime needs about a third of the memory.
