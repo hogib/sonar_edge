@@ -51,3 +51,26 @@ measures ncnn the way the C runtime was measured: a standalone C++ program.
   model on one thread, this is reported, and the user decides whether the table changes. Below 10%,
   the standalone latencies are only recorded here.
 - **Pi 2 memory:** the values go to Supplement S5 next to the Pi 4 ones.
+
+## Results: Raspberry Pi 2 (2026-12-04, 12:35–12:50)
+
+The build used ncnn 20261020 with `-march=armv7-a -mfpu=neon -mfloat-abi=hard`. There was no thermal
+event; the maximum temperature was 50.8 °C. The raw results are in
+`bench/ncnn_standalone/results/pi2.jsonl`; the discarded runs of the build without NEON are in
+`pi2_noneon_discarded.jsonl`.
+
+| Model (int8) | 1 thread, ms (paper) | 4 threads, ms (paper) | Largest difference | Peak memory, MiB: standalone (Python) |
+|---|---|---|---|---|
+| Det-S | 87.8 (91.4) | 34.3 (34.1) | 3.9% | 8.3 (32.2) |
+| YOLOv8-pico | 210.3 (215.4) | 133.5 (131.2) | 2.4% | 13.8 (38.8) |
+| NanoDet-Plus-m | 738.1 (751.7) | 311.5 (318.2) | 2.1% | 19.1 (45.4) |
+| YOLOv8n | 862.3 (879.7) | 319.8 (321.9) | 2.0% | 35.6 (60.9) |
+| SSDLite | 1010.2 (1050.6) | 374.9 (391.2) | 4.2% | 27.6 (52.9) |
+| YOLO11n | 965.5 (988.2) | 347.0 (352.4) | 2.3% | 27.9 (52.4) |
+
+**Reading, as pre-registered.**
+- **Latency:** every model is within 10% of the Python-wheel timings, so the paper's ncnn latencies
+  stand.
+- **Memory:** without Python, ncnn needs a quarter (Det-S) to three fifths (YOLOv8n) of the memory
+  the Python processes used. The process's own baseline is 2.9 MiB.
+- **Pending:** the Pi 4 runs, for Table VI's memory column.
