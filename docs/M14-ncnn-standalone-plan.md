@@ -14,8 +14,12 @@ measures ncnn the way the C runtime was measured: a standalone C++ program.
 
 - **Engine:** ncnn built from the source tag `20261020`, the version of the pip wheel used for
   every ncnn number in the paper. Release build, OpenMP on, Vulkan off, tools off.
-  - Pi 4: cross-compiled on the laptop (`aarch64-linux-gnu`, `-mcpu=cortex-a72`), statically linked.
-  - Pi 2: built on the board (`-mcpu=cortex-a7 -mfpu=neon-vfpv4`, as the C runtime), cmake from pip.
+  - Pi 4: cross-compiled on the laptop (`aarch64-linux-gnu`), statically linked.
+  - Pi 2: built on the board, with cmake from pip.
+  - Both use ncnn's default compiler flags and its runtime CPU dispatch, as the pip wheel does.
+    Amended 2026-12-04, before any timed run: the first Pi 2 build used
+    `-mcpu=cortex-a7 -mfpu=neon-vfpv4` and failed to compile ncnn's fp16 paths. The Pi 4 build
+    with `-mcpu=cortex-a72` was rebuilt the same way, for consistency with the wheel.
 - **Program:** `bench/ncnn_standalone/ncnn_mem.cpp`.
   - Loads one `.param`/`.bin` pair and runs the network on a fixed input of the network's size
     (seeded pseudo-random values; ncnn's speed does not depend on the values).

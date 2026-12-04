@@ -11,14 +11,13 @@ if [ ! -f build/src/libncnn.a ]; then
   mkdir -p build && cd build
   $CM ../src -DCMAKE_BUILD_TYPE=Release -DNCNN_VULKAN=OFF -DNCNN_OPENMP=ON -DNCNN_BUILD_TOOLS=OFF \
       -DNCNN_BUILD_EXAMPLES=OFF -DNCNN_BUILD_BENCHMARK=OFF -DNCNN_BUILD_TESTS=OFF -DNCNN_PYTHON=OFF \
-      -DNCNN_SHARED_LIB=OFF -DCMAKE_C_FLAGS="-mcpu=cortex-a7 -mfpu=neon-vfpv4 -mfloat-abi=hard" \
-      -DCMAKE_CXX_FLAGS="-mcpu=cortex-a7 -mfpu=neon-vfpv4 -mfloat-abi=hard" > ../cmake.log 2>&1 || { echo "cmake failed"; exit 1; }
+      -DNCNN_SHARED_LIB=OFF > ../cmake.log 2>&1 || { echo "cmake failed"; exit 1; }
   echo "build start $(date +%T)"
   nice make -j2 > ../make.log 2>&1 || { echo "make failed"; tail -20 ../make.log; exit 1; }
   echo "build done $(date +%T)"
   cd $D
 fi
-g++ -O2 -mcpu=cortex-a7 -mfpu=neon-vfpv4 -mfloat-abi=hard -fopenmp -Isrc/src -Ibuild/src ncnn_mem.cpp \
+g++ -O2 -fopenmp -Isrc/src -Ibuild/src ncnn_mem.cpp \
     build/src/libncnn.a -o ncnn_mem -lpthread || { echo "link failed"; exit 1; }
 
 temp() { vcgencmd measure_temp | sed "s/temp=//; s/'C//"; }
