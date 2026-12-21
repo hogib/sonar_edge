@@ -1,0 +1,2 @@
+stream: connected to 192.168.1.117:5802, 3 worker(s), policy latest, 5 slots
+stream: 1810.1 s, received 27000, processed 26673 (14.74 fps), dropped 327, gaps 0

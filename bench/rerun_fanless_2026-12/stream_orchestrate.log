@@ -1,0 +1,70 @@
+20:31:00 pi4 bench finished: ALL DONE 20:28:36
+20:31:00 pi4 correct start
+pi4 correct_small: processed 195/195 (None fps), lat p50 23.2 p95 23.98 p99 40.77 ms, met 100.0%, temp 51.6->52.1 (max 53.5), thr ['0x0']
+pi4 correct_segdice: processed 195/195 (None fps), lat p50 24.72 p95 25.17 p99 47.75 ms, met 100.0%, temp 51.1->51.6 (max 53.5), thr ['0x0']
+20:42:25 pi4 correct exit 0
+20:42:25 pi4 sweep start
+pi4 sw_small_w1_f15_latest: processed 900/900 (15.0 fps), lat p50 22.57 p95 23.39 p99 39.59 ms, met 100.0%, temp 52.1->54.0 (max 56.0), thr ['0x0']
+pi4 sw_small_w1_f15_queue: processed 900/900 (15.0 fps), lat p50 22.82 p95 23.55 p99 40.12 ms, met 100.0%, temp 51.1->54.5 (max 55.5), thr ['0x0']
+pi4 sw_small_w2_f15_latest: processed 900/900 (15.0 fps), lat p50 22.49 p95 39.39 p99 44.36 ms, met 100.0%, temp 52.1->53.5 (max 55.5), thr ['0x0']
+pi4 sw_small_w2_f15_queue: processed 900/900 (15.0 fps), lat p50 22.7 p95 39.49 p99 44.9 ms, met 100.0%, temp 51.1->53.5 (max 55.5), thr ['0x0']
+pi4 sw_small_w4_f15_latest: processed 900/900 (15.0 fps), lat p50 22.55 p95 33.39 p99 49.36 ms, met 100.0%, temp 52.1->53.5 (max 55.0), thr ['0x0']
+pi4 sw_small_w4_f15_queue: processed 900/900 (15.0 fps), lat p50 22.71 p95 39.98 p99 49.29 ms, met 99.89%, temp 51.1->52.1 (max 54.5), thr ['0x0']
+pi4 sw_small_w1_f30_latest: processed 1800/1800 (30.0 fps), lat p50 22.45 p95 22.91 p99 33.23 ms, met 99.0%, temp 51.6->55.5 (max 58.4), thr ['0x0']
+pi4 sw_small_w1_f30_queue: processed 1800/1800 (30.0 fps), lat p50 22.2 p95 22.55 p99 25.43 ms, met 99.39%, temp 51.6->55.5 (max 57.4), thr ['0x0']
+pi4 sw_small_w2_f30_latest: processed 1800/1800 (30.0 fps), lat p50 22.5 p95 23.03 p99 39.78 ms, met 98.0%, temp 50.6->55.5 (max 57.9), thr ['0x0']
+pi4 sw_small_w2_f30_queue: processed 1800/1800 (30.0 fps), lat p50 22.33 p95 22.82 p99 39.6 ms, met 98.22%, temp 51.1->56.0 (max 57.9), thr ['0x0']
+pi4 sw_small_w4_f30_latest: processed 1800/1800 (30.0 fps), lat p50 22.49 p95 36.21 p99 45.19 ms, met 93.72%, temp 50.6->55.0 (max 58.4), thr ['0x0']
+pi4 sw_small_w4_f30_queue: processed 1800/1800 (30.0 fps), lat p50 22.48 p95 39.48 p99 44.12 ms, met 87.56%, temp 51.6->55.5 (max 58.4), thr ['0x0']
+pi4 sw_small_w1_f60_latest: processed 2725/3600 (45.42 fps), lat p50 30.9 p95 38.58 p99 39.32 ms, met 0.0%, temp 51.6->56.0 (max 59.9), thr ['0x0']
+pi4 sw_small_w1_f60_queue: processed 3109/3600 (51.82 fps), lat p50 5802.01 p95 6287.65 p99 6890.62 ms, met 0.0%, temp 51.6->57.9 (max 60.3), thr ['0x0']
+pi4 sw_small_w2_f60_latest: processed 3600/3600 (60.0 fps), lat p50 22.9 p95 23.27 p99 25.0 ms, met 0.0%, temp 51.6->59.4 (max 62.3), thr ['0x0']
+pi4 sw_small_w2_f60_queue: processed 3600/3600 (60.0 fps), lat p50 22.62 p95 23.12 p99 26.55 ms, met 0.0%, temp 51.6->59.4 (max 62.3), thr ['0x0']
+pi4 sw_small_w4_f60_latest: processed 3600/3600 (60.0 fps), lat p50 22.93 p95 23.69 p99 36.92 ms, met 0.0%, temp 51.1->58.4 (max 61.8), thr ['0x0']
+pi4 sw_small_w4_f60_queue: processed 3600/3600 (60.0 fps), lat p50 22.69 p95 23.45 p99 36.78 ms, met 0.0%, temp 51.1->59.4 (max 61.8), thr ['0x0']
+pi4 sw_small_w1_f120_latest: processed 2751/7200 (45.85 fps), lat p50 26.84 p95 30.55 p99 31.04 ms, met 0.0%, temp 51.1->53.5 (max 59.9), thr ['0x0']
+pi4 sw_small_w2_f120_latest: processed 5360/7200 (89.33 fps), lat p50 26.18 p95 30.69 p99 31.58 ms, met 0.0%, temp 51.1->56.9 (max 66.2), thr ['0x0']
+pi4 sw_small_w4_f120_latest: processed 7194/7200 (119.9 fps), lat p50 23.31 p95 25.27 p99 34.53 ms, met 0.0%, temp 51.6->58.4 (max 70.1), thr ['0x0']
+pi4 sw_segdice_w1_f15_latest: processed 900/900 (15.0 fps), lat p50 23.8 p95 24.4 p99 41.71 ms, met 100.0%, temp 50.1->53.5 (max 54.0), thr ['0x0']
+pi4 sw_segdice_w1_f15_queue: processed 900/900 (15.0 fps), lat p50 23.97 p95 24.7 p99 42.04 ms, met 100.0%, temp 50.6->52.5 (max 54.5), thr ['0x0']
+23:15:02 pi4 sweep exit 0
+23:15:02 pi4 long start
+pi4 long_small_w1_f15_latest: processed 26998/27000 (15.0 fps), lat p50 22.32 p95 23.66 p99 39.21 ms, met 99.98%, temp 50.6->51.6 (max 57.4), thr ['0x0']
+23:50:27 pi4 long exit 0
+23:50:36 pi2 bench finished: ALL DONE 20:06:27
+23:50:36 pi2 correct start
+pi2 correct_small: processed 195/195 (None fps), lat p50 5986.96 p95 11031.16 p99 11469.72 ms, met 0.0%, temp 36.9->37.9 (max 40.1), thr ['0x0']
+pi2 correct_segdice: processed 195/195 (None fps), lat p50 6282.82 p95 11590.46 p99 12064.29 ms, met 0.0%, temp 39.0->39.0 (max 40.1), thr ['0x0']
+23:51:57 pi2 correct exit 0
+23:51:57 pi2 sweep start
+pi2 sw_small_w1_f5_latest: processed 300/300 (5.0 fps), lat p50 138.18 p95 142.16 p99 160.25 ms, met 99.33%, temp 40.1->39.5 (max 41.2), thr ['0x0']
+pi2 sw_small_w1_f5_queue: processed 300/300 (5.0 fps), lat p50 137.34 p95 151.52 p99 159.47 ms, met 99.33%, temp 40.1->40.1 (max 40.6), thr ['0x0']
+pi2 sw_small_w2_f5_latest: processed 300/300 (5.0 fps), lat p50 138.2 p95 160.11 p99 167.93 ms, met 99.33%, temp 40.6->40.1 (max 41.2), thr ['0x0']
+pi2 sw_small_w2_f5_queue: processed 300/300 (5.0 fps), lat p50 140.0 p95 162.01 p99 166.17 ms, met 99.33%, temp 40.1->40.1 (max 41.2), thr ['0x0']
+pi2 sw_small_w3_f5_latest: processed 300/300 (5.0 fps), lat p50 138.15 p95 160.63 p99 166.98 ms, met 99.0%, temp 41.2->40.6 (max 42.2), thr ['0x0']
+pi2 sw_small_w3_f5_queue: processed 300/300 (5.0 fps), lat p50 139.36 p95 162.13 p99 172.01 ms, met 99.0%, temp 41.2->41.2 (max 41.7), thr ['0x0']
+pi2 sw_small_w4_f5_latest: processed 300/300 (5.0 fps), lat p50 138.09 p95 161.86 p99 260.06 ms, met 98.67%, temp 41.7->41.7 (max 42.2), thr ['0x0']
+pi2 sw_small_w4_f5_queue: processed 300/300 (5.0 fps), lat p50 138.39 p95 161.37 p99 260.4 ms, met 98.67%, temp 41.7->40.1 (max 42.2), thr ['0x0']
+pi2 sw_small_w1_f10_latest: processed 450/600 (7.5 fps), lat p50 185.33 p95 237.16 p99 240.52 ms, met 0.0%, temp 41.7->41.2 (max 43.3), thr ['0x0']
+pi2 sw_small_w1_f10_queue: processed 568/600 (9.47 fps), lat p50 8571.08 p95 15954.88 p99 16600.44 ms, met 0.0%, temp 42.2->42.8 (max 43.3), thr ['0x0']
+pi2 sw_small_w2_f10_latest: processed 600/600 (10.0 fps), lat p50 140.84 p95 149.74 p99 160.06 ms, met 0.0%, temp 42.2->42.8 (max 44.9), thr ['0x0']
+pi2 sw_small_w2_f10_queue: processed 600/600 (10.0 fps), lat p50 139.89 p95 148.5 p99 162.99 ms, met 0.0%, temp 42.8->43.3 (max 45.5), thr ['0x0']
+pi2 sw_small_w3_f10_latest: processed 600/600 (10.0 fps), lat p50 140.64 p95 152.07 p99 168.8 ms, met 0.0%, temp 43.9->43.9 (max 45.5), thr ['0x0']
+pi2 sw_small_w3_f10_queue: processed 600/600 (10.0 fps), lat p50 140.83 p95 154.74 p99 162.8 ms, met 0.0%, temp 43.9->44.4 (max 46.0), thr ['0x0']
+pi2 sw_small_w4_f10_latest: processed 598/600 (9.97 fps), lat p50 140.73 p95 162.18 p99 267.62 ms, met 0.0%, temp 44.4->42.8 (max 45.5), thr ['0x0']
+pi2 sw_small_w4_f10_queue: processed 600/600 (10.0 fps), lat p50 140.48 p95 163.7 p99 460.82 ms, met 0.0%, temp 44.4->44.4 (max 46.5), thr ['0x0']
+pi2 sw_small_w1_f15_latest: processed 444/900 (7.4 fps), lat p50 176.03 p95 205.18 p99 255.46 ms, met 0.0%, temp 44.9->42.8 (max 45.5), thr ['0x0']
+pi2 sw_small_w1_f15_queue: processed 554/900 (9.23 fps), lat p50 17856.49 p95 23074.96 p99 24469.79 ms, met 0.0%, temp 43.3->44.4 (max 44.9), thr ['0x0']
+pi2 sw_small_w2_f15_latest: processed 865/900 (14.42 fps), lat p50 158.67 p95 207.38 p99 262.82 ms, met 0.0%, temp 44.9->44.4 (max 47.6), thr ['0x0']
+pi2 sw_small_w2_f15_queue: processed 900/900 (15.0 fps), lat p50 1399.3 p95 3012.85 p99 3060.87 ms, met 0.0%, temp 44.9->46.5 (max 48.2), thr ['0x0']
+pi2 sw_small_w3_f15_latest: processed 874/900 (14.57 fps), lat p50 141.93 p95 186.68 p99 509.94 ms, met 0.0%, temp 46.5->44.9 (max 48.7), thr ['0x0']
+pi2 sw_small_w3_f15_queue: processed 900/900 (15.0 fps), lat p50 143.23 p95 194.08 p99 349.55 ms, met 0.0%, temp 45.5->46.5 (max 48.7), thr ['0x0']
+pi2 sw_small_w4_f15_latest: processed 900/900 (15.0 fps), lat p50 142.42 p95 162.67 p99 212.17 ms, met 0.0%, temp 45.5->46.0 (max 48.7), thr ['0x0']
+pi2 sw_small_w4_f15_queue: processed 900/900 (15.0 fps), lat p50 142.52 p95 283.33 p99 721.42 ms, met 0.0%, temp 46.5->45.5 (max 49.8), thr ['0x0']
+pi2 sw_segdice_w3_f15_latest: processed 876/900 (14.6 fps), lat p50 150.4 p95 182.9 p99 307.22 ms, met 0.0%, temp 46.5->45.5 (max 49.8), thr ['0x0']
+pi2 sw_segdice_w4_f15_latest: processed 851/900 (14.18 fps), lat p50 151.28 p95 207.41 p99 910.68 ms, met 0.0%, temp 46.0->45.5 (max 49.8), thr ['0x0']
+00:27:35 pi2 sweep exit 0
+00:27:35 pi2 long start
+01:17:29 pi2 long RETRY start (main session; monitor in stream/pi2_long_retry/)
+pi2 long_small_w3_f15_latest: processed 26673/27000 (14.82 fps), lat p50 144.62 p95 161.22 p99 209.68 ms, met 0.0%, temp 42.8->46.5 (max 51.9), thr ['0x0']
+01:50:41 pi2 long RETRY exit 0

@@ -1,0 +1,29 @@
+{
+ "long_small_w3_f15_latest": {
+  "produced": 27000,
+  "acked": 26817,
+  "processed": null,
+  "processed_fps": 14.9,
+  "dropped_pct": 0.68,
+  "latency_ms": {
+   "p50": 144.01,
+   "p95": 151.45,
+   "p99": 193.73,
+   "max": 3016.6
+  },
+  "proc_ms_mean": null,
+  "temp_c": {
+   "start": null,
+   "end": null,
+   "max": null
+  },
+  "throttled": null,
+  "note": "server-side only (ack log + server log on mouseb): the board stopped responding after the run (ssh reset, then no ping), so its client JSONL and temperature/throttle samples could not be fetched; processed = acked here, so dropped_pct is an upper bound",
+  "board": "pi2",
+  "tag": "long_small_w3_f15_latest",
+  "workers": 3,
+  "policy": "latest",
+  "fps": 15.0,
+  "duration_s": 1800.0
+ }
+}

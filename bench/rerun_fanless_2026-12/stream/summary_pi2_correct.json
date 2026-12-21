@@ -1,0 +1,132 @@
+{
+ "correct_small": {
+  "produced": 195,
+  "processed": 195,
+  "acked": 173,
+  "processed_fps": null,
+  "dropped_latest": 0,
+  "gaps": 0,
+  "dropped_pct": 0.0,
+  "latency_ms": {
+   "p50": 5986.96,
+   "p95": 11031.16,
+   "p99": 11469.72,
+   "max": 11578.96,
+   "mean": 5965.37
+  },
+  "recv_to_done_ms": {
+   "p50": 4336.89,
+   "p95": 4373.23,
+   "p99": 4376.5,
+   "max": 4377.38
+  },
+  "wait_ms": {
+   "p50": 4205.65,
+   "p95": 4241.45
+  },
+  "proc_ms_mean": 132.41990256410256,
+  "stage_ms_mean": {
+   "frontend": 3.506738461538461,
+   "network": 124.272,
+   "decode": 1.1943076923076923,
+   "seg": 0.0009897435897435899,
+   "total": 128.97384102564104
+  },
+  "deadline_ms": 66.66666666666667,
+  "deadline_met_pct_of_produced": 0.0,
+  "deadline_met_pct_of_processed": 0.0,
+  "queue_depth": {
+   "mean": 27.23076923076923,
+   "max": 33
+  },
+  "temp_c": {
+   "start": 36.9,
+   "end": 37.9,
+   "max": 40.1
+  },
+  "arm_mhz": {
+   "min": 600.0,
+   "median": 900.0
+  },
+  "throttled": [
+   "0x0"
+  ],
+  "cpu_pct_mean": 25.8125,
+  "emission_lag": "mean 1 us, max 56 us",
+  "board": "pi2",
+  "tag": "correct_small",
+  "model": "small",
+  "workers": 1,
+  "policy": "queue",
+  "fps": 15.0,
+  "duration_s": 0,
+  "wall_s": 33.6,
+  "temp_before_c": 37.9,
+  "cool_wait_s": 1
+ },
+ "correct_segdice": {
+  "produced": 195,
+  "processed": 195,
+  "acked": 164,
+  "processed_fps": null,
+  "dropped_latest": 0,
+  "gaps": 0,
+  "dropped_pct": 0.0,
+  "latency_ms": {
+   "p50": 6282.82,
+   "p95": 11590.46,
+   "p99": 12064.29,
+   "max": 12186.75,
+   "mean": 6267.46
+  },
+  "recv_to_done_ms": {
+   "p50": 4574.63,
+   "p95": 4614.82,
+   "p99": 4615.48,
+   "max": 4616.23
+  },
+  "wait_ms": {
+   "p50": 4436.33,
+   "p95": 4476.61
+  },
+  "proc_ms_mean": 139.57950256410257,
+  "stage_ms_mean": {
+   "frontend": 3.5259076923076926,
+   "network": 128.98648717948717,
+   "decode": 1.3544461538461539,
+   "seg": 2.1841589743589744,
+   "total": 136.05100512820513
+  },
+  "deadline_ms": 66.66666666666667,
+  "deadline_met_pct_of_produced": 0.0,
+  "deadline_met_pct_of_processed": 0.0,
+  "queue_depth": {
+   "mean": 27.44102564102564,
+   "max": 33
+  },
+  "temp_c": {
+   "start": 39.0,
+   "end": 39.0,
+   "max": 40.1
+  },
+  "arm_mhz": {
+   "min": 600.0,
+   "median": 900.0
+  },
+  "throttled": [
+   "0x0"
+  ],
+  "cpu_pct_mean": 26.9875,
+  "emission_lag": "mean 6 us, max 585 us",
+  "board": "pi2",
+  "tag": "correct_segdice",
+  "model": "segdice",
+  "workers": 1,
+  "policy": "queue",
+  "fps": 15.0,
+  "duration_s": 0,
+  "wall_s": 33.5,
+  "temp_before_c": 39.0,
+  "cool_wait_s": 1
+ }
+}

@@ -1,0 +1,1854 @@
+{
+ "rows": [
+  {
+   "group": "tab:cost Pi 4 C int8",
+   "item": "Det-S 1 core",
+   "paper": 20.3,
+   "rerun": 20.23,
+   "diff_pct": -0.3,
+   "unit": "ms"
+  },
+  {
+   "group": "tab:cost Pi 4 C int8",
+   "item": "Det-S 4 processes",
+   "paper": 187,
+   "rerun": 187.0,
+   "diff_pct": -0.0,
+   "unit": "frames/s"
+  },
+  {
+   "group": "tab:cost Pi 4 C int8",
+   "item": "Det-S memory",
+   "paper": 2.3,
+   "rerun": 2.34,
+   "diff_pct": 1.7,
+   "unit": "MB (VmHWM kB/1000)"
+  },
+  {
+   "group": "tab:cost Pi 4 C int8",
+   "item": "Det-W 1 core",
+   "paper": 46.5,
+   "rerun": 46.2,
+   "diff_pct": -0.7,
+   "unit": "ms"
+  },
+  {
+   "group": "tab:cost Pi 4 C int8",
+   "item": "Det-W 4 processes",
+   "paper": 67.1,
+   "rerun": 67.63,
+   "diff_pct": 0.8,
+   "unit": "frames/s"
+  },
+  {
+   "group": "tab:cost Pi 4 C int8",
+   "item": "Det-W memory",
+   "paper": 2.6,
+   "rerun": 2.61,
+   "diff_pct": 0.3,
+   "unit": "MB (VmHWM kB/1000)"
+  },
+  {
+   "group": "tab:cost Pi 2 C int8",
+   "item": "Det-S 1 core (best NEON)",
+   "paper": 124.5,
+   "rerun": 124.67,
+   "diff_pct": 0.1,
+   "unit": "ms"
+  },
+  {
+   "group": "tab:cost Pi 2 C int8",
+   "item": "Det-S 4 processes",
+   "paper": 30.7,
+   "rerun": 30.01,
+   "diff_pct": -2.2,
+   "unit": "frames/s"
+  },
+  {
+   "group": "tab:cost Pi 2 C int8",
+   "item": "Det-W 1 core (best NEON)",
+   "paper": 315.6,
+   "rerun": 316.0,
+   "diff_pct": 0.1,
+   "unit": "ms"
+  },
+  {
+   "group": "tab:cost Pi 2 C int8",
+   "item": "Det-W 4 processes",
+   "paper": 12.0,
+   "rerun": 11.94,
+   "diff_pct": -0.5,
+   "unit": "frames/s"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "Det-S 1 thread",
+   "paper": 22.4,
+   "rerun": 22.65,
+   "diff_pct": 1.1,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "Det-S 4 threads",
+   "paper": 9.0,
+   "rerun": 8.62,
+   "diff_pct": -4.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "Det-W 1 thread",
+   "paper": 48.7,
+   "rerun": 51.27,
+   "diff_pct": 5.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "Det-W 4 threads",
+   "paper": 17.2,
+   "rerun": 16.93,
+   "diff_pct": -1.6,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "YOLOv8n 1 thread",
+   "paper": 285.8,
+   "rerun": 299.11,
+   "diff_pct": 4.7,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "YOLOv8n 4 threads",
+   "paper": 107.8,
+   "rerun": 110.11,
+   "diff_pct": 2.1,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "YOLO11n 1 thread",
+   "paper": 244.3,
+   "rerun": 231.53,
+   "diff_pct": -5.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "YOLO11n 4 threads",
+   "paper": 95.0,
+   "rerun": 95.38,
+   "diff_pct": 0.4,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "SSDLite 1 thread",
+   "paper": 202.4,
+   "rerun": 202.01,
+   "diff_pct": -0.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "SSDLite 4 threads",
+   "paper": 94.2,
+   "rerun": 94.68,
+   "diff_pct": 0.5,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "NanoDet-Plus-m 1 thread",
+   "paper": 158.6,
+   "rerun": 156.37,
+   "diff_pct": -1.4,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "NanoDet-Plus-m 4 threads",
+   "paper": 66.1,
+   "rerun": 65.84,
+   "diff_pct": -0.4,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "YOLOv8-pico 1 thread",
+   "paper": 43.4,
+   "rerun": 41.89,
+   "diff_pct": -3.5,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "YOLOv8-pico 4 threads",
+   "paper": 20.4,
+   "rerun": 20.01,
+   "diff_pct": -1.9,
+   "unit": "ms"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "Det-S memory (pi_latency VmHWM, MiB; paper value from M7's method)",
+   "paper": 58.1,
+   "rerun": 64.62,
+   "diff_pct": 11.2,
+   "unit": "MiB"
+  },
+  {
+   "group": "ONNX fp32 Pi 4",
+   "item": "Det-W memory (pi_latency VmHWM, MiB; paper value from M7's method)",
+   "paper": 58.7,
+   "rerun": 64.96,
+   "diff_pct": 10.7,
+   "unit": "MiB"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "Det-S pi4 1 thread",
+   "paper": 19.5,
+   "rerun": 19.54,
+   "diff_pct": 0.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "Det-S pi4 4 threads",
+   "paper": 11.3,
+   "rerun": 11.33,
+   "diff_pct": 0.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "Det-S pi2 1 thread",
+   "paper": 146.8,
+   "rerun": 148.43,
+   "diff_pct": 1.1,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "Det-S pi2 4 threads",
+   "paper": 53.7,
+   "rerun": 54.04,
+   "diff_pct": 0.6,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "Det-S pi4 1 thread",
+   "paper": 11.9,
+   "rerun": 11.93,
+   "diff_pct": 0.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "Det-S pi4 4 threads",
+   "paper": 5.8,
+   "rerun": 5.88,
+   "diff_pct": 1.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "Det-S pi2 1 thread",
+   "paper": 91.4,
+   "rerun": 90.69,
+   "diff_pct": -0.8,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "Det-S pi2 4 threads",
+   "paper": 34.1,
+   "rerun": 34.34,
+   "diff_pct": 0.7,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLOv8n pi4 1 thread",
+   "paper": 157.4,
+   "rerun": 158.44,
+   "diff_pct": 0.7,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLOv8n pi4 4 threads",
+   "paper": 92.0,
+   "rerun": 93.57,
+   "diff_pct": 1.7,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLOv8n pi2 1 thread",
+   "paper": 1260.8,
+   "rerun": 1264.79,
+   "diff_pct": 0.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLOv8n pi2 4 threads",
+   "paper": 439.3,
+   "rerun": 449.7,
+   "diff_pct": 2.4,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLOv8n pi4 1 thread",
+   "paper": 131.6,
+   "rerun": 131.61,
+   "diff_pct": 0.0,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLOv8n pi4 4 threads",
+   "paper": 68.2,
+   "rerun": 69.17,
+   "diff_pct": 1.4,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLOv8n pi2 1 thread",
+   "paper": 879.7,
+   "rerun": 881.32,
+   "diff_pct": 0.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLOv8n pi2 4 threads",
+   "paper": 321.9,
+   "rerun": 320.44,
+   "diff_pct": -0.5,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLO11n pi4 1 thread",
+   "paper": 160.3,
+   "rerun": 160.38,
+   "diff_pct": 0.0,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLO11n pi4 4 threads",
+   "paper": 85.3,
+   "rerun": 86.34,
+   "diff_pct": 1.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLO11n pi2 1 thread",
+   "paper": 1299.6,
+   "rerun": 1316.1,
+   "diff_pct": 1.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLO11n pi2 4 threads",
+   "paper": 448.9,
+   "rerun": 453.06,
+   "diff_pct": 0.9,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLO11n pi4 1 thread",
+   "paper": 137.8,
+   "rerun": 137.95,
+   "diff_pct": 0.1,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLO11n pi4 4 threads",
+   "paper": 70.0,
+   "rerun": 70.23,
+   "diff_pct": 0.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLO11n pi2 1 thread",
+   "paper": 988.2,
+   "rerun": 997.18,
+   "diff_pct": 0.9,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLO11n pi2 4 threads",
+   "paper": 352.4,
+   "rerun": 354.43,
+   "diff_pct": 0.6,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "SSDLite pi4 1 thread",
+   "paper": 140.3,
+   "rerun": 140.76,
+   "diff_pct": 0.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "SSDLite pi4 4 threads",
+   "paper": 93.1,
+   "rerun": 96.09,
+   "diff_pct": 3.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "SSDLite pi2 1 thread",
+   "paper": 1020.8,
+   "rerun": 1011.05,
+   "diff_pct": -1.0,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "SSDLite pi2 4 threads",
+   "paper": 426.7,
+   "rerun": 436.24,
+   "diff_pct": 2.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "SSDLite pi4 1 thread",
+   "paper": 136.8,
+   "rerun": 137.62,
+   "diff_pct": 0.6,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "SSDLite pi4 4 threads",
+   "paper": 76.7,
+   "rerun": 77.67,
+   "diff_pct": 1.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "SSDLite pi2 1 thread",
+   "paper": 1050.6,
+   "rerun": 1052.29,
+   "diff_pct": 0.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "SSDLite pi2 4 threads",
+   "paper": 391.2,
+   "rerun": 386.22,
+   "diff_pct": -1.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "NanoDet-Plus-m pi4 1 thread",
+   "paper": 122.8,
+   "rerun": 122.2,
+   "diff_pct": -0.5,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "NanoDet-Plus-m pi4 4 threads",
+   "paper": 74.2,
+   "rerun": 74.43,
+   "diff_pct": 0.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "NanoDet-Plus-m pi2 1 thread",
+   "paper": 873.9,
+   "rerun": 878.67,
+   "diff_pct": 0.5,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "NanoDet-Plus-m pi2 4 threads",
+   "paper": 372.2,
+   "rerun": 371.02,
+   "diff_pct": -0.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "NanoDet-Plus-m pi4 1 thread",
+   "paper": 111.9,
+   "rerun": 111.62,
+   "diff_pct": -0.3,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "NanoDet-Plus-m pi4 4 threads",
+   "paper": 62.7,
+   "rerun": 65.23,
+   "diff_pct": 4.0,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "NanoDet-Plus-m pi2 1 thread",
+   "paper": 751.7,
+   "rerun": 748.01,
+   "diff_pct": -0.5,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "NanoDet-Plus-m pi2 4 threads",
+   "paper": 318.2,
+   "rerun": 318.09,
+   "diff_pct": -0.0,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLOv8-pico pi4 1 thread",
+   "paper": 29.1,
+   "rerun": 29.41,
+   "diff_pct": 1.1,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLOv8-pico pi4 4 threads",
+   "paper": 20.1,
+   "rerun": 20.3,
+   "diff_pct": 1.0,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLOv8-pico pi2 1 thread",
+   "paper": 204.1,
+   "rerun": 204.57,
+   "diff_pct": 0.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn fp32",
+   "item": "YOLOv8-pico pi2 4 threads",
+   "paper": 106.1,
+   "rerun": 107.41,
+   "diff_pct": 1.2,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLOv8-pico pi4 1 thread",
+   "paper": 27.5,
+   "rerun": 27.61,
+   "diff_pct": 0.4,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLOv8-pico pi4 4 threads",
+   "paper": 19.7,
+   "rerun": 20.07,
+   "diff_pct": 1.9,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLOv8-pico pi2 1 thread",
+   "paper": 215.4,
+   "rerun": 215.63,
+   "diff_pct": 0.1,
+   "unit": "ms"
+  },
+  {
+   "group": "ncnn int8",
+   "item": "YOLOv8-pico pi2 4 threads",
+   "paper": 131.2,
+   "rerun": 127.76,
+   "diff_pct": -2.6,
+   "unit": "ms"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "Det-S Pi 4 int8",
+   "paper": 6.6,
+   "rerun": 6.55,
+   "diff_pct": -0.7,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "Det-S Pi 4 fp32",
+   "paper": 14.4,
+   "rerun": 14.35,
+   "diff_pct": -0.3,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "Det-S Pi 2 int8",
+   "paper": 8.3,
+   "rerun": 8.31,
+   "diff_pct": 0.1,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "YOLOv8-pico Pi 4 int8",
+   "paper": 12.4,
+   "rerun": 12.44,
+   "diff_pct": 0.3,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "YOLOv8-pico Pi 4 fp32",
+   "paper": 13.7,
+   "rerun": 13.61,
+   "diff_pct": -0.7,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "YOLOv8-pico Pi 2 int8",
+   "paper": 13.8,
+   "rerun": 13.85,
+   "diff_pct": 0.4,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "NanoDet-Plus-m Pi 4 int8",
+   "paper": 17.8,
+   "rerun": 17.8,
+   "diff_pct": -0.0,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "NanoDet-Plus-m Pi 4 fp32",
+   "paper": 21.2,
+   "rerun": 20.96,
+   "diff_pct": -1.1,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "NanoDet-Plus-m Pi 2 int8",
+   "paper": 19.1,
+   "rerun": 19.12,
+   "diff_pct": 0.1,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "YOLOv8n Pi 4 int8",
+   "paper": 35.5,
+   "rerun": 34.37,
+   "diff_pct": -3.2,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "YOLOv8n Pi 4 fp32",
+   "paper": 75.4,
+   "rerun": 71.95,
+   "diff_pct": -4.6,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "YOLOv8n Pi 2 int8",
+   "paper": 35.6,
+   "rerun": 35.67,
+   "diff_pct": 0.2,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "SSDLite Pi 4 int8",
+   "paper": 26.3,
+   "rerun": 26.27,
+   "diff_pct": -0.1,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "SSDLite Pi 4 fp32",
+   "paper": 40.2,
+   "rerun": 40.05,
+   "diff_pct": -0.4,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "SSDLite Pi 2 int8",
+   "paper": 27.6,
+   "rerun": 27.61,
+   "diff_pct": 0.0,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "YOLO11n Pi 4 int8",
+   "paper": 28.1,
+   "rerun": 26.67,
+   "diff_pct": -5.1,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "YOLO11n Pi 4 fp32",
+   "paper": 53.5,
+   "rerun": 48.68,
+   "diff_pct": -9.0,
+   "unit": "MiB"
+  },
+  {
+   "group": "standalone ncnn memory",
+   "item": "YOLO11n Pi 2 int8",
+   "paper": 27.9,
+   "rerun": 27.95,
+   "diff_pct": 0.2,
+   "unit": "MiB"
+  },
+  {
+   "group": "ncnn from Python memory",
+   "item": "Pi 4 int8, smallest",
+   "paper": 40.9,
+   "rerun": 40.82,
+   "diff_pct": -0.2,
+   "unit": "MiB"
+  },
+  {
+   "group": "ncnn from Python memory",
+   "item": "Pi 4 int8, largest",
+   "paper": 68.7,
+   "rerun": 68.6,
+   "diff_pct": -0.1,
+   "unit": "MiB"
+  },
+  {
+   "group": "end to end Pi 4",
+   "item": "Det-S from the fan image",
+   "paper": 21.9,
+   "rerun": 22.01,
+   "diff_pct": 0.5,
+   "unit": "ms"
+  },
+  {
+   "group": "30-min stream pi4",
+   "item": "processed",
+   "paper": 15.0,
+   "rerun": 15.0,
+   "diff_pct": 0.0,
+   "unit": "frames/s"
+  },
+  {
+   "group": "30-min stream pi4",
+   "item": "dropped",
+   "paper": 0.03,
+   "rerun": 0.01,
+   "diff_pct": -66.7,
+   "unit": "%"
+  },
+  {
+   "group": "30-min stream pi4",
+   "item": "latency median",
+   "paper": 29.9,
+   "rerun": 22.32,
+   "diff_pct": -25.4,
+   "unit": "ms"
+  },
+  {
+   "group": "30-min stream pi4",
+   "item": "latency p95",
+   "paper": 31.9,
+   "rerun": 23.66,
+   "diff_pct": -25.8,
+   "unit": "ms"
+  },
+  {
+   "group": "30-min stream pi4",
+   "item": "latency p99",
+   "paper": 47.3,
+   "rerun": 39.21,
+   "diff_pct": -17.1,
+   "unit": "ms"
+  },
+  {
+   "group": "30-min stream pi4",
+   "item": "processing per frame",
+   "paper": 21.8,
+   "rerun": 21.79,
+   "diff_pct": -0.0,
+   "unit": "ms"
+  },
+  {
+   "group": "30-min stream pi4",
+   "item": "max temperature",
+   "paper": 56.9,
+   "rerun": 57.4,
+   "diff_pct": 0.9,
+   "unit": "C",
+   "throttled": [
+    "0x0"
+   ]
+  },
+  {
+   "group": "30-min stream pi2",
+   "item": "processed",
+   "paper": 14.97,
+   "rerun": 14.82,
+   "diff_pct": -1.0,
+   "unit": "frames/s"
+  },
+  {
+   "group": "30-min stream pi2",
+   "item": "dropped",
+   "paper": 0.23,
+   "rerun": 1.21,
+   "diff_pct": 426.1,
+   "unit": "%"
+  },
+  {
+   "group": "30-min stream pi2",
+   "item": "latency median",
+   "paper": 144.6,
+   "rerun": 144.62,
+   "diff_pct": 0.0,
+   "unit": "ms"
+  },
+  {
+   "group": "30-min stream pi2",
+   "item": "latency p95",
+   "paper": 149.0,
+   "rerun": 161.22,
+   "diff_pct": 8.2,
+   "unit": "ms"
+  },
+  {
+   "group": "30-min stream pi2",
+   "item": "latency p99",
+   "paper": 160.1,
+   "rerun": 209.68,
+   "diff_pct": 31.0,
+   "unit": "ms"
+  },
+  {
+   "group": "30-min stream pi2",
+   "item": "processing per frame",
+   "paper": 135.0,
+   "rerun": 136.33,
+   "diff_pct": 1.0,
+   "unit": "ms"
+  },
+  {
+   "group": "30-min stream pi2",
+   "item": "max temperature",
+   "paper": 50.3,
+   "rerun": 51.9,
+   "diff_pct": 3.2,
+   "unit": "C",
+   "throttled": [
+    "0x0"
+   ]
+  },
+  {
+   "group": "1-min stream pi4",
+   "item": "1 worker 15 fps, median latency",
+   "paper": 22.6,
+   "rerun": 22.57,
+   "diff_pct": -0.1,
+   "unit": ""
+  },
+  {
+   "group": "1-min stream pi4",
+   "item": "1 worker 30 fps, median latency",
+   "paper": 22.3,
+   "rerun": 22.45,
+   "diff_pct": 0.7,
+   "unit": ""
+  },
+  {
+   "group": "1-min stream pi4",
+   "item": "1 worker offered 60, processed",
+   "paper": 46,
+   "rerun": 45.42,
+   "diff_pct": -1.3,
+   "unit": ""
+  },
+  {
+   "group": "1-min stream pi4",
+   "item": "2 workers offered 60, processed",
+   "paper": 59.5,
+   "rerun": 60.0,
+   "diff_pct": 0.8,
+   "unit": ""
+  },
+  {
+   "group": "1-min stream pi4",
+   "item": "4 workers offered 120, processed",
+   "paper": 119.9,
+   "rerun": 119.9,
+   "diff_pct": 0.0,
+   "unit": ""
+  },
+  {
+   "group": "1-min stream pi2",
+   "item": "1 worker offered 15, processed",
+   "paper": 7.4,
+   "rerun": 7.4,
+   "diff_pct": 0.0,
+   "unit": ""
+  },
+  {
+   "group": "1-min stream pi2",
+   "item": "2 workers offered 15, processed",
+   "paper": 14.8,
+   "rerun": 14.42,
+   "diff_pct": -2.6,
+   "unit": ""
+  },
+  {
+   "group": "1-min stream pi2",
+   "item": "3 workers 15 fps, median latency",
+   "paper": 143,
+   "rerun": 141.93,
+   "diff_pct": -0.7,
+   "unit": ""
+  }
+ ],
+ "steps": {
+  "pi4": {
+   "crt_small_360_cv_f0": {
+    "attempt": 1,
+    "temp_start_c": 48.2,
+    "temp_end_c": 64.7,
+    "temp_max_c": 65.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "crt_small_wide_360_cv_f0": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 73.5,
+    "temp_max_c": 74.0,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_dets_int8": {
+    "attempt": 1,
+    "temp_start_c": 50.6,
+    "temp_end_c": 51.6,
+    "temp_max_c": 54.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_dets": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 51.1,
+    "temp_max_c": 54.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_dets_c7_int8kl": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 50.6,
+    "temp_max_c": 53.0,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_dets_c7_int8": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 51.6,
+    "temp_max_c": 53.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_dets_c7_fp32": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 50.1,
+    "temp_max_c": 54.0,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_yolopico_int8": {
+    "attempt": 1,
+    "temp_start_c": 50.6,
+    "temp_end_c": 52.1,
+    "temp_max_c": 58.4,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_yolopico_fp32": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 51.6,
+    "temp_max_c": 58.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_nanodet_int8kl": {
+    "attempt": 1,
+    "temp_start_c": 48.7,
+    "temp_end_c": 54.0,
+    "temp_max_c": 64.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_nanodet_int8": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 54.5,
+    "temp_max_c": 64.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_nanodet": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 55.0,
+    "temp_max_c": 65.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_yolov8n_int8": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 54.0,
+    "temp_max_c": 65.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_yolov8n": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 56.4,
+    "temp_max_c": 67.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_ssdlite_int8": {
+    "attempt": 1,
+    "temp_start_c": 50.6,
+    "temp_end_c": 56.0,
+    "temp_max_c": 65.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_ssdlite": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 56.9,
+    "temp_max_c": 65.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_yolo11n_int8": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 56.0,
+    "temp_max_c": 66.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ncnn_yolo11n_fp32": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 56.0,
+    "temp_max_c": 67.6,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ort_small_360_cv_f0": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 52.5,
+    "temp_max_c": 57.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ort_small_wide_360_cv_f0": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 52.5,
+    "temp_max_c": 60.3,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ort_yolov8n": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 58.9,
+    "temp_max_c": 72.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ort_ssdlite": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 58.4,
+    "temp_max_c": 69.1,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ort_nanodet": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 57.4,
+    "temp_max_c": 68.6,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "wheel_ort_yolo11n": {
+    "attempt": 1,
+    "temp_start_c": 51.1,
+    "temp_end_c": 58.4,
+    "temp_max_c": 71.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "wheel_ort_yolopico": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 52.1,
+    "temp_max_c": 59.4,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_dets_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 53.0,
+    "temp_max_c": 49.1,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_dets_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 54.0,
+    "temp_max_c": 50.1,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_yolopico_t1": {
+    "attempt": 1,
+    "temp_start_c": 48.7,
+    "temp_end_c": 54.0,
+    "temp_max_c": 53.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 700.154304,
+    "error": null
+   },
+   "alone_yolopico_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 59.9,
+    "temp_max_c": 56.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 700.154304,
+    "error": null
+   },
+   "alone_nanodet_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 56.0,
+    "temp_max_c": 56.4,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_nanodet_t4": {
+    "attempt": 1,
+    "temp_start_c": 50.1,
+    "temp_end_c": 64.7,
+    "temp_max_c": 64.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_yolov8n_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 56.4,
+    "temp_max_c": 56.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_yolov8n_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 64.2,
+    "temp_max_c": 64.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_ssdlite_t1": {
+    "attempt": 1,
+    "temp_start_c": 50.6,
+    "temp_end_c": 57.9,
+    "temp_max_c": 59.4,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_ssdlite_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 64.2,
+    "temp_max_c": 63.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_yolo11n_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 56.9,
+    "temp_max_c": 58.4,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_yolo11n_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 64.2,
+    "temp_max_c": 64.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 800.191424,
+    "error": null
+   },
+   "alone_dets_fp32_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 54.5,
+    "temp_max_c": 53.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_dets_fp32_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 55.0,
+    "temp_max_c": 50.6,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_yolopico_fp32_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 54.0,
+    "temp_max_c": 53.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_yolopico_fp32_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 58.4,
+    "temp_max_c": 55.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_nanodet_fp32_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 56.4,
+    "temp_max_c": 57.4,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_nanodet_fp32_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 65.2,
+    "temp_max_c": 64.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_yolov8n_fp32_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.1,
+    "temp_end_c": 58.4,
+    "temp_max_c": 57.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_yolov8n_fp32_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 63.3,
+    "temp_max_c": 64.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_ssdlite_fp32_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 58.4,
+    "temp_max_c": 57.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   },
+   "alone_ssdlite_fp32_t4": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 64.2,
+    "temp_max_c": 65.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_yolo11n_fp32_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 57.9,
+    "temp_max_c": 57.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "alone_yolo11n_fp32_t4": {
+    "attempt": 1,
+    "temp_start_c": 50.1,
+    "temp_end_c": 65.2,
+    "temp_max_c": 65.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.16992,
+    "error": null
+   },
+   "e2e_pi_time": {
+    "attempt": 1,
+    "temp_start_c": 49.6,
+    "temp_end_c": 60.8,
+    "temp_max_c": 62.3,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.117184,
+    "error": null
+   }
+  },
+  "pi2": {
+   "crt_small_360_cv_f0_neon4": {
+    "attempt": 1,
+    "temp_start_c": 40.1,
+    "temp_end_c": 50.8,
+    "temp_max_c": 51.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "crt_small_360_cv_f0_neon1": {
+    "attempt": 1,
+    "temp_start_c": 45.5,
+    "temp_end_c": 50.8,
+    "temp_max_c": 53.0,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "crt_small_wide_360_cv_f0_neon4": {
+    "attempt": 1,
+    "temp_start_c": 46.5,
+    "temp_end_c": 54.1,
+    "temp_max_c": 54.1,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "crt_small_wide_360_cv_f0_neon1": {
+    "attempt": 1,
+    "temp_start_c": 47.6,
+    "temp_end_c": 53.0,
+    "temp_max_c": 55.1,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_dets_int8": {
+    "attempt": 1,
+    "temp_start_c": 48.2,
+    "temp_end_c": 46.5,
+    "temp_max_c": 49.8,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_dets": {
+    "attempt": 1,
+    "temp_start_c": 46.5,
+    "temp_end_c": 45.5,
+    "temp_max_c": 49.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 599.998,
+    "error": null
+   },
+   "wheel_ncnn_dets_c7_int8kl": {
+    "attempt": 1,
+    "temp_start_c": 44.9,
+    "temp_end_c": 44.4,
+    "temp_max_c": 48.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_dets_c7_int8": {
+    "attempt": 1,
+    "temp_start_c": 44.4,
+    "temp_end_c": 44.4,
+    "temp_max_c": 48.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_dets_c7_fp32": {
+    "attempt": 1,
+    "temp_start_c": 44.4,
+    "temp_end_c": 44.4,
+    "temp_max_c": 48.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_yolopico_int8": {
+    "attempt": 1,
+    "temp_start_c": 44.4,
+    "temp_end_c": 44.9,
+    "temp_max_c": 48.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_yolopico_fp32": {
+    "attempt": 1,
+    "temp_start_c": 44.4,
+    "temp_end_c": 45.5,
+    "temp_max_c": 49.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_nanodet_int8kl": {
+    "attempt": 1,
+    "temp_start_c": 44.9,
+    "temp_end_c": 47.1,
+    "temp_max_c": 51.4,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_nanodet_int8": {
+    "attempt": 1,
+    "temp_start_c": 47.1,
+    "temp_end_c": 47.1,
+    "temp_max_c": 51.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_nanodet": {
+    "attempt": 1,
+    "temp_start_c": 47.6,
+    "temp_end_c": 48.7,
+    "temp_max_c": 53.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_yolov8n_int8": {
+    "attempt": 1,
+    "temp_start_c": 48.2,
+    "temp_end_c": 47.6,
+    "temp_max_c": 51.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_yolov8n": {
+    "attempt": 1,
+    "temp_start_c": 47.6,
+    "temp_end_c": 48.7,
+    "temp_max_c": 54.1,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_ssdlite_int8": {
+    "attempt": 1,
+    "temp_start_c": 48.7,
+    "temp_end_c": 48.2,
+    "temp_max_c": 53.0,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_ssdlite": {
+    "attempt": 1,
+    "temp_start_c": 48.7,
+    "temp_end_c": 49.2,
+    "temp_max_c": 53.5,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_yolo11n_int8": {
+    "attempt": 1,
+    "temp_start_c": 48.7,
+    "temp_end_c": 47.6,
+    "temp_max_c": 53.0,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "wheel_ncnn_yolo11n_fp32": {
+    "attempt": 1,
+    "temp_start_c": 48.2,
+    "temp_end_c": 49.2,
+    "temp_max_c": 54.1,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "alone_dets_t1": {
+    "attempt": 1,
+    "temp_start_c": 49.2,
+    "temp_end_c": 49.8,
+    "temp_max_c": 50.3,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 899.998,
+    "error": null
+   },
+   "alone_dets_t4": {
+    "attempt": 1,
+    "temp_start_c": 48.7,
+    "temp_end_c": 52.5,
+    "temp_max_c": 51.9,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 900.0,
+    "error": null
+   },
+   "alone_yolopico_t1": {
+    "attempt": 1,
+    "temp_start_c": 47.6,
+    "temp_end_c": 47.6,
+    "temp_max_c": 48.7,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "alone_yolopico_t4": {
+    "attempt": 1,
+    "temp_start_c": 48.2,
+    "temp_end_c": 51.4,
+    "temp_max_c": 50.8,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 900.0,
+    "error": null
+   },
+   "alone_nanodet_t1": {
+    "attempt": 1,
+    "temp_start_c": 47.6,
+    "temp_end_c": 46.5,
+    "temp_max_c": 48.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "alone_nanodet_t4": {
+    "attempt": 1,
+    "temp_start_c": 47.1,
+    "temp_end_c": 53.0,
+    "temp_max_c": 53.0,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 899.998,
+    "error": null
+   },
+   "alone_yolov8n_t1": {
+    "attempt": 1,
+    "temp_start_c": 47.6,
+    "temp_end_c": 46.5,
+    "temp_max_c": 49.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "alone_yolov8n_t4": {
+    "attempt": 1,
+    "temp_start_c": 47.1,
+    "temp_end_c": 53.0,
+    "temp_max_c": 53.0,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 899.998,
+    "error": null
+   },
+   "alone_ssdlite_t1": {
+    "attempt": 1,
+    "temp_start_c": 48.7,
+    "temp_end_c": 47.1,
+    "temp_max_c": 49.2,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 600.0,
+    "error": null
+   },
+   "alone_ssdlite_t4": {
+    "attempt": 1,
+    "temp_start_c": 47.1,
+    "temp_end_c": 53.0,
+    "temp_max_c": 54.1,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 900.0,
+    "error": null
+   },
+   "alone_yolo11n_t1": {
+    "attempt": 1,
+    "temp_start_c": 48.7,
+    "temp_end_c": 46.5,
+    "temp_max_c": 49.8,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 700.0,
+    "error": null
+   },
+   "alone_yolo11n_t4": {
+    "attempt": 1,
+    "temp_start_c": 47.1,
+    "temp_end_c": 53.0,
+    "temp_max_c": 53.0,
+    "throttled": [
+     "0x0"
+    ],
+    "arm_mhz_min": 899.998,
+    "error": null
+   }
+  }
+ }
+}
