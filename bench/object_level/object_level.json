@@ -1,0 +1,359 @@
+{
+ "definition": "within each reconstructed scene (splits/scene_folds_v1.json \"group\"; frames of a scene\nhave matching box layouts by construction), annotated non-Wall boxes of different frames are linked when\nthey have the same class and IoU >= 0.5 and are each other's best match; connected chains are one object\ninstance. A box of a test frame counts as\n  detected: some detection above the threshold overlaps it with IoU >= 0.5 (any class), and\n  correct:  the highest-scoring such detection has the box's class (the Table IV rule).\nPer object: found in >= 1 of its frames, and in >= half of its frames. Per frame: share of boxes.\nThree seeds, pooled over the five test folds per seed; mean +- sd over seeds. Single-frame scenes\n(one chance only) reported separately.",
+ "models": {
+  "Det-S (refined, equal-cost nested)": {
+   "n_objects": 226,
+   "n_multi": 125,
+   "n_single": 101,
+   "n_boxes": 2826,
+   "frames_per_multi_object_median": 9.0,
+   "detected": {
+    "per_frame": [
+     65.39278131634819,
+     1.449086711213253
+    ],
+    "objects_any": [
+     78.023598820059,
+     1.553931231984182
+    ],
+    "objects_half": [
+     70.35398230088495,
+     1.9287163466994162
+    ],
+    "multi_frame_objects_any": [
+     79.46666666666667,
+     1.2220201853215584
+    ],
+    "multi_frame_objects_half": [
+     65.60000000000001,
+     2.400000000000002
+    ],
+    "single_frame_objects": [
+     76.23762376237624,
+     1.980198019801982
+    ]
+   },
+   "correct": {
+    "per_frame": [
+     60.89879688605804,
+     1.47095609984618
+    ],
+    "objects_any": [
+     65.04424778761062,
+     0.4424778761061954
+    ],
+    "objects_half": [
+     58.25958702064897,
+     1.1135449019573396
+    ],
+    "multi_frame_objects_any": [
+     74.4,
+     0.8000000000000007
+    ],
+    "multi_frame_objects_half": [
+     62.133333333333326,
+     2.309401076758505
+    ],
+    "single_frame_objects": [
+     53.46534653465347,
+     1.7149017896721575
+    ]
+   }
+  },
+  "Det-W (refined)": {
+   "n_objects": 226,
+   "n_multi": 125,
+   "n_single": 101,
+   "n_boxes": 2826,
+   "frames_per_multi_object_median": 9.0,
+   "detected": {
+    "per_frame": [
+     71.06628921915545,
+     1.8698702538406466
+    ],
+    "objects_any": [
+     81.56342182890856,
+     0.25546472088036576
+    ],
+    "objects_half": [
+     75.36873156342185,
+     2.5546472088036514
+    ],
+    "multi_frame_objects_any": [
+     83.73333333333333,
+     2.3094010767585047
+    ],
+    "multi_frame_objects_half": [
+     72.53333333333333,
+     4.026578365477737
+    ],
+    "single_frame_objects": [
+     78.87788778877889,
+     2.286535719562876
+    ]
+   },
+   "correct": {
+    "per_frame": [
+     66.98513800424628,
+     1.3940350745642067
+    ],
+    "objects_any": [
+     69.02654867256638,
+     0.7663941626410973
+    ],
+    "objects_half": [
+     62.83185840707964,
+     2.341372841650084
+    ],
+    "multi_frame_objects_any": [
+     79.46666666666667,
+     2.8095076674273938
+    ],
+    "multi_frame_objects_half": [
+     68.26666666666667,
+     3.3306655991458087
+    ],
+    "single_frame_objects": [
+     56.10561056105611,
+     2.28653571956287
+    ]
+   }
+  },
+  "YOLOv8n": {
+   "n_objects": 226,
+   "n_multi": 125,
+   "n_single": 101,
+   "n_boxes": 2826,
+   "frames_per_multi_object_median": 9.0,
+   "detected": {
+    "per_frame": [
+     70.37037037037037,
+     2.3392957070180795
+    ],
+    "objects_any": [
+     84.21828908554572,
+     1.021858883521463
+    ],
+    "objects_half": [
+     78.31858407079646,
+     1.7699115044247815
+    ],
+    "multi_frame_objects_any": [
+     86.13333333333334,
+     0.4618802153517011
+    ],
+    "multi_frame_objects_half": [
+     75.46666666666667,
+     1.6653327995729077
+    ],
+    "single_frame_objects": [
+     81.84818481848185,
+     2.0610554450159686
+    ]
+   },
+   "correct": {
+    "per_frame": [
+     65.18046709129511,
+     1.6288958650366496
+    ],
+    "objects_any": [
+     71.23893805309734,
+     0.0
+    ],
+    "objects_half": [
+     64.60176991150442,
+     1.5953766705592898
+    ],
+    "multi_frame_objects_any": [
+     81.33333333333333,
+     0.9237604307033958
+    ],
+    "multi_frame_objects_half": [
+     69.33333333333334,
+     2.013289182738862
+    ],
+    "single_frame_objects": [
+     58.74587458745874,
+     1.143267859781438
+    ]
+   }
+  },
+  "YOLO11n": {
+   "n_objects": 226,
+   "n_multi": 125,
+   "n_single": 101,
+   "n_boxes": 2826,
+   "frames_per_multi_object_median": 9.0,
+   "detected": {
+    "per_frame": [
+     71.17244633168201,
+     3.8367525299412453
+    ],
+    "objects_any": [
+     82.59587020648968,
+     0.25546472088036576
+    ],
+    "objects_half": [
+     76.54867256637168,
+     2.2123893805309716
+    ],
+    "multi_frame_objects_any": [
+     85.06666666666666,
+     0.9237604307034022
+    ],
+    "multi_frame_objects_half": [
+     74.13333333333334,
+     4.406056437828886
+    ],
+    "single_frame_objects": [
+     79.53795379537955,
+     0.571633929890719
+    ]
+   },
+   "correct": {
+    "per_frame": [
+     63.35220570889361,
+     3.0639470276888954
+    ],
+    "objects_any": [
+     69.32153392330383,
+     0.5109294417607315
+    ],
+    "objects_half": [
+     62.684365781710916,
+     1.4223673688780192
+    ],
+    "multi_frame_objects_any": [
+     80.53333333333333,
+     0.9237604307033958
+    ],
+    "multi_frame_objects_half": [
+     68.53333333333333,
+     2.5716402029314507
+    ],
+    "single_frame_objects": [
+     55.44554455445545,
+     0.0
+    ]
+   }
+  },
+  "SSDLite": {
+   "n_objects": 226,
+   "n_multi": 125,
+   "n_single": 101,
+   "n_boxes": 2826,
+   "frames_per_multi_object_median": 9.0,
+   "detected": {
+    "per_frame": [
+     68.69544703939609,
+     2.327490040845148
+    ],
+    "objects_any": [
+     80.67846607669617,
+     2.9461628842829173
+    ],
+    "objects_half": [
+     74.18879056047197,
+     4.0149432415387025
+    ],
+    "multi_frame_objects_any": [
+     85.6,
+     2.400000000000002
+    ],
+    "multi_frame_objects_half": [
+     73.86666666666667,
+     3.695041722813608
+    ],
+    "single_frame_objects": [
+     74.58745874587459,
+     5.08079350440286
+    ]
+   },
+   "correct": {
+    "per_frame": [
+     62.65628686010851,
+     1.7198811297294372
+    ],
+    "objects_any": [
+     67.99410029498526,
+     2.4369781182681844
+    ],
+    "objects_half": [
+     61.35693215339233,
+     3.3210413714447498
+    ],
+    "multi_frame_objects_any": [
+     81.06666666666666,
+     0.9237604307033958
+    ],
+    "multi_frame_objects_half": [
+     69.06666666666666,
+     2.4440403706431106
+    ],
+    "single_frame_objects": [
+     51.81518151815182,
+     4.46460371566623
+    ]
+   }
+  },
+  "NanoDet-Plus-m": {
+   "n_objects": 226,
+   "n_multi": 125,
+   "n_single": 101,
+   "n_boxes": 2826,
+   "frames_per_multi_object_median": 9.0,
+   "detected": {
+    "per_frame": [
+     68.5185185185185,
+     2.8309300532982062
+    ],
+    "objects_any": [
+     82.59587020648968,
+     3.107862463968359
+    ],
+    "objects_half": [
+     74.7787610619469,
+     4.661793695952541
+    ],
+    "multi_frame_objects_any": [
+     84.8,
+     2.771281292110207
+    ],
+    "multi_frame_objects_half": [
+     70.66666666666667,
+     5.205125678918169
+    ],
+    "single_frame_objects": [
+     79.86798679867988,
+     4.122110890031945
+    ]
+   },
+   "correct": {
+    "per_frame": [
+     63.517338995046,
+     2.9776602245451413
+    ],
+    "objects_any": [
+     69.17404129793509,
+     1.7882530461625548
+    ],
+    "objects_half": [
+     61.799410029498524,
+     4.111315594326358
+    ],
+    "multi_frame_objects_any": [
+     79.20000000000002,
+     2.116601048851668
+    ],
+    "multi_frame_objects_half": [
+     65.86666666666666,
+     5.896891836665596
+    ],
+    "single_frame_objects": [
+     56.765676567656776,
+     2.0610554450159686
+    ]
+   }
+  }
+ }
+}
