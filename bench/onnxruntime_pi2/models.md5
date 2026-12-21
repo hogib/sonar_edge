@@ -1,0 +1,7 @@
+4350d1c27613a1596d9a7221e7250721  models/nanodet.onnx
+18f449e7bb1eeb8d36f793fa3ae49004  models/small_360_cv_f0.onnx
+f42fd40ad506335282c2732d05f3579d  models/small_wide_360_cv_f0.onnx
+ce61d8ffdf559cde502597b79ac1dea8  models/ssdlite.onnx
+79410b082f615a6658df49888031376d  models/yolo11n.onnx
+78727315d58857df9edf912868054ff9  models/yolopico.onnx
+b896f23f220bf8424e32e328020759bb  models/yolov8n.onnx
