@@ -1,0 +1,110 @@
+{
+ "model": "refined Det-W (M12), seed 0, fold 0 (runs/m12_detw_ref_s0_cv_f0)",
+ "export": "torch.onnx opset 17 -> pnnx fp16=0; 64 calibration frames of fold 0 (the Det-S set); int8kl = KL table (ncnn default, the calibration Det-S is timed with), int8 = percentile table; ncnn 1.0.20261020",
+ "accuracy_fold0_test_map": {
+  "pytorch_fp32": 70.2,
+  "c_int8_runtime": 68.95,
+  "ncnn_fp32": 70.19,
+  "ncnn_int8_kl": 69.15,
+  "ncnn_int8_percentile": 69.48
+ },
+ "pi4": {
+  "temp_max_c": 57.4,
+  "throttled": [
+   "0x0"
+  ],
+  "dets_int8": {
+   "t1_ms": 11.93,
+   "t4_ms": 5.79,
+   "four_core_fps": 172.8,
+   "python_vmhwm_mb": 42.82
+  },
+  "detw_int8kl": {
+   "t1_ms": 24.59,
+   "t4_ms": 9.57,
+   "four_core_fps": 104.5,
+   "python_vmhwm_mb": 43.65,
+   "standalone_mb": 7.79,
+   "standalone_t1_ms": 24.15
+  },
+  "detw_int8": {
+   "t1_ms": 24.58,
+   "t4_ms": 9.47,
+   "four_core_fps": 105.6,
+   "python_vmhwm_mb": 43.66
+  },
+  "detw_fp32": {
+   "t1_ms": 38.02,
+   "t4_ms": 18.93,
+   "four_core_fps": 52.8,
+   "python_vmhwm_mb": 51.88,
+   "standalone_mb": 16.22,
+   "standalone_t1_ms": 37.8
+  }
+ },
+ "pi2": {
+  "temp_max_c": 47.6,
+  "throttled": [
+   "0x0"
+  ],
+  "dets_int8": {
+   "t1_ms": 90.62,
+   "t4_ms": 34.44,
+   "four_core_fps": 29.0,
+   "python_vmhwm_mb": 33.63
+  },
+  "detw_int8kl": {
+   "t1_ms": 175.82,
+   "t4_ms": 56.82,
+   "four_core_fps": 17.6,
+   "python_vmhwm_mb": 34.41,
+   "standalone_mb": 9.35,
+   "standalone_t1_ms": 171.0
+  },
+  "detw_int8": {
+   "t1_ms": 174.56,
+   "t4_ms": 56.55,
+   "four_core_fps": 17.7,
+   "python_vmhwm_mb": 34.67
+  },
+  "detw_fp32": {
+   "t1_ms": 313.42,
+   "t4_ms": 101.22,
+   "four_core_fps": 9.9,
+   "python_vmhwm_mb": 42.92
+  }
+ },
+ "same_engine_pi4_int8_1core": {
+  "det_w_ms": 24.59,
+  "det_s_ms_paper": 11.93,
+  "det_s_ms_this_session": 11.93,
+  "references_ms": {
+   "NanoDet-Plus-m": 111.62,
+   "YOLOv8n": 131.61,
+   "SSDLite": 137.62,
+   "YOLO11n": 137.95
+  },
+  "det_w_over_det_s": 2.06,
+  "references_over_det_w": {
+   "NanoDet-Plus-m": 4.54,
+   "YOLOv8n": 5.35,
+   "SSDLite": 5.6,
+   "YOLO11n": 5.61
+  },
+  "det_w_share_of_references": {
+   "NanoDet-Plus-m": 0.22,
+   "YOLOv8n": 0.187,
+   "SSDLite": 0.179,
+   "YOLO11n": 0.178
+  }
+ },
+ "same_engine_pi2_int8_1core": {
+  "det_w_ms": 175.82,
+  "references_over_det_w": {
+   "NanoDet-Plus-m": 4.25,
+   "YOLOv8n": 5.01,
+   "SSDLite": 5.99,
+   "YOLO11n": 5.67
+  }
+ }
+}

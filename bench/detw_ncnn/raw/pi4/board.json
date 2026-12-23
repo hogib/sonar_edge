@@ -1,0 +1,10 @@
+{
+ "board": "pi4",
+ "model": "Raspberry Pi 4 Model B Rev 1.5",
+ "kernel": "6.18.60+rpt-rpi-v8",
+ "governor": "ondemand",
+ "cooling": "none (bare board, no heat sink, no fan)",
+ "start": "2026-12-23 14:24:05",
+ "temp_start_c": 47.2,
+ "throttled_start": "0x0"
+}

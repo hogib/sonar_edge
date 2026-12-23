@@ -1,0 +1,7 @@
+{
+ "dets": {
+  "table_cmd": "bench/baselines/onnx/detw_ref/fp32/dets.ncnn.param bench/baselines/onnx/detw_ref/fp32/dets.ncnn.bin bench/baselines/onnx/detw_ref/calib/dets_f0/list.txt bench/baselines/onnx/detw_ref/int8_dets_percentile/dets.table mean=[0] norm=[0.00392156862745098] shape=[240,360,1] pixel=GRAY thread=8 method=percentile",
+  "s": 0.5,
+  "int8_bin_bytes": 137368
+ }
+}

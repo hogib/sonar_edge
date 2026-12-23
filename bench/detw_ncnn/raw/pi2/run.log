@@ -1,0 +1,7 @@
+14:25:10 wheel_ncnn_dets_int8_sanity attempt 1 max 42.8 ['0x0'] ok
+14:26:11 wheel_ncnn_detw_int8kl attempt 1 max 44.4 ['0x0'] ok
+14:27:11 wheel_ncnn_detw_int8 attempt 1 max 44.9 ['0x0'] ok
+14:28:41 wheel_ncnn_detw_fp32 attempt 1 max 47.6 ['0x0'] ok
+14:29:09 alone_detw_int8kl_t1 attempt 1 max 44.4 ['0x0'] ok
+14:29:18 alone_detw_int8kl_t4 attempt 1 max 47.1 ['0x0'] ok
+14:29:18 ALL DONE

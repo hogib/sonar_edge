@@ -1,0 +1,10 @@
+{
+ "board": "pi2",
+ "model": "Raspberry Pi 2 Model B Rev 1.1",
+ "kernel": "6.18.50+rpt-rpi-v7",
+ "governor": "ondemand",
+ "cooling": "none (bare board, no heat sink, no fan)",
+ "start": "2026-12-23 14:24:26",
+ "temp_start_c": 39.0,
+ "throttled_start": "0x0"
+}
